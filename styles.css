@@ -418,3 +418,55 @@ strong{font-weight:var(--fw-titulo)}
   
   body{background:#fff;font-size:12pt}
 }
+
+/* ==========================================================================
+   Formas arredondadas (decisão do Lucas, 10/12/2026): nada quadrado.
+   Botões, etiquetas e filtros em pílula; cartões, fotos e caixas com cantos
+   largos; balões como balões de conversa, com rabinho; cabeçalho e barra do
+   celular flutuando em cápsula. Esta camada fica no fim para vencer as
+   regras anteriores.
+   ========================================================================== */
+:root{--r-pilula:999px;--r-grande:32px;--r-medio:24px;--r-pequeno:16px}
+
+/* Pílulas */
+.btn,.etiqueta,.etiqueta-confirmar,.filtro-btn,.pill,.saltar,.menu-botao,.nav-principal a{border-radius:var(--r-pilula)}
+.btn{padding:.8em 1.6em}
+
+/* Cartões, caixas e fotos */
+.cartao,.cartao-servico,.faq-item,.tabela,.demo,.bloco-demo,.parceiro,.mapa-quadro,.caixa-aviso,.caixa-info,.caixa-confirmar,.form-estado,.demo-estado,.demo-qr{border-radius:var(--r-medio)}
+.cartao,.cartao-servico,.tabela,.demo,.mapa-quadro{overflow:hidden}
+.caixa-foto,.perfil-foto,.bloco-demo .caixa-foto,.produtos-trezor .caixa-foto{border-radius:var(--r-medio);overflow:hidden}
+.cartao-servico .caixa-foto.produto{border-radius:var(--r-medio) var(--r-medio) 0 0}
+.nav-principal .sub{border-radius:var(--r-medio);padding:10px}
+.formulario input,.formulario textarea,.formulario select{border-radius:var(--r-pequeno)}
+.pagina-marca,.cta-final{border-radius:var(--r-grande)}
+.pagina-marca{padding:14px 14px 14px 26px}
+.cta-final{padding:28px 28px 28px 32px}
+
+/* Balões de conversa: cantos redondos e um rabinho */
+.balao,.balao:nth-child(3n+2),.balao:nth-child(3n){border-radius:28px}
+.balao::after{content:"";position:absolute;left:30px;bottom:-11px;width:22px;height:22px;background:inherit;border:inherit;border-top:0;border-left:0;border-radius:0 0 8px 0;transform:rotate(45deg)}
+.balao:nth-child(3n+2)::after{left:auto;right:30px}
+.balao-flutuante,.balao-flutuante.bf-2{border-radius:var(--r-pilula);padding:14px 22px;position:relative}
+.balao-flutuante::after{content:"";position:absolute;left:26px;bottom:-7px;width:16px;height:16px;background:inherit;border-radius:0 0 5px 0;transform:rotate(45deg)}
+.balao-flutuante.bf-2::after{left:auto;right:26px}
+.demo-passo,.demo-passo:nth-child(2){border-radius:var(--r-medio)}
+
+/* Herói com base curva */
+.heroi{border-radius:0 0 var(--r-grande) var(--r-grande)}
+@media (min-width:961px){.heroi{border-radius:0 0 56px 56px}}
+
+/* Cabeçalho em cápsula flutuante */
+.site-header{background:transparent;box-shadow:none;padding:10px max(12px,env(safe-area-inset-left,0px)) 0 max(12px,env(safe-area-inset-right,0px));margin-bottom:-82px}
+.site-header .container{background:rgba(18,63,49,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:var(--r-pilula);box-shadow:0 10px 30px rgba(12,46,35,.28);padding-left:22px;padding-right:10px}
+.header-inner{min-height:62px}
+main{padding-top:82px}
+.pagina>section:first-child,.pagina>.heroi:first-child{margin-top:-82px;padding-top:calc(82px + 24px)}
+@media (max-width:1380px){
+  .nav-principal{top:calc(100% + 10px);border-radius:var(--r-medio);border-top:0}
+}
+
+/* Barra do celular em cápsula */
+@media (max-width:860px){
+  .barra-movel{left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom,0px));border-radius:var(--r-pilula);padding:8px 8px 8px 18px;box-shadow:0 10px 30px rgba(12,46,35,.35)}
+}
