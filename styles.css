@@ -507,3 +507,42 @@ main{padding-top:82px}
 .caso-logo{background:#1A1C21;border-radius:var(--r-medio);padding:clamp(12px,3vw,28px);display:flex;align-items:center;justify-content:center}
 .caso-logo img{width:100%;height:auto;max-width:440px}
 @media (max-width:760px){.caso-destaque{grid-template-columns:1fr}}
+
+/* ==========================================================================
+   Menu refeito (10/12/2026)
+   ========================================================================== */
+.nav-principal .seta{display:inline-block;font-size:.8em;margin-left:.15em;transition:transform .2s}
+.nav-principal .tem-sub.aberto .seta{transform:rotate(180deg)}
+.nav-principal .sub a[aria-current]{background:var(--verde-claro);font-weight:var(--fw-destaque)}
+/* Computador: o submenu também abre com clique/toque e fica colado ao botão */
+@media (min-width:1081px){
+  .nav-principal .tem-sub.aberto .sub{display:block}
+  .nav-principal .sub{top:calc(100% + 8px)}
+  .nav-principal .sub::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+}
+/* Celular e tablet: painel próprio, que rola sozinho */
+@media (max-width:1080px){
+  .nav-principal{position:fixed;top:calc(env(safe-area-inset-top,0px) + 84px);left:10px;right:10px;bottom:auto;max-height:calc(100dvh - 96px - env(safe-area-inset-top,0px));overflow-y:auto;overscroll-behavior:contain;padding:10px;border-radius:var(--r-grande);box-shadow:0 24px 48px rgba(12,46,35,.4)}
+  .nav-principal ul{gap:2px}
+  .nav-principal li{border-bottom:1px solid rgba(250,248,237,.1)}
+  .nav-principal li:last-child,.nav-principal li.so-movel{border-bottom:0}
+  .nav-principal a{display:flex;align-items:center;justify-content:space-between;font-size:1.05rem;padding:.75em 1em;min-height:52px}
+  .nav-principal a.ativo{background:var(--creme);color:var(--verde-escuro)}
+  /* Serviços em acordeão: fechado até tocar */
+  .nav-principal .tem-sub:hover .sub,.nav-principal .tem-sub:focus-within .sub{display:none}
+  .nav-principal .tem-sub.aberto .sub{display:block}
+  .nav-principal .sub{background:rgba(250,248,237,.06);border-radius:var(--r-medio);padding:6px;margin:4px 0 8px}
+  .nav-principal .sub a{font-size:.98rem;min-height:46px;padding:.6em 1em;color:#EAF3EC}
+  .nav-principal .sub a[aria-current]{background:rgba(250,248,237,.16);color:#fff}
+  .nav-principal .seta{font-size:1rem}
+  /* Atalhos do fim do menu como botões */
+  .nav-principal li.so-movel{padding:6px 0 0}
+  .nav-principal li.so-movel a{justify-content:center;background:#0C7A49;color:#fff;font-weight:var(--fw-titulo)}
+  .nav-principal li.so-movel + li.so-movel a{background:transparent;border:1px solid rgba(250,248,237,.35)}
+  /* Página parada por trás e sem a barra fixa a tapar o menu */
+  body.menu-aberto{overflow:hidden}
+  body.menu-aberto .barra-movel{display:none}
+  body.menu-aberto::after{content:"";position:fixed;inset:0;background:rgba(12,46,35,.35);z-index:40}
+}
+/* O desfoque do cabeçalho prenderia o painel fixo dentro da cápsula: desliga-se com o menu aberto */
+@media (max-width:1080px){body.menu-aberto .site-header .container{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--verde-escuro)}}

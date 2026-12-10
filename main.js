@@ -5,11 +5,24 @@
   'use strict';
   document.documentElement.classList.add('js');
 
-  /* ---------- Menu móvel ---------- */
+  /* ---------- Menu ----------
+     Celular: painel que rola sozinho, Serviços em acordeão, página parada
+     por trás e a barra fixa escondida enquanto o menu está aberto.
+     Computador: Serviços abre ao passar o rato ou com um clique/toque. */
   var botao = document.querySelector('.menu-botao');
   var nav = document.querySelector('.nav-principal');
+  var temSub = document.querySelector('.nav-principal .tem-sub');
+  var linkSub = temSub ? temSub.querySelector(':scope > a') : null;
+
+  function abrirSub(abrir) {
+    if (!temSub) return;
+    temSub.classList.toggle('aberto', abrir);
+    if (linkSub) linkSub.setAttribute('aria-expanded', abrir ? 'true' : 'false');
+  }
   function fecharMenu() {
     if (nav) nav.classList.remove('aberto');
+    document.body.classList.remove('menu-aberto');
+    abrirSub(false);
     if (botao) {
       botao.textContent = '☰';
       botao.setAttribute('aria-expanded', 'false');
@@ -19,14 +32,32 @@
   if (botao && nav) {
     botao.addEventListener('click', function () {
       var aberto = nav.classList.toggle('aberto');
+      document.body.classList.toggle('menu-aberto', aberto);
       botao.setAttribute('aria-expanded', aberto ? 'true' : 'false');
       botao.textContent = aberto ? '✕' : '☰';
       botao.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+      if (aberto && temSub && temSub.querySelector('.sub a[aria-current]')) abrirSub(true);
     });
-    document.addEventListener('keydown', function (ev) {
-      if (ev.key === 'Escape' && nav.classList.contains('aberto')) { fecharMenu(); botao.focus(); }
+    nav.addEventListener('click', function (ev) {
+      var a = ev.target.closest('a');
+      if (a && a !== linkSub) fecharMenu();
     });
   }
+  if (linkSub) {
+    /* «Todos os serviços» está dentro do submenu, por isso o título só abre e fecha */
+    linkSub.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      abrirSub(!temSub.classList.contains('aberto'));
+    });
+  }
+  document.addEventListener('click', function (ev) {
+    if (temSub && temSub.classList.contains('aberto') && !temSub.contains(ev.target) && !(nav && nav.classList.contains('aberto'))) abrirSub(false);
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Escape') return;
+    if (nav && nav.classList.contains('aberto')) { fecharMenu(); if (botao) botao.focus(); }
+    else if (temSub && temSub.classList.contains('aberto')) { abrirSub(false); if (linkSub) linkSub.focus(); }
+  });
 
   /* ---------- Filtros dos serviços (página inicial) ---------- */
   var botoesFiltro = document.querySelectorAll('.filtro-btn');
