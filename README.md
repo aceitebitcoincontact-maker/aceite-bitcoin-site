@@ -1,46 +1,55 @@
-# Aceite Bitcoin — site (reconstrução)
+# Aceite Bitcoin — site
 
-Site estático da Aceite Bitcoin, reconstruído do zero com HTML/CSS/JS, sem
-dependência do Lovable. O site ao vivo continua no Lovable até o Lucas
-aprovar a troca — **não mudar o DNS nem o domínio aceitebitcoin.tech**.
+Site estático da Aceite Bitcoin em **português do Brasil**, feito com HTML, CSS e
+JavaScript simples: sem framework, sem build e sem Lovable. O site ao vivo
+continua no Lovable até o Lucas aprovar a troca. **Não mudar o DNS nem o
+domínio aceitebitcoin.tech.**
 
-## Redesenho empresarial (2026-12-10)
+## Versão Brasil (2026-12-10)
 
-O site foi redesenhado como **site empresarial** — não uma landing page.
-A home apresenta a empresa (o que é, o que faz, para quem) com uma faixa de
-factos e uma tabela de serviços, em vez de um herói escuro com slogan e
-fotografia de stock. As páginas usam listas de definições e tabelas em vez de
-cartões repetidos com ícones emoji e números. Não há fotografias de stock a
-fingir que mostram produtos ou lojas reais: as fotografias reais ficam
-marcadas `[CONFIRMAR]` até existirem. Ver o relatório de erros corrigidos
-nesta data no final deste ficheiro.
+O conteúdo vem do protótipo «Modelo do site Aceite Bitcoin» (Muse), que era
+uma página única com navegação por `#/rota`. Aqui cada rota virou uma página
+HTML real, com título, descrição e endereço próprios (melhor para o Google e
+para compartilhar links). Diferenças em relação ao protótipo:
+
+- Sem a faixa «Modelo de revisão», sem a página de relatório de revisão e sem o link para o GitHub no rodapé.
+- Logotipo: o arquivo oficial `assets/logo-horizontal-cream.png`, no lugar da cópia embutida no protótipo.
+- Fotos extraídas para `assets/fotos/` e comprimidas (de 6,9 MB embutidos para 1,9 MB).
+- Botão principal com verde `#0C7A49` (contraste 5,3:1 com texto branco, nível AA). O verde `#0F9156` dava 4,0:1.
+- Sem cidade no caso da The Boys (regra da marca: sem cidades nem países no marketing público).
+- «Confirmação em segundos» virou «o pagamento aparece na tela em segundos»: o que aparece logo é o pagamento detectado; a confirmação na rede leva mais tempo.
+- O modo de observação (a Aceite e o sistema não mexem no dinheiro) vale para pagamentos on-chain. Em Segurança e no Glossário ficou explicado que, com Lightning, o nó precisa de uma carteira ativa.
+- `/contacto` virou `/contato` e `/marcas` virou `/parceiros` (com redirecionamento permanente no `vercel.json`).
 
 ## Estrutura
 
-| Página | Ficheiro |
+| Página | Arquivo |
 |---|---|
-| Home | `index.html` |
-| Como funciona | `como-funciona.html` |
-| Demonstração interativa | `demo.html` |
+| Início | `index.html` |
 | Sobre | `sobre.html` |
-| Serviços — Conversa inicial gratuita | `servicos/conversa-inicial.html` |
-| Serviços — Carteiras e autocustódia | `servicos/carteiras.html` |
-| Serviços — BTCPay Server | `servicos/btcpay.html` |
-| Serviços — Material de sinalização | `servicos/material-sinalizacao.html` |
+| Como funciona | `como-funciona.html` |
+| Serviços (visão geral) | `servicos.html` |
+| Conversa inicial gratuita | `servicos/conversa-inicial.html` |
+| Carteiras e autocustódia | `servicos/carteiras.html` |
+| BTCPay Server | `servicos/btcpay.html` |
+| Material de sinalização | `servicos/material-sinalizacao.html` |
 | Produtos | `produtos.html` |
+| Para o seu negócio | `vendas.html` |
 | Parceiros | `parceiros.html` |
 | Casos | `casos.html` |
 | Segurança e não custódia | `seguranca.html` |
 | Glossário | `glossario.html` |
 | FAQ | `faq.html` |
-| Contacto | `contacto.html` |
-| Página de vendas | `vendas.html` |
-| Apoiar a Aceite (doações) | `apoiar.html` |
+| Contato | `contato.html` |
+| Demonstração interativa | `demo.html` |
+| Apoiar a Aceite | `apoiar.html` |
 | Privacidade / Cookies / Termos | `privacidade.html`, `cookies.html`, `termos.html` |
-| 404 | `404.html` |
+| Página não encontrada | `404.html` |
 
-Estilos: `styles.css`. Interações: `main.js` (menu, revelação ao rolar).
-Demonstração: `demo.js` (simulação do fluxo de pagamento, som só após clique).
+- `styles.css`: todos os estilos.
+- `main.js`: menu no celular, filtros de serviços da página inicial, ano no rodapé e formulário de contato (abre o e-mail do visitante, sem servidor).
+- `demo.js`: simulação do pagamento na página `/demo`. Não cria faturas nem fala com nenhum servidor; o som só toca depois de um clique.
+- O site funciona sem JavaScript: o conteúdo de todas as páginas está no HTML.
 
 ## Regras da marca (não negociáveis)
 
@@ -55,11 +64,11 @@ Demonstração: `demo.js` (simulação do fluxo de pagamento, som só após cliq
 
 - **Vídeo:** não há vídeo na home. Está previsto um vídeo curto do fluxo de pagamento, gravado numa loja real — assinalado como nota na página `/demo`. Não há filmagem real disponível; nunca fingir um vídeo.
 - **Doação (Apoiar):** destino da doação (carteira/ligação de pagamento BTCPay) por definir pelo Lucas. Botão desativado até lá. Sem QR fixo, sem valores fixos.
-- **Casos:** nome, fotografia real e resultados do primeiro piloto, pendentes de autorização do comerciante.
+- **Casos:** a página nomeia a The Boys como primeiro caso real. Confirmar por escrito a autorização do parceiro antes de publicar; foto real, site e resultados continuam `[CONFIRMAR]`.
 - **Material de sinalização:** fotografia real do material instalado, dimensões e materiais exatos.
 - **Parceiros:** firma de advocacia por escolher.
 - **Legal:** denominação legal, NIF, morada, lei aplicável e foro — a publicar após a constituição da empresa.
-- **Contacto:** o envio direto pelo formulário está por confirmar; o formulário atual abre o programa de e-mail do visitante (mailto).
+- **Contato:** o formulário abre o programa de e-mail do visitante (mailto). Ligar ao Supabase (`registar_pedido_contacto`, já usado pelo painel) fica para um passo seguinte.
 - **Integrações BTCPay:** Nuvemshop e Loja Integrada não têm plugin oficial verificado — ligação por API, a avaliar caso a caso.
 - **Sobre:** apresentação da equipa por definir.
 
@@ -73,8 +82,9 @@ Demonstração: `demo.js` (simulação do fluxo de pagamento, som só após cliq
 
 ```bash
 python3 -m http.server 8000
-# abrir http://localhost:8000
 ```
+
+Abrir `http://localhost:8000/sobre.html` (o servidor simples não entende os endereços sem `.html`; na Vercel eles funcionam).
 
 ## Auditoria de erros e redesenho — 2026-12-10
 

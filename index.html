@@ -1,266 +1,321 @@
-<!DOCTYPE html>
-<html lang="pt-PT">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aceite Bitcoin — Consultoria de pagamentos em Bitcoin para pequenos negócios</title>
-  <meta name="description" content="A Aceite Bitcoin é uma consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Configuramos o recebimento com o BTCPay Server, sem custódia e sem intermediários.">
-  <meta property="og:title" content="Aceite Bitcoin — Consultoria de pagamentos em Bitcoin para pequenos negócios">
-  <meta property="og:description" content="Configuramos o recebimento em Bitcoin para o seu negócio, com autocustódia: o dinheiro vai direto para a sua carteira, sem intermediários.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Aceite Bitcoin | Consultoria de pagamentos em Bitcoin para pequenos negócios</title>
+<meta name="description" content="O cliente paga e o valor cai na carteira da sua loja, e o pagamento aparece na tela em segundos. Sem taxa de processador, sem espera de liquidação e sem…">
+<meta name="theme-color" content="#123F31">
+<link rel="canonical" href="https://aceitebitcoin.tech">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Aceite Bitcoin">
+<meta property="og:title" content="Aceite Bitcoin | Consultoria de pagamentos em Bitcoin para pequenos negócios">
+<meta property="og:description" content="O cliente paga e o valor cai na carteira da sua loja, e o pagamento aparece na tela em segundos. Sem taxa de processador, sem espera de liquidação e sem…">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script src="/main.js" defer></script>
 </head>
 <body>
+<a class="saltar" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header">
-  <div class="container header-inner">
-    <a class="logo" href="/"><img src="/assets/logo-horizontal-green.png" alt="Aceite Bitcoin" width="220" height="36"></a>
-    <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav class="nav-principal" aria-label="Navegação principal">
-      <ul>
-        <li><a href="/" class="ativo">Início</a></li>
-        <li><a href="/sobre">Sobre</a></li>
-        <li><a href="/como-funciona">Como funciona</a></li>
-        <li class="tem-sub"><a href="/produtos">Serviços ▾</a>
-          <div class="sub">
-            <a href="/servicos/conversa-inicial">Conversa inicial gratuita</a>
-            <a href="/servicos/carteiras">Carteiras e autocustódia</a>
-            <a href="/servicos/btcpay">BTCPay Server</a>
-            <a href="/servicos/material-sinalizacao">Material de sinalização</a>
-            <a href="/produtos">Todos os serviços e materiais</a>
-          </div>
-        </li>
-        <li><a href="/parceiros">Parceiros</a></li>
-        <li><a href="/casos">Casos</a></li>
-        <li><a href="/faq">FAQ</a></li>
-        <li><a href="/contacto">Contacto</a></li>
-      </ul>
-    </nav>
-    <div class="header-acoes">
-      <a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a>
-      <a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
-    </div>
-  </div>
+<div class="container header-inner">
+<a aria-label="Aceite Bitcoin, página inicial" class="logo" href="/"><img alt="Aceite Bitcoin" height="98" src="/assets/logo-horizontal-cream.png" width="615"/></a>
+<button aria-expanded="false" aria-label="Abrir menu" class="menu-botao">☰</button>
+<nav aria-label="Navegação principal" class="nav-principal">
+<ul>
+<li><a aria-current="page" class="ativo" data-nav="inicio" href="/">Início</a></li>
+<li><a data-nav="sobre" href="/sobre">Sobre</a></li>
+<li><a data-nav="como-funciona" href="/como-funciona">Como funciona</a></li>
+<li class="tem-sub"><a data-nav="servicos" href="/servicos">Serviços ▾</a>
+<div class="sub">
+<a href="/servicos/conversa-inicial">Conversa inicial gratuita</a>
+<a href="/servicos/carteiras">Carteiras e autocustódia</a>
+<a href="/servicos/btcpay">BTCPay Server</a>
+<a href="/servicos/material-sinalizacao">Material de sinalização</a>
+<a href="/servicos">Todos os serviços</a>
+</div>
+</li>
+<li><a data-nav="produtos" href="/produtos">Produtos</a></li>
+<li><a data-nav="vendas" href="/vendas">Para o seu negócio</a></li>
+<li><a data-nav="marcas" href="/parceiros">Parceiros</a></li>
+<li><a data-nav="casos" href="/casos">Casos</a></li>
+<li><a data-nav="faq" href="/faq">FAQ</a></li>
+<li><a data-nav="contacto" href="/contato">Contato</a></li>
+<li class="so-movel"><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
+<li class="so-movel"><a href="/apoiar">Apoiar a Aceite</a></li>
+</ul>
+</nav>
+<div class="header-acoes">
+<a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a>
+<a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
+</div>
+</div>
 </header>
 
-<main>
-  <!-- Apresentação da empresa -->
-  <section class="intro-empresa">
-    <div class="container">
-      <p class="sobretitulo">Consultoria de pagamentos em Bitcoin</p>
-      <h1>A Aceite Bitcoin configura o recebimento em Bitcoin para o seu negócio.</h1>
-      <p class="lead">Somos uma consultoria para pequenos negócios e lojas online. Configuramos o recebimento em Bitcoin com o BTCPay Server — software livre e de código aberto — em modo de observação: o pagamento vai direto da carteira do cliente para a carteira da loja, sem intermediários e sem custódia.</p>
-      <p class="lead">Trabalhamos com lojas físicas e lojas online, do primeiro contacto ao primeiro pagamento — e depois dele, com apoio mensal.</p>
-      <div class="intro-acoes">
-        <a class="btn btn-primario btn-grande" href="/servicos/conversa-inicial">Marcar conversa inicial gratuita</a>
-        <a class="btn btn-secundario btn-grande" href="/produtos">Ver os serviços e materiais</a>
-      </div>
-      <div class="faixa-factos">
-        <div class="facto"><strong>Tecnologia</strong><span>BTCPay Server, software livre e de código aberto</span></div>
-        <div class="facto"><strong>Custódia</strong><span>Nenhuma — o dinheiro vai direto para a carteira da loja</span></div>
-        <div class="facto"><strong>Intermediários</strong><span>Nenhum — sem processador, sem conta de terceiros</span></div>
-        <div class="facto"><strong>Empresa</strong><span>Em fase de constituição <span class="etiqueta-confirmar">[CONFIRMAR]</span></span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- O que fazemos -->
-  <section class="seccao seccao-branca">
-    <div class="container">
-      <h2>O que fazemos</h2>
-      <p class="lead">Quatro serviços, um objetivo: o seu negócio a receber em Bitcoin com autonomia e sem intermediários.</p>
-      <table class="tabela">
-        <thead>
-          <tr><th>Serviço</th><th>O que inclui</th><th>Formato</th><th></th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Conversa inicial gratuita</strong></td>
-            <td>Percebemos o seu negócio, como recebe hoje e se receber em Bitcoin faz sentido para si — e dizemos honestamente quando não faz.</td>
-            <td>30 minutos, sem compromisso</td>
-            <td><a href="/servicos/conversa-inicial">Saber mais →</a></td>
-          </tr>
-          <tr>
-            <td><strong>Carteiras e autocustódia</strong></td>
-            <td>Criamos consigo a carteira do negócio, com as chaves sempre nas suas mãos, e ensinamos a guardá-la em segurança.</td>
-            <td>Sessão individual, 60 a 90 minutos</td>
-            <td><a href="/servicos/carteiras">Saber mais →</a></td>
-          </tr>
-          <tr>
-            <td><strong>BTCPay Server</strong></td>
-            <td>Configuramos o recebimento ao balcão e online, com as integrações da sua loja, ligado só à carteira do negócio.</td>
-            <td>Em regra, 8 a 12 horas de trabalho</td>
-            <td><a href="/servicos/btcpay">Saber mais →</a></td>
-          </tr>
-          <tr>
-            <td><strong>Material de sinalização</strong></td>
-            <td>Expositor de balcão, autocolante de montra e faixa, para os clientes saberem que a loja aceita Bitcoin.</td>
-            <td>Material físico, caso a caso</td>
-            <td><a href="/servicos/material-sinalizacao">Saber mais →</a></td>
-          </tr>
-        </tbody>
-      </table>
-      <p>Depois da configuração, a Aceite acompanha a loja com <strong>apoio mensal</strong>: dúvidas, ajustes e ajuda quando for preciso. As condições são combinadas com cada loja. <a href="/contacto">Falar connosco →</a></p>
-    </div>
-  </section>
-
-  <!-- Para quem -->
-  <section class="seccao seccao-creme">
-    <div class="container">
-      <h2>Para quem</h2>
-      <p class="lead">Lojas físicas e lojas online — e as duas ao mesmo tempo.</p>
-      <div class="tipos-negocio">
-        <div class="tipo-negocio">
-          <h3>Lojas físicas</h3>
-          <p>Cafés, barbearias, salões, lojas de roupa, restaurantes e outros negócios ao balcão: o cliente paga com um código no ecrã, no momento da compra, e a loja vê a confirmação na hora.</p>
-        </div>
-        <div class="tipo-negocio">
-          <h3>Lojas online</h3>
-          <p>WooCommerce, Shopify e outras plataformas: o cliente escolhe pagar em Bitcoin no checkout. A Aceite configura o BTCPay com as integrações da sua loja.</p>
-        </div>
-        <div class="tipo-negocio">
-          <h3>Negócios digitais</h3>
-          <p>Serviços e produtos digitais: receber em Bitcoin sem intermediários, com o pagamento a ir direto para a carteira do negócio.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Como trabalhamos -->
-  <section class="seccao seccao-branca">
-    <div class="container">
-      <div class="grelha-2">
-        <div>
-          <h2>Como trabalhamos</h2>
-          <p class="lead">Do primeiro contacto ao primeiro pagamento, com acompanhamento do início ao fim.</p>
-          <dl class="lista-definicoes">
-            <dt>Conversa inicial gratuita</dt>
-            <dd>30 minutos para perceber o seu negócio, como recebe hoje e o que faz sentido mudar. Sem compromisso — e, se o Bitcoin não fizer sentido agora, dizemos isso com clareza.</dd>
-            <dt>Carteira e configuração</dt>
-            <dd>Ajudamos a criar a carteira do negócio — as chaves ficam sempre nas suas mãos — e configuramos o BTCPay Server ligado só a essa carteira, em modo de observação.</dd>
-            <dt>Teste, formação e primeiro pagamento</dt>
-            <dd>Fazemos um pagamento de teste consigo, ensinamos a equipa a confirmar cada venda e deixamos o material de sinalização para os clientes saberem que a loja aceita Bitcoin.</dd>
-            <dt>Acompanhamento</dt>
-            <dd>Depois da configuração, apoio mensal para dúvidas e ajustes. <a href="/como-funciona">Ver o processo em detalhe →</a></dd>
-          </dl>
-        </div>
-        <figure style="margin: 0;">
-          <img class="foto" src="/assets/balcao.jpg" alt="Atendimento ao balcão de uma loja" width="1200" height="800">
-          <figcaption class="legenda-foto">Fotografia ilustrativa — atendimento ao balcão.</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- Demonstração -->
-  <section class="seccao seccao-creme">
-    <div class="container">
-      <div class="bloco-demo">
-        <h2>Experimente o fluxo de pagamento</h2>
-        <p class="lead">Uma simulação do fluxo completo — fatura criada, cliente a pagar com o código e pagamento recebido na carteira da loja. Sem faturas reais, sem pagamentos reais.</p>
-        <p>
-          <a class="btn btn-primario" href="/demo">Experimentar a demonstração interativa</a>
-          <a class="btn btn-secundario" href="https://pay.aceitebitcoin.tech/apps/3gr79rRyAU1Tvo9zmYWy5nMoGL5J/pos" target="_blank" rel="noopener">Abrir a demonstração ao vivo (RUA SUPPLY) ↗</a>
-        </p>
-        <p class="demo-nota">A RUA SUPPLY é uma loja de demonstração criada pela Aceite para mostrar o ponto de venda — não é um cliente real.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Tecnologia e parceiros -->
-  <section class="seccao seccao-branca">
-    <div class="container">
-      <h2>Tecnologia e parceiros</h2>
-      <p class="lead">Só listamos parceiros e tecnologias que usamos de facto.</p>
-      <div class="faixa-parceiros">
-        <div class="parceiro">
-          <h3>BTCPay Server</h3>
-          <p><strong>Tecnologia usada.</strong> Software livre e de código aberto para receber pagamentos em Bitcoin, usado por milhares de comerciantes. É a base do recebimento que configuramos. <a href="https://btcpayserver.org" target="_blank" rel="noopener">btcpayserver.org ↗</a> · <a href="/parceiros">Ver parceiros →</a></p>
-        </div>
-        <div class="parceiro">
-          <h3>Trezor</h3>
-          <p><strong>Afiliado.</strong> Carteiras físicas de Bitcoin. A Aceite é afiliada da Trezor e recebe uma comissão quando compra através do nosso link, sem custo adicional para si. A compra é feita no site da Trezor. <a href="https://affil.trezor.io/SH16i" target="_blank" rel="noopener">Ver na Trezor ↗</a> · <a href="/parceiros">Ver parceiros →</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- A empresa e o contacto -->
-  <section class="seccao seccao-creme">
-    <div class="container">
-      <div class="grelha-2">
-        <div>
-          <h2>A empresa</h2>
-          <p>A Aceite Bitcoin é uma consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Está em fase de validação, a trabalhar com os primeiros comerciantes piloto — a aprender com cada loja e a melhorar o acompanhamento. <a href="/sobre">Ler sobre a empresa →</a></p>
-          <p>Não vendemos cripto. Ensinamos comerciantes a receber sem intermediário. <a href="/casos">Ver os casos →</a></p>
-        </div>
-        <div>
-          <h2>Contacto</h2>
-          <p><strong>E-mail:</strong> <a href="mailto:contacto@aceitebitcoin.tech">contacto@aceitebitcoin.tech</a><br>
-          <strong>WhatsApp:</strong> <a href="https://wa.me/5562996121939" target="_blank" rel="noopener">+55 62 99612-1939</a><br>
-          <strong>Instagram:</strong> <a href="https://www.instagram.com/_aceitebitcoin" target="_blank" rel="noopener">@_aceitebitcoin</a></p>
-          <p><a class="btn btn-primario" href="/servicos/conversa-inicial">Marcar conversa inicial gratuita</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
+<main id="conteudo" tabindex="-1">
+<section class="pagina" data-rota="inicio">
+<div class="heroi">
+<img alt="" aria-hidden="true" class="fundo" decoding="sync" fetchpriority="high" src="/assets/fotos/pagamento-balcao.jpg"/>
+<div class="veu"></div>
+<div class="container">
+<p class="sobretitulo">Consultoria de pagamentos em Bitcoin</p>
+<h1>Sua loja recebendo em Bitcoin, direto na sua carteira.</h1>
+<p class="lead">O cliente paga e o valor cai na carteira da sua loja, e o pagamento aparece na tela em segundos. Sem taxa de processador, sem espera de liquidação e sem intermediário que possa bloquear sua conta. A Aceite configura o recebimento e treina a sua equipe no balcão.</p>
+<div class="heroi-acoes">
+<a class="btn btn-primario btn-grande" href="/servicos/conversa-inicial">Marcar conversa inicial gratuita</a>
+<a class="btn btn-branco btn-grande" href="/servicos">Ver os serviços</a>
+</div>
+<div aria-hidden="true" class="heroi-baloes">
+<span class="balao-flutuante bf-1">Pagamento recebido na tela, em segundos</span>
+<span class="balao-flutuante bf-2">Cliente de outro país? Paga igual, sem cartão internacional</span>
+</div>
+</div>
+</div>
+<section class="seccao seccao-creme" style="padding-top:36px;padding-bottom:44px;">
+<div class="container">
+<p class="frase-destaque">O recebimento roda no <strong>BTCPay Server</strong>, software livre e de código aberto, ligado só à carteira da sua loja. Nada passa por processador nem por conta de terceiros: cada pagamento vai direto para você.</p>
+</div>
+</section>
+<section class="seccao seccao-branca" style="padding-top:24px;">
+<div class="container">
+<h2>O que fazemos</h2>
+<p class="lead">Quatro serviços para a sua loja receber em Bitcoin direto na própria carteira.</p>
+<div aria-label="Filtrar serviços" class="filtros" role="group">
+<button aria-pressed="true" class="filtro-btn ativo" data-filtro="todos" type="button">Todos</button>
+<button aria-pressed="false" class="filtro-btn" data-filtro="conversa" type="button">Conversa inicial</button>
+<button aria-pressed="false" class="filtro-btn" data-filtro="carteiras" type="button">Carteiras</button>
+<button aria-pressed="false" class="filtro-btn" data-filtro="btcpay" type="button">BTCPay Server</button>
+<button aria-pressed="false" class="filtro-btn" data-filtro="sinalizacao" type="button">Sinalização</button>
+</div>
+<p class="sr-only" id="filtro-estado" role="status"></p>
+<div class="grelha-servicos">
+<article class="cartao-servico" data-categoria="conversa">
+<div class="capa"><img alt="Conversa por videochamada com um comerciante" decoding="sync" height="1067" loading="eager" src="/assets/fotos/videochamada.jpg" width="1600"/></div>
+<div class="corpo">
+<h3>Conversa inicial gratuita</h3>
+<p>Entendemos o seu negócio, como recebe hoje e se receber em Bitcoin faz sentido para você, e dizemos honestamente quando não faz. 30 minutos, sem compromisso.</p>
+<a class="btn btn-primario" href="/servicos/conversa-inicial">Ver a conversa inicial</a>
+</div>
+</article>
+<article class="cartao-servico" data-categoria="carteiras">
+<div class="capa dupla"><img alt="Carteira física Trezor Safe 5" decoding="sync" height="950" loading="eager" src="/assets/fotos/trezor-safe-5.jpg" width="992"/><img alt="Carteira física Trezor Safe 7" decoding="sync" height="768" loading="eager" src="/assets/fotos/trezor-safe-7.jpg" width="1024"/></div>
+<div class="corpo">
+<h3>Carteiras e autocustódia</h3>
+<p>Criamos com você a carteira do negócio, com as chaves sempre nas suas mãos, e ensinamos a guardá-la em segurança. Sessão individual, 60 a 90 minutos.</p>
+<a class="btn btn-primario" href="/servicos/carteiras">Ver carteiras e autocustódia</a>
+</div>
+</article>
+<article class="cartao-servico" data-categoria="btcpay">
+<div class="capa marca">
+<img alt="Símbolo oficial do BTCPay Server" decoding="sync" height="512" loading="eager" src="/assets/fotos/btcpay-simbolo.png" width="512"/>
+<span class="marca-nome">BTCPay<small>Server</small></span>
+</div>
+<div class="corpo">
+<h3>BTCPay Server</h3>
+<p>Configuramos o recebimento no balcão e online, com as integrações da sua loja, ligado só à carteira do negócio. Em regra, 8 a 12 horas de trabalho.</p>
+<a class="btn btn-primario" href="/servicos/btcpay">Ver o BTCPay Server</a>
+</div>
+</article>
+<article class="cartao-servico" data-categoria="sinalizacao">
+<div class="capa"><img alt="Ilustração dos adesivos de vitrine da Aceite, com a mensagem Aceitamos Bitcoin" decoding="sync" height="1280" loading="eager" src="/assets/fotos/adesivos-vitrine.webp" width="1920"/></div>
+<div class="corpo">
+<h3>Material de sinalização</h3>
+<p>Expositor de balcão, adesivo de vitrine e faixa, para os clientes saberem que a loja aceita Bitcoin. Material físico, caso a caso.</p>
+<a class="btn btn-primario" href="/servicos/material-sinalizacao">Ver o material de sinalização</a>
+</div>
+</article>
+</div>
+<p style="margin-top:1.6em;">Depois da configuração, a Aceite acompanha a loja com <strong>apoio mensal</strong>: dúvidas, ajustes e ajuda quando for preciso. As condições são combinadas com cada loja. <a href="/contato">Falar conosco →</a></p>
+<p><a href="/servicos">Ver todos os serviços →</a> · <a href="/produtos">Ver os produtos físicos →</a></p>
+</div>
+</section>
+<section class="seccao seccao-creme">
+<div class="container">
+<h2>Para quem</h2>
+<p class="lead">Quem vende no balcão, quem vende pela internet e quem faz os dois.</p>
+<div class="perfis">
+<article class="perfil">
+<div class="perfil-foto"><img alt="Lojista atrás do balcão da sua loja, com o ponto de venda ao lado" decoding="sync" height="1067" loading="eager" src="/assets/fotos/lojista-balcao.jpg" width="1600"/></div>
+<div>
+<h3>Lojas físicas</h3>
+<p>Cafés, barbearias, salões, restaurantes, lojas de roupa. O cliente paga no balcão lendo o código na tela com a carteira dele, e o pagamento aparece na hora, ainda durante a compra.</p>
+<p>É assim que já funciona na <strong>The Boys</strong>, a barbearia que é o nosso primeiro caso real: a fatura nasce na tela do balcão, o cliente paga e o pagamento aparece na hora. <a href="/casos">Ver o caso →</a></p>
+</div>
+</article>
+<article class="perfil">
+<div class="perfil-foto"><img alt="Mãos em um notebook com uma loja online aberta na tela, durante uma compra" decoding="sync" height="1068" loading="eager" src="/assets/fotos/loja-online.jpg" width="1600"/></div>
+<div>
+<h3>Lojas online</h3>
+<p>No WooCommerce, na Shopify e em outras plataformas, o Bitcoin entra como mais uma opção no checkout, ao lado das formas de pagamento de sempre. Quem compra escolhe e paga sem sair da loja.</p>
+<p>Esse checkout você pode testar agora na <strong>RUA SUPPLY</strong>, a nossa loja de demonstração, com produtos e valores de teste. <a href="/demo">Ver a demonstração →</a></p>
+</div>
+</article>
+<article class="perfil">
+<div class="perfil-foto"><img alt="Mesa de trabalho digital com notebooks e celulares, vista de cima" decoding="sync" height="1067" loading="eager" src="/assets/fotos/mesa-trabalho.jpg" width="1600"/></div>
+<div>
+<h3>Negócios digitais</h3>
+<p>Quem vende serviços ou produtos digitais não tem balcão nem vitrine. Recebe em Bitcoin direto na carteira do negócio, sem processador no meio e sem esperar prazo de liquidação para ver o dinheiro.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="seccao seccao-branca">
+<div class="container">
+<div class="grelha-2 invertida">
+<div>
+<h2>Como trabalhamos</h2>
+<p class="lead">Da primeira conversa ao primeiro pagamento. E o acompanhamento continua depois dele.</p>
+<p><a href="/como-funciona">Ver o processo em detalhe →</a></p>
+</div>
+<div>
+<p><strong>Tudo começa com uma conversa de 30 minutos, gratuita.</strong> Entendemos o seu negócio, como você recebe hoje e o que faz sentido mudar. Sem compromisso: se o Bitcoin não fizer sentido agora, dizemos isso com clareza e não avançamos.</p>
+<p><strong>Depois, criamos a carteira do negócio com você.</strong> As chaves ficam sempre nas suas mãos, a Aceite nunca as vê nem as guarda. Com a carteira pronta, configuramos o BTCPay Server ligado só a ela, em modo de observação: o sistema vê os pagamentos chegando, mas não pode mexer no dinheiro.</p>
+<p><strong>Antes de valer, testamos juntos.</strong> Fazemos um pagamento de teste, ensinamos a sua equipe a confirmar cada venda e deixamos o material de sinalização na loja. Foi esse o caminho da The Boys, a barbearia que é o nosso primeiro caso real.</p>
+<p><strong>E continuamos por perto.</strong> Depois da configuração, o apoio mensal cobre dúvidas e ajustes, para a loja não ficar sozinha com o sistema novo.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="seccao seccao-creme">
+<div class="container">
+<div class="bloco-demo">
+<div class="caixa-foto"><img alt="Cliente pagando com o celular sobre o terminal, numa mesa de café" decoding="sync" height="1067" loading="eager" src="/assets/fotos/pagamento-terminal.jpg" width="1600"/></div>
+<h2>Experimente o fluxo de pagamento</h2>
+<p class="lead">Uma simulação do fluxo completo, fatura criada, cliente pagando com o código e pagamento recebido na carteira da loja. Sem faturas reais, sem pagamentos reais.</p>
+<p>
+<a class="btn btn-primario" href="/demo">Experimentar a demonstração interativa</a>
+<a class="btn btn-secundario" href="https://pay.aceitebitcoin.tech/apps/3gr79rRyAU1Tvo9zmYWy5nMoGL5J/pos" rel="noopener" target="_blank">Abrir a demonstração ao vivo (RUA SUPPLY) ↗</a>
+</p>
+<p class="demo-nota">A RUA SUPPLY é uma loja de demonstração criada pela Aceite para mostrar o ponto de venda, não é um cliente real.</p>
+</div>
+</div>
+</section>
+<section class="seccao seccao-branca">
+<div class="container">
+<h2>Tecnologias e parceiros que usamos</h2>
+<p class="lead">A tecnologia que configuramos nas lojas e a parceira de quem somos afiliados.</p>
+<div class="faixa-parceiros">
+<div class="parceiro">
+<img alt="Símbolo oficial do BTCPay Server" class="marca" decoding="sync" height="512" loading="eager" src="/assets/fotos/btcpay-simbolo.png" width="512"/>
+<h3>BTCPay Server</h3>
+<p><strong>Tecnologia usada.</strong> Software livre e de código aberto para receber pagamentos em Bitcoin, usado por milhares de comerciantes. É a base do recebimento que configuramos. <a href="https://btcpayserver.org" rel="noopener" target="_blank">btcpayserver.org ↗</a> · <a href="/parceiros">Ver tecnologias e parceiros →</a></p>
+</div>
+<div class="parceiro">
+<div class="produtos-trezor">
+<figure>
+<div class="caixa-foto inteira"><img alt="Carteira física Trezor Safe 5" decoding="sync" height="950" loading="eager" src="/assets/fotos/trezor-safe-5.jpg" width="992"/></div>
+<figcaption>Trezor Safe 5</figcaption>
+</figure>
+<figure>
+<div class="caixa-foto inteira"><img alt="Carteira física Trezor Safe 7" decoding="sync" height="768" loading="eager" src="/assets/fotos/trezor-safe-7.jpg" width="1024"/></div>
+<figcaption>Trezor Safe 7</figcaption>
+</figure>
+</div>
+<h3>Trezor</h3>
+<p><strong>Afiliado.</strong> Carteiras físicas de Bitcoin. A Aceite é afiliada da Trezor e recebe uma comissão quando compra através de nosso link, sem custo adicional para você. A compra é feita no site da Trezor. <a href="https://affil.trezor.io/SH16i" rel="noopener" target="_blank">Ver na Trezor ↗</a> · <a href="/parceiros">Ver tecnologias e parceiros →</a></p>
+</div>
+</div>
+</div>
+</section>
+<section class="seccao seccao-verde-clara">
+<div class="container">
+<h2>Onde se pode pagar com Bitcoin</h2>
+<p class="lead">O BTCMap é o mapa comunitário dos locais que aceitam Bitcoin em todo o mundo. Explore o mapa aqui mesmo, sem sair do site, ou abra o BTCMap numa nova janela.</p>
+<div class="mapa-quadro">
+<iframe allowfullscreen="" loading="lazy" src="https://btcmap.org/" title="BTCMap, mapa de locais que aceitam Bitcoin"></iframe>
+</div>
+<p style="margin-top:1em;">
+<a class="btn btn-primario" href="https://btcmap.org/" rel="noopener" target="_blank">Abrir o BTCMap ↗</a>
+</p>
+<p class="demo-nota">O BTCMap é um projeto comunitário e independente, mantido com dados do OpenStreetMap, a Aceite não é responsável pelos locais listados. Antes de ir, confirme com o negócio se continua aceitando Bitcoin. Se o mapa não carregar aqui, use o botão acima para o abrir diretamente.</p>
+</div>
+</section>
+<section class="seccao seccao-creme">
+<div class="container">
+<div class="grelha-2">
+<div>
+<h2>A empresa</h2>
+<p>A Aceite Bitcoin é uma consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Está em fase de validação, trabalhando com os primeiros comerciantes piloto, aprendendo com cada loja e melhorando o acompanhamento. <a href="/sobre">Ler sobre a empresa →</a></p>
+<p>Não vendemos cripto. Ensinamos comerciantes a receber sem intermediário. <a href="/casos">Ver os casos →</a></p>
+</div>
+<div>
+<h2>Contato</h2>
+<p><strong>E-mail:</strong> <a href="mailto:contacto@aceitebitcoin.tech">contacto@aceitebitcoin.tech</a><br/>
+<strong>WhatsApp:</strong> <a href="https://wa.me/5562996121939" rel="noopener" target="_blank">+55 62 99612-1939</a><br/>
+<strong>Instagram:</strong> <a href="https://www.instagram.com/_aceitebitcoin" rel="noopener" target="_blank">@_aceitebitcoin</a></p>
+<p><a class="btn btn-primario" href="/servicos/conversa-inicial">Marcar conversa inicial gratuita</a></p>
+</div>
+</div>
+</div>
+</section>
+</section>
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <div class="rodape-grade">
-      <div class="rodape-logo">
-        <img src="/assets/logo-horizontal-cream.png" alt="Aceite Bitcoin" width="220" height="36">
-        <p>Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Não vendemos cripto. Ensinamos a receber sem intermediário.</p>
-        <p><a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a></p>
-      </div>
-      <div>
-        <h4>Serviços</h4>
-        <ul>
-          <li><a href="/produtos">Todos os serviços e materiais</a></li>
-          <li><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
-          <li><a href="/servicos/carteiras">Carteiras e autocustódia</a></li>
-          <li><a href="/servicos/btcpay">BTCPay Server</a></li>
-          <li><a href="/servicos/material-sinalizacao">Material de sinalização</a></li>
-          <li><a href="/vendas">Página de vendas</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Aceite</h4>
-        <ul>
-          <li><a href="/sobre">Sobre</a></li>
-          <li><a href="/como-funciona">Como funciona</a></li>
-          <li><a href="/parceiros">Parceiros</a></li>
-          <li><a href="/casos">Casos</a></li>
-          <li><a href="/seguranca">Segurança e não custódia</a></li>
-          <li><a href="/glossario">Glossário</a></li>
-          <li><a href="/faq">FAQ</a></li>
-          <li><a href="/apoiar">Apoiar a Aceite</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contacto</h4>
-        <ul>
-          <li><a href="mailto:contacto@aceitebitcoin.tech">contacto@aceitebitcoin.tech</a></li>
-          <li><a href="https://wa.me/5562996121939" target="_blank" rel="noopener">WhatsApp: +55 62 99612-1939</a></li>
-          <li><a href="https://www.instagram.com/_aceitebitcoin" target="_blank" rel="noopener">Instagram: @_aceitebitcoin</a></li>
-          <li><a href="/contacto">Formulário de contacto</a></li>
-        </ul>
-        <h4 style="margin-top: 1.4em;">Legal</h4>
-        <ul>
-          <li><a href="/privacidade">Privacidade</a></li>
-          <li><a href="/cookies">Cookies</a></li>
-          <li><a href="/termos">Termos</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="rodape-fundo">
-      <p>© <span data-ano>2026</span> Aceite Bitcoin. Empresa em fase de constituição — denominação legal, NIF e morada serão publicados após a constituição. <span class="etiqueta-confirmar">[CONFIRMAR]</span></p>
-      <p><a href="https://github.com/aceitebitcoincontact-maker/aceite-bitcoin-site" target="_blank" rel="noopener">Código do site no GitHub</a></p>
-    </div>
-  </div>
+<div class="container">
+<div class="rodape-grade">
+<div class="rodape-logo">
+<img alt="Aceite Bitcoin" height="98" src="/assets/logo-horizontal-cream.png" width="615"/>
+<p>Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Não vendemos cripto. Ensinamos a receber sem intermediário.</p>
+<p><strong>Adote o futuro. Aceite Bitcoin.</strong></p>
+<p><a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a></p>
+</div>
+<div>
+<h4>Serviços</h4>
+<ul>
+<li><a href="/servicos">Todos os serviços</a></li>
+<li><a href="/produtos">Produtos físicos</a></li>
+<li><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
+<li><a href="/servicos/carteiras">Carteiras e autocustódia</a></li>
+<li><a href="/servicos/btcpay">BTCPay Server</a></li>
+<li><a href="/servicos/material-sinalizacao">Material de sinalização</a></li>
+<li><a href="/vendas">Página de vendas</a></li>
+</ul>
+</div>
+<div>
+<h4>Aceite</h4>
+<ul>
+<li><a href="/sobre">Sobre</a></li>
+<li><a href="/como-funciona">Como funciona</a></li>
+<li><a href="/parceiros">Tecnologias e parceiros que usamos</a></li>
+<li><a href="/casos">Casos</a></li>
+<li><a href="/seguranca">Segurança e não custódia</a></li>
+<li><a href="/glossario">Glossário</a></li>
+<li><a href="/faq">FAQ</a></li>
+<li><a href="/apoiar">Apoiar a Aceite</a></li>
+</ul>
+</div>
+<div>
+<h4>Contato</h4>
+<ul>
+<li><a href="mailto:contacto@aceitebitcoin.tech">contacto@aceitebitcoin.tech</a></li>
+<li><a href="https://wa.me/5562996121939" rel="noopener" target="_blank">WhatsApp: +55 62 99612-1939</a></li>
+<li><a href="https://www.instagram.com/_aceitebitcoin" rel="noopener" target="_blank">Instagram: @_aceitebitcoin</a></li>
+<li><a href="/contato">Formulário de contato</a></li>
+</ul>
+<h4 style="margin-top:1.4em;">Legal</h4>
+<ul>
+<li><a href="/privacidade">Privacidade</a></li>
+<li><a href="/cookies">Cookies</a></li>
+<li><a href="/termos">Termos</a></li>
+</ul>
+</div>
+</div>
+<div class="rodape-fundo">
+<p>© <span data-ano="">2026</span> Aceite Bitcoin. Empresa em fase de constituição. Razão social, CNPJ e endereço serão publicados após a constituição. <span class="etiqueta-confirmar">[CONFIRMAR]</span></p>
+</div>
+</div>
 </footer>
-<script src="/main.js"></script>
-<script src="/demo.js"></script>
+
+<div aria-label="Marcar conversa inicial gratuita" class="barra-movel" role="region">
+<img alt="" aria-hidden="true" height="98" src="/assets/logo-horizontal-cream.png" width="615"/>
+<a class="btn btn-primario" href="/servicos/conversa-inicial">Marcar conversa inicial gratuita</a>
+</div>
 </body>
 </html>

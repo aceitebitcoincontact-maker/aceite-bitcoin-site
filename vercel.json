@@ -1,1 +1,58 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","cleanUrls":true,"headers":[{"headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"X-Frame-Options","value":"SAMEORIGIN"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"},{"key":"Permissions-Policy","value":"camera=(), microphone=(), geolocation=()"}],"source":"/(.*)"}],"rewrites":[{"destination":"/assets/logo-stacked-green.png","source":"/favicon.ico"},{"destination":"/servicos/:pagina.html","source":"/servicos/:pagina"},{"destination":"/:pagina.html","source":"/:pagina"}],"trailingSlash":false}
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "headers": [
+    {
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        }
+      ],
+      "source": "/(.*)"
+    }
+  ],
+  "rewrites": [
+    {
+      "destination": "/assets/logo-stacked-green.png",
+      "source": "/favicon.ico"
+    },
+    {
+      "destination": "/servicos/:pagina.html",
+      "source": "/servicos/:pagina"
+    },
+    {
+      "destination": "/:pagina.html",
+      "source": "/:pagina"
+    }
+  ],
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/contacto",
+      "destination": "/contato",
+      "permanent": true
+    },
+    {
+      "source": "/marcas",
+      "destination": "/parceiros",
+      "permanent": true
+    }
+  ]
+}
