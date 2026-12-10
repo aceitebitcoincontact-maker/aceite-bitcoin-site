@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demonstração interativa — Aceite Bitcoin</title>
+  <meta name="description" content="Demonstração interativa do fluxo de pagamento em Bitcoin: fatura criada, cliente a pagar e pagamento recebido na carteira da loja. Simulação, sem pagamentos reais.">
+  <link rel="icon" href="/assets/logo-stacked-green.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="/"><img src="/assets/logo-horizontal-green.png" alt="Aceite Bitcoin" width="220" height="36"></a>
+    <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav-principal" aria-label="Navegação principal">
+      <ul>
+        <li><a href="/">Início</a></li>
+        <li><a href="/como-funciona">Como funciona</a></li>
+        <li class="tem-sub"><a href="/produtos">Serviços ▾</a>
+          <div class="sub">
+            <a href="/servicos/conversa-inicial">Conversa inicial gratuita</a>
+            <a href="/servicos/carteiras">Carteiras e autocustódia</a>
+            <a href="/servicos/btcpay">BTCPay Server</a>
+            <a href="/servicos/material-sinalizacao">Material de sinalização</a>
+          </div>
+        </li>
+        <li><a href="/produtos">Produtos</a></li>
+        <li><a href="/parceiros">Parceiros</a></li>
+        <li><a href="/casos">Casos</a></li>
+        <li><a href="/faq">FAQ</a></li>
+        <li><a href="/contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="header-acoes">
+      <a class="btn btn-apoiar" href="/apoiar">♥ Apoiar a Aceite</a>
+      <a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="seccao seccao-creme">
+    <div class="container">
+      <div class="cabecalho-seccao revelar">
+        <span class="etiqueta">Demonstração interativa</span>
+        <h1>O fluxo de pagamento, passo a passo</h1>
+        <p class="lead">Esta é uma simulação: não cria faturas reais, não recebe pagamentos e o código apresentado é ilustrativo. Serve para perceber, em segundos, como um cliente paga e como a loja confirma a venda.</p>
+      </div>
+
+      <div class="demo revelar" id="demo-pagamento">
+        <div class="demo-topo">
+          <img src="/assets/logo-horizontal-cream.png" alt="Aceite Bitcoin" height="30">
+          <span class="demo-titulo">Pagamento ao balcão — demonstração</span>
+        </div>
+        <div class="demo-corpo">
+          <div class="demo-passos">
+            <div class="demo-passo ativo">1 · Fatura criada</div>
+            <div class="demo-passo">2 · Cliente paga</div>
+            <div class="demo-passo">3 · Pagamento recebido</div>
+          </div>
+          <div class="demo-fatura">
+            <div>
+              <div class="demo-produto"><span>Venda ao balcão (demonstração)</span><strong>0,00100000 BTC</strong></div>
+              <div class="demo-produto"><span>Taxa de processamento do intermediário</span><strong>0 BTC</strong></div>
+              <div class="demo-total"><span>Total a pagar</span><span>0,00100000 BTC</span></div>
+              <p class="demo-nota">Valores de demonstração. Numa venda real, o valor é o preço do seu produto e o pagamento vai direto para a carteira da loja.</p>
+              <div class="demo-botoes">
+                <button class="btn btn-primario" id="demo-simular" type="button">Simular pagamento do cliente</button>
+                <button class="btn btn-secundario" id="demo-repor" type="button" hidden>Recomeçar</button>
+                <button class="btn btn-secundario" id="demo-som" type="button" aria-pressed="true">🔔 Som ligado</button>
+              </div>
+            </div>
+            <div class="demo-qr">
+              <svg class="qr-desenho" viewBox="0 0 200 200" role="img" aria-label="Código ilustrativo de demonstração, sem valor">
+                <rect class="qr-fundo" x="0" y="0" width="200" height="200"></rect>
+                <g>
+                  <rect x="16" y="16" width="44" height="44" fill="none" stroke="#123F31" stroke-width="6"></rect>
+                  <rect x="26" y="26" width="24" height="24"></rect>
+                  <rect x="140" y="16" width="44" height="44" fill="none" stroke="#123F31" stroke-width="6"></rect>
+                  <rect x="150" y="26" width="24" height="24"></rect>
+                  <rect x="16" y="140" width="44" height="44" fill="none" stroke="#123F31" stroke-width="6"></rect>
+                  <rect x="26" y="150" width="24" height="24"></rect>
+                  <rect x="72" y="16" width="12" height="12"></rect><rect x="96" y="28" width="12" height="12"></rect>
+                  <rect x="72" y="44" width="12" height="12"></rect><rect x="108" y="16" width="12" height="12"></rect>
+                  <rect x="84" y="60" width="12" height="12"></rect><rect x="120" y="48" width="12" height="12"></rect>
+                  <rect x="72" y="84" width="12" height="12"></rect><rect x="96" y="72" width="12" height="12"></rect>
+                  <rect x="120" y="84" width="12" height="12"></rect><rect x="140" y="72" width="12" height="12"></rect>
+                  <rect x="164" y="96" width="12" height="12"></rect><rect x="72" y="108" width="12" height="12"></rect>
+                  <rect x="96" y="120" width="12" height="12"></rect><rect x="120" y="108" width="12" height="12"></rect>
+                  <rect x="140" y="120" width="12" height="12"></rect><rect x="164" y="132" width="12" height="12"></rect>
+                  <rect x="84" y="140" width="12" height="12"></rect><rect x="108" y="140" width="12" height="12"></rect>
+                  <rect x="132" y="152" width="12" height="12"></rect><rect x="72" y="164" width="12" height="12"></rect>
+                  <rect x="96" y="164" width="12" height="12"></rect><rect x="120" y="172" width="12" height="12"></rect>
+                  <rect x="152" y="164" width="12" height="12"></rect><rect x="172" y="172" width="12" height="12"></rect>
+                </g>
+              </svg>
+              <p class="demo-valor">0,00100000 <small>BTC</small></p>
+              <p class="demo-nota"><strong>Código ilustrativo — demonstração, sem valor.</strong><br>Não pague este código: não corresponde a nenhuma fatura real.</p>
+            </div>
+          </div>
+          <div class="demo-estado espera" id="demo-estado">Fatura criada. Mostre o código ao cliente para ele pagar.</div>
+          <div class="demo-progresso"><div id="demo-progresso"></div></div>
+          <p class="demo-nota">O som do sinal de “pagamento recebido” só toca depois de carregar no botão e pode ser desligado. Nunca há som automático neste site.</p>
+        </div>
+      </div>
+
+      <div class="grelha-2" style="margin-top: 2.4em;">
+        <article class="cartao revelar">
+          <h3>O que acontece numa venda real</h3>
+          <ol>
+            <li>A loja cria a fatura no ponto de venda, com o valor da compra.</li>
+            <li>O cliente lê o código com a carteira dele e confirma o pagamento.</li>
+            <li>O pagamento vai direto para a carteira da loja. A loja vê a confirmação no ecrã e entrega o produto.</li>
+            <li>Não há estorno: um pagamento confirmado não pode ser revertido por terceiros.</li>
+          </ol>
+        </article>
+        <article class="cartao revelar">
+          <h3>Ver uma loja a funcionar ao vivo</h3>
+          <p>A loja <strong>RUA SUPPLY</strong> é uma loja de demonstração criada pela Aceite para mostrar o ponto de venda do BTCPay Server em funcionamento. Pode abrir a loja, escolher um produto e ver a página de pagamento real — sem pagar nada, porque a demonstração fica por pagar.</p>
+          <p><strong>RUA SUPPLY não é um cliente real</strong> — é uma demonstração.</p>
+          <p><a class="btn btn-secundario" href="https://pay.aceitebitcoin.tech/apps/3gr79rRyAU1Tvo9zmYWy5nMoGL5J/pos" target="_blank" rel="noopener">Abrir a demonstração ao vivo ↗</a></p>
+        </article>
+      </div>
+
+      <div class="caixa-info revelar">
+        <strong>Quer receber assim na sua loja?</strong> O primeiro passo é uma conversa inicial gratuita de 30 minutos. <a href="/servicos/conversa-inicial">Marcar conversa →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="rodape-grade">
+      <div class="rodape-logo">
+        <img src="/assets/logo-horizontal-cream.png" alt="Aceite Bitcoin" width="220" height="36">
+        <p>Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Não vendemos cripto. Ensinamos a receber sem intermediário.</p>
+        <p><a class="btn btn-apoiar" href="/apoiar">♥ Apoiar a Aceite</a></p>
+      </div>
+      <div>
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
+          <li><a href="/servicos/carteiras">Carteiras e autocustódia</a></li>
+          <li><a href="/servicos/btcpay">BTCPay Server</a></li>
+          <li><a href="/servicos/material-sinalizacao">Material de sinalização</a></li>
+          <li><a href="/vendas">Página de vendas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Aceite</h4>
+        <ul>
+          <li><a href="/sobre">Sobre</a></li>
+          <li><a href="/como-funciona">Como funciona</a></li>
+          <li><a href="/parceiros">Parceiros</a></li>
+          <li><a href="/casos">Casos</a></li>
+          <li><a href="/seguranca">Segurança e não custódia</a></li>
+          <li><a href="/glossario">Glossário</a></li>
+          <li><a href="/faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:contacto@aceitebitcoin.tech">contacto@aceitebitcoin.tech</a></li>
+          <li><a href="https://wa.me/5562996121939" target="_blank" rel="noopener">WhatsApp: +55 62 99612-1939</a></li>
+          <li><a href="https://www.instagram.com/_aceitebitcoin" target="_blank" rel="noopener">Instagram: @_aceitebitcoin</a></li>
+          <li><a href="/contacto">Formulário de contacto</a></li>
+        </ul>
+        <h4 style="margin-top: 1.4em;">Legal</h4>
+        <ul>
+          <li><a href="/privacidade">Privacidade</a></li>
+          <li><a href="/cookies">Cookies</a></li>
+          <li><a href="/termos">Termos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape-fundo">
+      <p>© <span data-ano>2026</span> Aceite Bitcoin. Empresa em fase de constituição — denominação legal, NIF e morada serão publicados após a constituição. <span class="etiqueta-confirmar">[CONFIRMAR]</span></p>
+      <p><a href="https://github.com/aceitebitcoincontact-maker/aceite-bitcoin-site" target="_blank" rel="noopener">Código do site no GitHub</a></p>
+    </div>
+  </div>
+</footer>
+<script src="/main.js"></script>
+<script src="/demo.js"></script>
+</body>
+</html>
