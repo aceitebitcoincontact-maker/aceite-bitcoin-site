@@ -546,3 +546,41 @@ main{padding-top:82px}
 }
 /* O desfoque do cabeçalho prenderia o painel fixo dentro da cápsula: desliga-se com o menu aberto */
 @media (max-width:1080px){body.menu-aberto .site-header .container{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--verde-escuro)}}
+
+/* ===== Fundos com a identidade de cada serviço ===== */
+.btcpay-anim{display:inline-flex;align-items:center;justify-content:center;width:84px;height:116px;border-radius:24px;background:#0D2E24;flex:0 0 auto}
+.btcpay-anim svg{width:42px;height:76px;overflow:visible}
+.btcpay-anim .q{opacity:0;transform-box:fill-box;transform-origin:center;animation:btc-peca 8s infinite ease-in-out}
+.btcpay-anim .q2{animation-delay:.2s}.btcpay-anim .q3{animation-delay:.4s}.btcpay-anim .q4{animation-delay:.6s}.btcpay-anim .q5{animation-delay:.8s}
+@keyframes btc-peca{0%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(.4)}14%,60%{opacity:1;transform:none}76%,100%{opacity:0;transform:translate(var(--ex),var(--ey)) rotate(calc(var(--r)*-1)) scale(.5)}}
+@media (prefers-reduced-motion:reduce){.btcpay-anim .q{animation:none;opacity:1}}
+
+.fundo-btcpay,.fundo-trezor{overflow:hidden}
+.fundo-btcpay .marca-fundo,.fundo-trezor .marca-fundo{position:absolute;z-index:-1;pointer-events:none}
+.fundo-btcpay .marca-fundo{top:-40px;right:clamp(-60px,-2vw,0px);width:clamp(180px,24vw,330px);opacity:.22;transform:rotate(12deg)}
+.fundo-btcpay .marca-fundo svg{width:100%;height:auto;display:block}
+.fundo-trezor::before{background:var(--verde-escuro)!important}
+.fundo-trezor .marca-fundo{top:clamp(-30px,-1vw,10px);right:clamp(-40px,1vw,40px);width:clamp(200px,30vw,420px);transform:rotate(-8deg);filter:drop-shadow(0 30px 40px rgba(12,46,35,.45))}
+.fundo-trezor .marca-fundo img{width:100%;height:auto;display:block}
+.fundo-trezor .cabecalho-seccao{max-width:min(640px,58%)}
+@media (max-width:760px){
+  .fundo-btcpay .marca-fundo{width:150px;top:-10px;right:-30px;opacity:.16}
+  .fundo-trezor .cabecalho-seccao{max-width:none}
+  .fundo-trezor .marca-fundo{width:150px;top:-6px;right:-34px;opacity:.28}
+}
+.cta-btcpay{position:relative;overflow:hidden;isolation:isolate}
+.cta-btcpay .marca-fundo{position:absolute;z-index:-1;right:6%;top:50%;width:150px;transform:translateY(-50%) rotate(12deg);opacity:.2;pointer-events:none}
+.cta-btcpay .marca-fundo svg{width:100%;height:auto;display:block}
+/* ajustes de posição: a marca inteira, abaixo do cabeçalho em cápsula */
+.fundo-btcpay::after,.fundo-trezor::after{display:none}
+.fundo-btcpay .marca-fundo{top:120px;right:clamp(24px,7vw,120px);width:clamp(150px,17vw,230px);opacity:.3}
+.fundo-trezor .marca-fundo{top:118px;right:clamp(10px,5vw,90px);width:clamp(200px,25vw,340px)}
+@media (max-width:760px){
+  .fundo-btcpay .marca-fundo{top:96px;right:-22px;width:110px;opacity:.2}
+  .fundo-trezor .marca-fundo{top:92px;right:-30px;width:140px;opacity:.3}
+}
+@media (max-width:760px){
+  .fundo-trezor::before{background:var(--verde-claro)!important}
+  .fundo-trezor .marca-fundo{opacity:.22;filter:none}
+  .fundo-btcpay .marca-fundo{opacity:.14}
+}
