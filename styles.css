@@ -370,7 +370,7 @@ strong{font-weight:var(--fw-titulo)}
   .header-inner{gap:10px}
   .header-acoes{margin-left:4px}
 }
-@media (max-width:1380px){
+@media (max-width:1080px){
   .nav-principal{display:none;position:absolute;top:100%;left:0;right:0;background:var(--verde-escuro);border-top:1px solid rgba(250,248,237,.15);padding:12px 20px 20px;box-shadow:0 18px 30px rgba(12,46,35,.35)}
   .nav-principal.aberto{display:block}
   .nav-principal ul{flex-direction:column;align-items:stretch}
@@ -462,7 +462,7 @@ strong{font-weight:var(--fw-titulo)}
 .header-inner{min-height:62px}
 main{padding-top:82px}
 .pagina>section:first-child,.pagina>.heroi:first-child{margin-top:-82px;padding-top:calc(82px + 24px)}
-@media (max-width:1380px){
+@media (max-width:1080px){
   .nav-principal{top:calc(100% + 10px);border-radius:var(--r-medio);border-top:0}
 }
 
@@ -470,3 +470,31 @@ main{padding-top:82px}
 @media (max-width:860px){
   .barra-movel{left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom,0px));border-radius:var(--r-pilula);padding:8px 8px 8px 18px;box-shadow:0 10px 30px rgba(12,46,35,.35)}
 }
+
+/* ==========================================================================
+   Revisão geral (10/12/2026): menos repetição, mais leve e moderno.
+   ========================================================================== */
+/* Menu cabe numa linha a partir de 1080 px; no celular fica só o botão principal */
+.nav-principal a{font-size:.92rem;padding:.55em .8em}
+.nav-principal a.ativo{background:var(--creme);color:var(--verde-escuro)}
+@media (max-width:1080px){
+  .header-acoes{display:flex;margin-left:auto}
+  .header-acoes .btn{padding:.55em 1.1em;font-size:.88rem;min-height:40px}
+}
+@media (max-width:520px){.header-acoes{display:none}.menu-botao{margin-left:auto}}
+/* Botão «Apoiar»: mesmo verde AA do botão principal */
+.btn-apoiar{background:#0C7A49;border-color:#0C7A49}
+.btn-apoiar:hover{background:#0A6A3F;border-color:#0A6A3F}
+
+/* Abertura das páginas internas: título maior e um círculo suave da marca */
+.pagina>section.seccao:first-child{position:relative;overflow:hidden;isolation:isolate}
+.pagina>section.seccao:first-child::before{content:"";position:absolute;z-index:-1;width:clamp(320px,46vw,640px);aspect-ratio:1;border-radius:50%;background:var(--verde-claro);top:clamp(-260px,-14vw,-120px);right:clamp(-220px,-10vw,-80px)}
+.pagina>section.seccao:first-child::after{content:"";position:absolute;z-index:-1;width:clamp(70px,8vw,120px);aspect-ratio:1;border-radius:50%;background:var(--lima);top:clamp(150px,18vw,260px);right:clamp(40px,22vw,360px);opacity:.9}
+.pagina>section.seccao:first-child .cabecalho-seccao h1{font-size:clamp(2.3rem,5.4vw,3.8rem);letter-spacing:-.025em}
+@media (max-width:640px){.pagina>section.seccao:first-child::after{display:none}}
+
+/* Apelo final: sem logotipo repetido, com título e mais ar */
+.cta-final{padding:clamp(26px,4vw,44px) clamp(24px,4vw,48px);gap:24px}
+.cta-final p{font-size:1.02rem;max-width:44ch}
+.cta-final p strong{display:block;color:var(--branco);font-size:clamp(1.35rem,2.4vw,1.8rem);font-weight:var(--fw-destaque);line-height:1.15;margin-bottom:.35em}
+.cta-final .btn{padding:.95em 1.8em;font-size:1rem}
