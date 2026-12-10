@@ -77,7 +77,7 @@ para compartilhar links). Diferenças em relação ao protótipo:
 - Repositório GitHub: `aceitebitcoincontact-maker/aceite-bitcoin-site`
 - Vercel: projeto ligado ao repositório, equipa “grupo Aceite Bitcoin”. Cada push no `main` faz deploy automático.
 - `vercel.json`: URLs limpos (ex.: `/parceiros` → `parceiros.html`), redirecionamentos, cabeçalhos de segurança (incluindo CSP) e cache dos arquivos.
-- SEO: `sitemap.xml`, `robots.txt`, imagem de partilha `assets/social.jpg` (1200×630), ícones `assets/icone-*.png` e `apple-touch-icon.png`, `site.webmanifest` e dados estruturados da empresa na página inicial. Todos feitos a partir dos logotipos oficiais.
+- SEO: `sitemap.xml`, `robots.txt`, imagem de compartilhamento `assets/social.jpg` (1200×630), ícones `assets/icone-*.png` e `apple-touch-icon.png`, `site.webmanifest` e dados estruturados da empresa na página inicial. Todos feitos a partir dos logotipos oficiais.
 
 ## Desenvolvimento local
 
