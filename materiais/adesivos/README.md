@@ -21,3 +21,9 @@ A escala é 1 unidade = 0,1 mm, e o tamanho final vai declarado em milímetros n
 ## Para refazer ou ajustar
 
 O script `gerar.py` monta os arquivos e precisa de `fonttools` e da Poppins (Medium e Bold), que tem licença OFL.
+
+## Bandeira: logótipo oficial
+
+A bandeira usa o logótipo oficial empilhado na versão creme (`assets/logo-stacked-cream.png`), sem recriação.
+Esse ficheiro tem só 285 × 292 px: serve para a prévia, mas **não para impressão em tecido**.
+Antes de mandar para a gráfica, trocar pelo original vetorial do logótipo (AI/SVG com o texto em curvas). [CONFIRMAR]

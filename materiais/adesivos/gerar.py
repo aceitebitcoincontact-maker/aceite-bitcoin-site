@@ -122,8 +122,12 @@ def bandeira():
     c.append(f'<rect x="200" y="880" width="200" height="4" rx="2" fill="{LIMA}" opacity=".7"/>')
     c.append(texto('Pague com a carteira', 300, 990, 40, 'Medium', CREME, 'middle'))
     c.append(texto('direto para a loja', 300, 1045, 40, 'Medium', CREME, 'middle'))
-    c.append(simbolo(300, 1250, 110, LIMA))
-    c.append(texto('aceitebitcoin.tech', 300, 1385, 38, 'Medium', LIMA, 'middle'))
+    # logótipo oficial empilhado, versão creme (ficheiro original do site, sem recriação)
+    import base64
+    png = base64.b64encode(open(os.path.join(AQUI, '..', '..', 'assets', 'logo-stacked-cream.png'), 'rb').read()).decode()
+    lw = 220; lh = lw * 292 / 285
+    c.append(f'<image x="{300 - lw/2:.1f}" y="{1135:.1f}" width="{lw}" height="{lh:.1f}" href="data:image/png;base64,{png}"/>')
+    c.append(texto('aceitebitcoin.tech', 300, 1430, 34, 'Medium', CREME, 'middle'))
     salvar('aceitamos-bitcoin-bandeira.svg',
            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}mm" height="{H}mm">\n'
            f'<title>Bandeira Aceitamos Bitcoin — Aceite Bitcoin</title>\n' + '\n'.join(c) + '\n</svg>\n')
