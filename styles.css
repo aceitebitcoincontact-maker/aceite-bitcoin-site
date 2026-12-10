@@ -587,3 +587,19 @@ main{padding-top:82px}
 
 /* Sem círculos decorativos nas aberturas das páginas internas */
 .pagina>section.seccao:first-child::before,.pagina>section.seccao:first-child::after{display:none!important}
+/* Cartão do BTCPay mais compacto, animação sem quadro verde */
+.cartao-btcpay{display:inline-flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--borda);border-radius:var(--r-medio);padding:14px 26px 14px 18px}
+.cartao-btcpay .cb-nome{font-weight:700;font-size:1.3rem;color:var(--verde-escuro);margin:0;line-height:1.1}
+.cartao-btcpay .cb-sub{font-weight:600;font-size:.95rem;color:var(--cinza);margin:0}
+.btcpay-anim{width:46px;height:76px;background:none;border-radius:0}
+.btcpay-anim svg{width:40px;height:72px}
+/* B do fundo: cores cheias e a mesma animação de montar e desmontar */
+.fundo-btcpay .marca-fundo{opacity:1}
+.fundo-btcpay .marca-fundo svg{overflow:visible}
+.fundo-btcpay .marca-fundo .q{opacity:0;transform-box:fill-box;transform-origin:center;animation:btc-peca 8s infinite ease-in-out}
+.fundo-btcpay .marca-fundo .q2{animation-delay:.2s}.fundo-btcpay .marca-fundo .q3{animation-delay:.4s}.fundo-btcpay .marca-fundo .q4{animation-delay:.6s}.fundo-btcpay .marca-fundo .q5{animation-delay:.8s}
+.fundo-btcpay .marca-fundo rect{fill:#0D2E24}
+@media (prefers-reduced-motion:reduce){.fundo-btcpay .marca-fundo .q{animation:none;opacity:1}}
+@media (max-width:760px){.fundo-btcpay .marca-fundo{opacity:.3}}
+/* sem o quadro escuro, a peça branca do B ficaria invisível no fundo claro */
+.btcpay-anim rect,.fundo-btcpay .marca-fundo rect{fill:#1E7A44}
