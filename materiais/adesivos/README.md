@@ -9,6 +9,7 @@ A escala é 1 unidade = 0,1 mm, e o tamanho final vai declarado em milímetros n
 | `aceitamos-bitcoin-horizontal-claro.svg` | Pílula creme com contorno, para vidro escuro | 142 × 56 mm |
 | `aceitamos-bitcoin-redondo.svg` | Redondo, para porta e caixa | 100 mm de diâmetro |
 | `aceitamos-bitcoin-porta.svg` | Vertical de cantos arredondados, para porta de vidro | 90 × 130 mm |
+| `aceitamos-bitcoin-bandeira.svg` | Bandeira vertical de tecido, com bainha para bastão no topo (escala 1 unidade = 1 mm) | 600 × 1500 mm, proporção 2:5 — medida final [CONFIRMAR] |
 
 ## O que vai em cada adesivo
 

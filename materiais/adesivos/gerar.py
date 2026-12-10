@@ -109,3 +109,22 @@ def porta():
     c.append(texto('aceitebitcoin.tech', 355, 1204, 42, 'Medium', LIMA))
     salvar('aceitamos-bitcoin-porta.svg', svg(W, H, '\n'.join(c), 'Aceitamos Bitcoin — Aceite Bitcoin'))
 porta()
+
+# 4) Bandeira vertical de tecido — proporção 2:5 (medida final [CONFIRMAR]); aqui 1 unidade = 1 mm, 600 x 1500
+def bandeira():
+    W, H = 600, 1500; c = []
+    c.append(f'<rect x="0" y="0" width="{W}" height="{H}" rx="40" fill="{VERDE_ESCURO}"/>')
+    c.append(f'<rect x="0" y="0" width="{W}" height="70" fill="{VERDE_ESCURO}"/>')  # bainha do bastão
+    c.append(f'<rect x="0" y="66" width="{W}" height="3" fill="{VERDE}" opacity=".5"/>')
+    c.append(moeda_bitcoin(300, 330, 150))
+    c.append(texto('Aceitamos', 300, 640, 82, 'Medium', CREME, 'middle'))
+    c.append(texto('Bitcoin', 300, 780, 128, 'Bold', CREME, 'middle'))
+    c.append(f'<rect x="200" y="880" width="200" height="4" rx="2" fill="{LIMA}" opacity=".7"/>')
+    c.append(texto('Pague com a carteira', 300, 990, 40, 'Medium', CREME, 'middle'))
+    c.append(texto('direto para a loja', 300, 1045, 40, 'Medium', CREME, 'middle'))
+    c.append(simbolo(300, 1250, 110, LIMA))
+    c.append(texto('aceitebitcoin.tech', 300, 1385, 38, 'Medium', LIMA, 'middle'))
+    salvar('aceitamos-bitcoin-bandeira.svg',
+           f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}mm" height="{H}mm">\n'
+           f'<title>Bandeira Aceitamos Bitcoin — Aceite Bitcoin</title>\n' + '\n'.join(c) + '\n</svg>\n')
+bandeira()
