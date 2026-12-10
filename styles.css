@@ -603,3 +603,12 @@ main{padding-top:82px}
 @media (max-width:760px){.fundo-btcpay .marca-fundo{opacity:.3}}
 /* sem o quadro escuro, a peça branca do B ficaria invisível no fundo claro */
 .btcpay-anim rect,.fundo-btcpay .marca-fundo rect{fill:#1E7A44}
+
+/* Botões mais compactos no celular */
+@media (max-width:640px){
+  .btn{font-size:.9rem;padding:.62em 1.25em;min-height:42px;line-height:1.25}
+  .btn-grande,.cta-final .btn{font-size:.95rem;padding:.7em 1.4em}
+  .bloco-demo p .btn,.cartao p .btn{margin:0 6px 8px 0}
+  .barra-movel .btn{font-size:.88rem;padding:.6em 1em;min-height:40px}
+  .barra-movel img{height:20px;width:auto}
+}
