@@ -64,7 +64,7 @@ para compartilhar links). Diferenças em relação ao protótipo:
 
 - **Vídeo:** não há vídeo na home. Está previsto um vídeo curto do fluxo de pagamento, gravado numa loja real — assinalado como nota na página `/demo`. Não há filmagem real disponível; nunca fingir um vídeo.
 - **Doação (Apoiar):** destino da doação (carteira/ligação de pagamento BTCPay) por definir pelo Lucas. Botão desativado até lá. Sem QR fixo, sem valores fixos.
-- **Casos:** a página nomeia a The Boys como primeiro caso real. Confirmar por escrito a autorização do parceiro antes de publicar; foto real, site e resultados continuam `[CONFIRMAR]`.
+- **Casos:** a The Boys autorizou o uso do nome, do logotipo e do site (10/12/2026). O logotipo está em `assets/parceiros/the-boys-logo.webp` e o link aponta para theboysgyn.github.io. Fotos da barbearia e resultados continuam `[CONFIRMAR]`. A página não diz a cidade (regra da marca), embora o site da barbearia diga.
 - **Material de sinalização:** fotografia real do material instalado, dimensões e materiais exatos.
 - **Parceiros:** firma de advocacia por escolher.
 - **Legal:** denominação legal, NIF, morada, lei aplicável e foro — a publicar após a constituição da empresa.

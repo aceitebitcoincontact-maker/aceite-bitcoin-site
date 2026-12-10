@@ -498,3 +498,12 @@ main{padding-top:82px}
 .cta-final p{font-size:1.02rem;max-width:44ch}
 .cta-final p strong{display:block;color:var(--branco);font-size:clamp(1.35rem,2.4vw,1.8rem);font-weight:var(--fw-destaque);line-height:1.15;margin-bottom:.35em}
 .cta-final .btn{padding:.95em 1.8em;font-size:1rem}
+
+/* Caso em destaque (Casos): cartão escuro com o logotipo do parceiro */
+.caso-destaque{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:center;background:#111317;color:#E9ECEF;border-radius:var(--r-grande);padding:clamp(22px,4vw,48px);margin:0 0 32px;overflow:hidden}
+.caso-destaque h2{color:#fff;font-size:clamp(1.6rem,3vw,2.2rem)}
+.caso-destaque p{color:#D5DAE0}
+.caso-destaque .etiqueta{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25)}
+.caso-logo{background:#1A1C21;border-radius:var(--r-medio);padding:clamp(12px,3vw,28px);display:flex;align-items:center;justify-content:center}
+.caso-logo img{width:100%;height:auto;max-width:440px}
+@media (max-width:760px){.caso-destaque{grid-template-columns:1fr}}
