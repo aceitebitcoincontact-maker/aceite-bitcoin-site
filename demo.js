@@ -75,7 +75,7 @@
   if (botaoSom) {
     botaoSom.addEventListener('click', function () {
       somLigado = !somLigado;
-      botaoSom.textContent = somLigado ? '🔔 Som ligado' : '🔕 Som desligado';
+      botaoSom.textContent = somLigado ? 'Som ligado' : 'Som desligado';
       botaoSom.setAttribute('aria-pressed', somLigado ? 'true' : 'false');
     });
   }

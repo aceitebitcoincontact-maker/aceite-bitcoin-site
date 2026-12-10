@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Como funciona — Aceite Bitcoin</title>
   <meta name="description" content="Do primeiro contacto ao primeiro pagamento em Bitcoin: conversa inicial, configuração acompanhada e recebimento ao balcão e online.">
-  <link rel="icon" href="/assets/logo-stacked-green.png" type="image/png">
+  <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -13,9 +13,10 @@
   <div class="container header-inner">
     <a class="logo" href="/"><img src="/assets/logo-horizontal-green.png" alt="Aceite Bitcoin" width="220" height="36"></a>
     <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav class="nav-principal" aria-label="Navegação principal">
+        <nav class="nav-principal" aria-label="Navegação principal">
       <ul>
         <li><a href="/">Início</a></li>
+        <li><a href="/sobre">Sobre</a></li>
         <li><a href="/como-funciona" class="ativo">Como funciona</a></li>
         <li class="tem-sub"><a href="/produtos">Serviços ▾</a>
           <div class="sub">
@@ -23,9 +24,9 @@
             <a href="/servicos/carteiras">Carteiras e autocustódia</a>
             <a href="/servicos/btcpay">BTCPay Server</a>
             <a href="/servicos/material-sinalizacao">Material de sinalização</a>
+            <a href="/produtos">Todos os serviços e materiais</a>
           </div>
         </li>
-        <li><a href="/produtos">Produtos</a></li>
         <li><a href="/parceiros">Parceiros</a></li>
         <li><a href="/casos">Casos</a></li>
         <li><a href="/faq">FAQ</a></li>
@@ -33,7 +34,7 @@
       </ul>
     </nav>
     <div class="header-acoes">
-      <a class="btn btn-apoiar" href="/apoiar">♥ Apoiar a Aceite</a>
+      <a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a>
       <a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
     </div>
   </div>
@@ -42,93 +43,55 @@
 <main>
   <section class="seccao seccao-creme">
     <div class="container">
-      <div class="cabecalho-seccao revelar">
-        <span class="etiqueta">Como funciona</span>
+      <div class="cabecalho-seccao">
+        <p class="sobretitulo">Como funciona</p>
         <h1>Do primeiro contacto ao primeiro pagamento</h1>
         <p class="lead">O processo é simples e acompanhado do início ao fim. Não precisa de perceber de Bitcoin para começar — explicamos tudo em linguagem clara.</p>
       </div>
-      <div class="grelha-3">
-        <article class="cartao revelar">
-          <span class="numero">1</span>
-          <h3>Conversa inicial gratuita</h3>
-          <p><strong>30 minutos, sem compromisso.</strong></p>
-          <p>Percebemos o seu negócio: o que vende, como recebe hoje, se vende ao balcão, online ou os dois, e o que o incomoda no recebimento atual. No fim, dizemos-lhe com clareza se receber em Bitcoin faz sentido para si — e, se não fizer, dizemos isso também.</p>
-          <p><a href="/servicos/conversa-inicial">Marcar conversa →</a></p>
-        </article>
-        <article class="cartao revelar">
-          <span class="numero">2</span>
-          <h3>Criação da carteira e configuração</h3>
-          <p><strong>Acompanhamento passo a passo.</strong></p>
-          <p>Ajudamos a criar a carteira do negócio — as chaves ficam sempre nas suas mãos, a Aceite nunca as vê nem as guarda. Depois configuramos o BTCPay Server ligado só a essa carteira, em modo de observação: o sistema vê os pagamentos a chegar, mas não pode mexer no dinheiro.</p>
-          <p><a href="/servicos/carteiras">Sobre carteiras →</a> · <a href="/servicos/btcpay">Sobre o BTCPay →</a></p>
-        </article>
-        <article class="cartao revelar">
-          <span class="numero">3</span>
-          <h3>Teste, formação e primeiro pagamento</h3>
-          <p><strong>Na prática, com a sua equipa.</strong></p>
-          <p>Fazemos um pagamento de teste consigo, ensinamos a equipa a confirmar cada venda e deixamos o material de sinalização para os clientes saberem que a loja aceita Bitcoin. A partir daí, cada pagamento vai direto para a carteira da loja.</p>
-          <p><a href="/servicos/material-sinalizacao">Material de sinalização →</a></p>
-        </article>
-      </div>
+      <dl class="lista-definicoes">
+        <dt>Conversa inicial gratuita</dt>
+        <dd><strong>30 minutos, sem compromisso.</strong> Percebemos o seu negócio: o que vende, como recebe hoje, se vende ao balcão, online ou os dois, e o que o incomoda no recebimento atual. No fim, dizemos-lhe com clareza se receber em Bitcoin faz sentido para si — e, se não fizer, dizemos isso também. <a href="/servicos/conversa-inicial">Marcar conversa →</a></dd>
+        <dt>Criação da carteira e configuração</dt>
+        <dd><strong>Acompanhamento passo a passo.</strong> Ajudamos a criar a carteira do negócio — as chaves ficam sempre nas suas mãos, a Aceite nunca as vê nem as guarda. Depois configuramos o BTCPay Server ligado só a essa carteira, em modo de observação: o sistema vê os pagamentos a chegar, mas não pode mexer no dinheiro. <a href="/servicos/carteiras">Sobre carteiras →</a> · <a href="/servicos/btcpay">Sobre o BTCPay →</a></dd>
+        <dt>Teste, formação e primeiro pagamento</dt>
+        <dd><strong>Na prática, com a sua equipa.</strong> Fazemos um pagamento de teste consigo, ensinamos a equipa a confirmar cada venda e deixamos o material de sinalização para os clientes saberem que a loja aceita Bitcoin. A partir daí, cada pagamento vai direto para a carteira da loja. <a href="/servicos/material-sinalizacao">Material de sinalização →</a></dd>
+      </dl>
     </div>
   </section>
 
   <section class="seccao seccao-branca">
     <div class="container">
-      <div class="cabecalho-seccao revelar">
-        <span class="etiqueta">O que precisa</span>
-        <h2>Para começar, só precisa disto</h2>
-      </div>
-      <div class="grelha-3">
-        <article class="cartao revelar">
-          <span class="icone">📱</span>
-          <h3>Um telemóvel</h3>
-          <p>Para criar a carteira do negócio e para mostrar o código de pagamento ao cliente, ao balcão. Para a loja online, precisa do acesso à sua loja.</p>
-        </article>
-        <article class="cartao revelar">
-          <span class="icone">🔑</span>
-          <h3>A sua carteira</h3>
-          <p>Criada consigo, com as chaves guardadas por si. É a carteira que recebe os pagamentos — a Aceite orienta, mas nunca a controla.</p>
-        </article>
-        <article class="cartao revelar">
-          <span class="icone">⏱️</span>
-          <h3>Algumas horas</h3>
-          <p>A configuração do BTCPay Server demora, em regra, entre 8 e 12 horas de trabalho, repartidas por sessões combinadas consigo. A conversa inicial é de 30 minutos.</p>
-        </article>
-      </div>
-      <div class="caixa-info revelar">
+      <h2>Para começar, só precisa disto</h2>
+      <dl class="lista-definicoes">
+        <dt>Um telemóvel</dt>
+        <dd>Para criar a carteira do negócio e para mostrar o código de pagamento ao cliente, ao balcão. Para a loja online, precisa do acesso à sua loja.</dd>
+        <dt>A sua carteira</dt>
+        <dd>Criada consigo, com as chaves guardadas por si. É a carteira que recebe os pagamentos — a Aceite orienta, mas nunca a controla.</dd>
+        <dt>Algumas horas</dt>
+        <dd>A configuração do BTCPay Server demora, em regra, entre 8 e 12 horas de trabalho, repartidas por sessões combinadas consigo. A conversa inicial é de 30 minutos.</dd>
+      </dl>
+      <div class="caixa-info">
         <strong>O que a Aceite não faz.</strong> Não somos uma corretora nem um banco: não compramos nem vendemos Bitcoin por si, não guardamos o seu dinheiro, não damos conselhos de investimento e não tratamos de impostos ou de questões jurídicas — para isso, encaminhamos para profissionais. <a href="/seguranca">Ler sobre segurança e não custódia →</a>
       </div>
     </div>
   </section>
 
-  <section class="seccao seccao-verde-clara">
+  <section class="seccao seccao-creme">
     <div class="container">
-      <div class="cabecalho-seccao revelar">
-        <span class="etiqueta">Demonstração</span>
+      <div class="bloco-demo">
         <h2>Veja o fluxo antes de decidir</h2>
         <p class="lead">Experimente a demonstração interativa ou veja uma loja de demonstração a funcionar ao vivo.</p>
+        <p>
+          <a class="btn btn-primario" href="/demo">Experimentar a demonstração interativa</a>
+          <a class="btn btn-secundario" href="https://pay.aceitebitcoin.tech/apps/3gr79rRyAU1Tvo9zmYWy5nMoGL5J/pos" target="_blank" rel="noopener">Abrir a demonstração ao vivo (RUA SUPPLY) ↗</a>
+        </p>
+        <p class="demo-nota">A RUA SUPPLY é uma loja de demonstração criada pela Aceite para mostrar o ponto de venda do BTCPay Server em funcionamento. Não é um cliente real. A demonstração interativa é uma simulação: não cria faturas reais nem recebe pagamentos.</p>
       </div>
-      <div class="grelha-2">
-        <article class="cartao revelar">
-          <h3>Demonstração interativa</h3>
-          <p>Uma simulação do fluxo completo: fatura criada, cliente a pagar com o código e pagamento recebido na carteira da loja. Sem faturas reais, sem pagamentos reais.</p>
-          <p><a class="btn btn-primario" href="/demo">Experimentar a demonstração</a></p>
-        </article>
-        <article class="cartao revelar">
-          <h3>Loja de demonstração ao vivo</h3>
-          <p>A loja <strong>RUA SUPPLY</strong> é uma loja de demonstração criada pela Aceite para mostrar o ponto de venda do BTCPay Server em funcionamento. Não é um cliente real.</p>
-          <p><a class="btn btn-secundario" href="https://pay.aceitebitcoin.tech/apps/3gr79rRyAU1Tvo9zmYWy5nMoGL5J/pos" target="_blank" rel="noopener">Abrir a demonstração ao vivo ↗</a></p>
-        </article>
+      <div class="faixa-contacto">
+        <h2>Pronto para o primeiro passo?</h2>
+        <p>Marque uma conversa inicial gratuita de 30 minutos. Sem compromisso.</p>
+        <p><a class="btn btn-primario btn-grande" href="/servicos/conversa-inicial">Marcar conversa gratuita</a></p>
       </div>
-    </div>
-  </section>
-
-  <section class="seccao seccao-escura">
-    <div class="container cta-faixa revelar">
-      <h2>Pronto para o primeiro passo?</h2>
-      <p class="lead">Marque uma conversa inicial gratuita de 30 minutos. Sem compromisso.</p>
-      <p><a class="btn btn-primario btn-grande" href="/servicos/conversa-inicial">Marcar conversa gratuita</a></p>
     </div>
   </section>
 </main>
@@ -139,11 +102,12 @@
       <div class="rodape-logo">
         <img src="/assets/logo-horizontal-cream.png" alt="Aceite Bitcoin" width="220" height="36">
         <p>Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Não vendemos cripto. Ensinamos a receber sem intermediário.</p>
-        <p><a class="btn btn-apoiar" href="/apoiar">♥ Apoiar a Aceite</a></p>
+        <p><a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a></p>
       </div>
       <div>
         <h4>Serviços</h4>
         <ul>
+          <li><a href="/produtos">Todos os serviços e materiais</a></li>
           <li><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
           <li><a href="/servicos/carteiras">Carteiras e autocustódia</a></li>
           <li><a href="/servicos/btcpay">BTCPay Server</a></li>
@@ -161,6 +125,7 @@
           <li><a href="/seguranca">Segurança e não custódia</a></li>
           <li><a href="/glossario">Glossário</a></li>
           <li><a href="/faq">FAQ</a></li>
+          <li><a href="/apoiar">Apoiar a Aceite</a></li>
         </ul>
       </div>
       <div>

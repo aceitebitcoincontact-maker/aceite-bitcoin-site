@@ -6,6 +6,11 @@
 (function () {
   'use strict';
 
+  // Adiciona a classe "js" ao <html>: só com JavaScript ativo é que os
+  // elementos .revelar ficam escondidos até serem revelados. Sem JS,
+  // o conteúdo fica sempre visível.
+  document.documentElement.classList.add('js');
+
   // Menu móvel
   var botao = document.querySelector('.menu-botao');
   var nav = document.querySelector('.nav-principal');

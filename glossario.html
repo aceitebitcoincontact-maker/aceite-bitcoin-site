@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Glossário — Aceite Bitcoin</title>
   <meta name="description" content="Glossário simples dos termos de Bitcoin e pagamentos: carteira, autocustódia, chave privada, BTCPay Server, Lightning Network e mais.">
-  <link rel="icon" href="/assets/logo-stacked-green.png" type="image/png">
+  <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -13,9 +13,10 @@
   <div class="container header-inner">
     <a class="logo" href="/"><img src="/assets/logo-horizontal-green.png" alt="Aceite Bitcoin" width="220" height="36"></a>
     <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav class="nav-principal" aria-label="Navegação principal">
+        <nav class="nav-principal" aria-label="Navegação principal">
       <ul>
         <li><a href="/">Início</a></li>
+        <li><a href="/sobre">Sobre</a></li>
         <li><a href="/como-funciona">Como funciona</a></li>
         <li class="tem-sub"><a href="/produtos">Serviços ▾</a>
           <div class="sub">
@@ -23,9 +24,9 @@
             <a href="/servicos/carteiras">Carteiras e autocustódia</a>
             <a href="/servicos/btcpay">BTCPay Server</a>
             <a href="/servicos/material-sinalizacao">Material de sinalização</a>
+            <a href="/produtos">Todos os serviços e materiais</a>
           </div>
         </li>
-        <li><a href="/produtos">Produtos</a></li>
         <li><a href="/parceiros">Parceiros</a></li>
         <li><a href="/casos">Casos</a></li>
         <li><a href="/faq">FAQ</a></li>
@@ -33,7 +34,7 @@
       </ul>
     </nav>
     <div class="header-acoes">
-      <a class="btn btn-apoiar" href="/apoiar">♥ Apoiar a Aceite</a>
+      <a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a>
       <a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
     </div>
   </div>
@@ -42,62 +43,42 @@
 <main>
   <section class="seccao seccao-creme">
     <div class="container">
-      <div class="cabecalho-seccao revelar">
-        <span class="etiqueta">Glossário</span>
+      <div class="cabecalho-seccao">
+        <p class="sobretitulo">Glossário</p>
         <h1>Palavras simples para coisas simples</h1>
         <p class="lead">Não precisa de dominar estes termos para começar — explicamos tudo em linguagem clara. Este glossário é só uma referência rápida.</p>
       </div>
-      <div class="grelha-2">
-        <article class="cartao revelar">
-          <h3>Bitcoin</h3>
-          <p>Uma moeda digital que funciona sem banco central: os pagamentos vão diretamente de quem paga para quem recebe, através de uma rede aberta.</p>
-        </article>
-        <article class="cartao revelar">
-          <h3>Carteira</h3>
-          <p>Uma aplicação ou um dispositivo que guarda as chaves de acesso ao Bitcoin e permite receber e enviar pagamentos. A carteira não “guarda moedas” — guarda as chaves que controlam os fundos.</p>
-        </article>
-        <article class="cartao revelar">
-          <h3>Autocustódia</h3>
-          <p>Quando só o dono da carteira controla o dinheiro — sem uma empresa a guardá-lo por si. É o modelo que a Aceite usa: as chaves ficam sempre com o comerciante.</p>
-        </article>
-        <article class="cartao revelar">
-          <h3>Chave privada</h3>
-          <p>A palavra-passe secreta da carteira: quem a tiver, pode gastar os fundos. Deve ser conhecida apenas pelo dono da carteira.</p>
-        </article>
-        <article class="cartao revelar">
-          <h3>Chave pública / xpub</h3>
-          <p>A parte da carteira que pode ser partilhada: serve para receber pagamentos e para ver os pagamentos a chegar, sem permitir gastar. É com ela que configuramos o BTCPay Server.</p>
-        </article>
-        <article class="cartao revelar">
-          <h3>Frase de recuperação</h3>
-          <p>Um conjunto de palavras que permite recuperar a carteira noutro dispositivo, se o telemóvel se perder ou avariar. Deve ser guardada em papel, num lugar seguro.</p>
-        </article>
-        <article class="cartao revelar">
-          <h3>BTCPay Server</h3>
-          <p>Software livre e de código aberto para receber pagamentos em Bitcoin, sem intermediários e sem custódia. É a tecnologia que a Aceite configura para as lojas.</p>
-        </article>
-        <article class="cartao revelar">
-          <h3>Fatura</h3>
-          <p>O pedido de pagamento criado para uma venda: indica o valor e gera o código que o cliente lê com a carteira dele para pagar.</p>
-        </article>
-        <article class="cartao revelar">
-          <h3>Código QR</h3>
-          <p>O código que o cliente lê com a carteira dele para pagar. Cada pagamento gera o seu próprio código, na hora — a Aceite não usa códigos fixos.</p>
-        </article>
-        <article class="cartao revelar">
-          <h3>Lightning Network</h3>
-          <p>Uma rede construída sobre o Bitcoin para pagamentos mais rápidos e com valores pequenos. O BTCPay Server pode ser usado com Lightning, quando fizer sentido para a loja.</p>
-        </article>
-        <article class="cartao revelar">
-          <h3>On-chain</h3>
-          <p>Um pagamento registado diretamente na rede Bitcoin. É o tipo de pagamento mais comum para uma venda na loja.</p>
-        </article>
-        <article class="cartao revelar">
-          <h3>Estorno</h3>
-          <p>A reversão de um pagamento. Num pagamento em Bitcoin confirmado, não há estorno por terceiros — a venda confirmada é uma venda fechada.</p>
-        </article>
+      <dl class="lista-definicoes">
+        <dt>Bitcoin</dt>
+        <dd>Uma moeda digital que funciona sem banco central: os pagamentos vão diretamente de quem paga para quem recebe, através de uma rede aberta.</dd>
+        <dt>Carteira</dt>
+        <dd>Uma aplicação ou um dispositivo que guarda as chaves de acesso ao Bitcoin e permite receber e enviar pagamentos. A carteira não “guarda moedas” — guarda as chaves que controlam os fundos.</dd>
+        <dt>Autocustódia</dt>
+        <dd>Quando só o dono da carteira controla o dinheiro — sem uma empresa a guardá-lo por si. É o modelo que a Aceite usa: as chaves ficam sempre com o comerciante.</dd>
+        <dt>Chave privada</dt>
+        <dd>A palavra-passe secreta da carteira: quem a tiver, pode gastar os fundos. Deve ser conhecida apenas pelo dono da carteira.</dd>
+        <dt>Chave pública / xpub</dt>
+        <dd>A parte da carteira que pode ser partilhada: serve para receber pagamentos e para ver os pagamentos a chegar, sem permitir gastar. É com ela que configuramos o BTCPay Server.</dd>
+        <dt>Frase de recuperação</dt>
+        <dd>Um conjunto de palavras que permite recuperar a carteira noutro dispositivo, se o telemóvel se perder ou avariar. Deve ser guardada em papel, num lugar seguro.</dd>
+        <dt>BTCPay Server</dt>
+        <dd>Software livre e de código aberto para receber pagamentos em Bitcoin, sem intermediários e sem custódia. É a tecnologia que a Aceite configura para as lojas.</dd>
+        <dt>Fatura</dt>
+        <dd>O pedido de pagamento criado para uma venda: indica o valor e gera o código que o cliente lê com a carteira dele para pagar.</dd>
+        <dt>Código QR</dt>
+        <dd>O código que o cliente lê com a carteira dele para pagar. Cada pagamento gera o seu próprio código, na hora — a Aceite não usa códigos fixos.</dd>
+        <dt>Lightning Network</dt>
+        <dd>Uma rede construída sobre o Bitcoin para pagamentos mais rápidos e com valores pequenos. O BTCPay Server pode ser usado com Lightning, quando fizer sentido para a loja.</dd>
+        <dt>On-chain</dt>
+        <dd>Um pagamento registado diretamente na rede Bitcoin. É o tipo de pagamento mais comum para uma venda na loja.</dd>
+        <dt>Estorno</dt>
+        <dd>A reversão de um pagamento. Num pagamento em Bitcoin confirmado, não há estorno por terceiros — a venda confirmada é uma venda fechada.</dd>
+      </dl>
+      <div class="faixa-contacto">
+        <h2>Alguma palavra que não está aqui?</h2>
+        <p>Pergunte-nos na conversa inicial gratuita — explicamos sem jargão.</p>
+        <p><a class="btn btn-primario" href="/servicos/conversa-inicial">Marcar conversa inicial gratuita</a></p>
       </div>
-      <p style="margin-top: 2em;"><a class="btn btn-primario" href="/servicos/conversa-inicial">Marcar conversa inicial gratuita</a></p>
     </div>
   </section>
 </main>
@@ -108,11 +89,12 @@
       <div class="rodape-logo">
         <img src="/assets/logo-horizontal-cream.png" alt="Aceite Bitcoin" width="220" height="36">
         <p>Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Não vendemos cripto. Ensinamos a receber sem intermediário.</p>
-        <p><a class="btn btn-apoiar" href="/apoiar">♥ Apoiar a Aceite</a></p>
+        <p><a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a></p>
       </div>
       <div>
         <h4>Serviços</h4>
         <ul>
+          <li><a href="/produtos">Todos os serviços e materiais</a></li>
           <li><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
           <li><a href="/servicos/carteiras">Carteiras e autocustódia</a></li>
           <li><a href="/servicos/btcpay">BTCPay Server</a></li>
@@ -130,6 +112,7 @@
           <li><a href="/seguranca">Segurança e não custódia</a></li>
           <li><a href="/glossario">Glossário</a></li>
           <li><a href="/faq">FAQ</a></li>
+          <li><a href="/apoiar">Apoiar a Aceite</a></li>
         </ul>
       </div>
       <div>

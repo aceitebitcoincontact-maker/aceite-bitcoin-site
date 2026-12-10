@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Produtos — Aceite Bitcoin</title>
   <meta name="description" content="Serviços e materiais da Aceite Bitcoin: conversa inicial gratuita, carteiras e autocustódia, BTCPay Server e material de sinalização para a loja.">
-  <link rel="icon" href="/assets/logo-stacked-green.png" type="image/png">
+  <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -13,19 +13,20 @@
   <div class="container header-inner">
     <a class="logo" href="/"><img src="/assets/logo-horizontal-green.png" alt="Aceite Bitcoin" width="220" height="36"></a>
     <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    <nav class="nav-principal" aria-label="Navegação principal">
+        <nav class="nav-principal" aria-label="Navegação principal">
       <ul>
         <li><a href="/">Início</a></li>
+        <li><a href="/sobre">Sobre</a></li>
         <li><a href="/como-funciona">Como funciona</a></li>
-        <li class="tem-sub"><a href="/produtos">Serviços ▾</a>
+        <li class="tem-sub"><a href="/produtos" class="ativo">Serviços ▾</a>
           <div class="sub">
             <a href="/servicos/conversa-inicial">Conversa inicial gratuita</a>
             <a href="/servicos/carteiras">Carteiras e autocustódia</a>
             <a href="/servicos/btcpay">BTCPay Server</a>
             <a href="/servicos/material-sinalizacao">Material de sinalização</a>
+            <a href="/produtos">Todos os serviços e materiais</a>
           </div>
         </li>
-        <li><a href="/produtos" class="ativo">Produtos</a></li>
         <li><a href="/parceiros">Parceiros</a></li>
         <li><a href="/casos">Casos</a></li>
         <li><a href="/faq">FAQ</a></li>
@@ -33,7 +34,7 @@
       </ul>
     </nav>
     <div class="header-acoes">
-      <a class="btn btn-apoiar" href="/apoiar">♥ Apoiar a Aceite</a>
+      <a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a>
       <a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
     </div>
   </div>
@@ -42,78 +43,76 @@
 <main>
   <section class="seccao seccao-creme">
     <div class="container">
-      <div class="cabecalho-seccao revelar">
-        <span class="etiqueta">Produtos</span>
+      <div class="cabecalho-seccao">
+        <p class="sobretitulo">Produtos</p>
         <h1>Serviços e materiais</h1>
         <p class="lead">Serviços de consultoria e materiais físicos, separados: o que a Aceite faz consigo e o que a loja recebe para mostrar aos clientes.</p>
       </div>
 
-      <h2 class="revelar">Serviços</h2>
-      <div class="grelha-3">
-        <article class="cartao revelar">
-          <span class="icone">💬</span>
-          <h3>Conversa inicial gratuita</h3>
-          <p>30 minutos, sem compromisso, para perceber o seu negócio e responder às suas perguntas.</p>
-          <p><a href="/servicos/conversa-inicial">Saber mais →</a></p>
-        </article>
-        <article class="cartao revelar">
-          <span class="icone">🔑</span>
-          <h3>Carteiras e autocustódia</h3>
-          <p>Sessão individual de 60 a 90 minutos para criar e guardar a carteira do negócio, com as chaves sempre nas suas mãos.</p>
-          <p><a href="/servicos/carteiras">Saber mais →</a></p>
-        </article>
-        <article class="cartao revelar">
-          <span class="icone">🧾</span>
-          <h3>BTCPay Server</h3>
-          <p>Configuração do recebimento em Bitcoin para a loja — ao balcão e online — ligada só à carteira do negócio. Duração típica: 8 a 12 horas.</p>
-          <p><a href="/servicos/btcpay">Saber mais →</a></p>
-        </article>
-      </div>
-      <div class="cartao revelar" style="margin-top: 24px;">
-        <h3>Apoio mensal</h3>
-        <p>Depois da configuração, a Aceite acompanha a loja com apoio mensal: dúvidas, ajustes e ajuda quando for preciso. As condições são combinadas com cada loja.</p>
-        <p><a href="/contacto">Falar connosco →</a></p>
-      </div>
+      <h2>Serviços</h2>
+      <table class="tabela">
+        <thead>
+          <tr><th>Serviço</th><th>O que inclui</th><th>Formato</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Conversa inicial gratuita</strong></td>
+            <td>30 minutos, sem compromisso, para perceber o seu negócio e responder às suas perguntas.</td>
+            <td>30 minutos</td>
+            <td><a href="/servicos/conversa-inicial">Saber mais →</a></td>
+          </tr>
+          <tr>
+            <td><strong>Carteiras e autocustódia</strong></td>
+            <td>Sessão individual para criar e guardar a carteira do negócio, com as chaves sempre nas suas mãos.</td>
+            <td>60 a 90 minutos</td>
+            <td><a href="/servicos/carteiras">Saber mais →</a></td>
+          </tr>
+          <tr>
+            <td><strong>BTCPay Server</strong></td>
+            <td>Configuração do recebimento em Bitcoin para a loja — ao balcão e online — ligada só à carteira do negócio.</td>
+            <td>Em regra, 8 a 12 horas</td>
+            <td><a href="/servicos/btcpay">Saber mais →</a></td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>Apoio mensal</h3>
+      <p>Depois da configuração, a Aceite acompanha a loja com apoio mensal: dúvidas, ajustes e ajuda quando for preciso. As condições são combinadas com cada loja. <a href="/contacto">Falar connosco →</a></p>
     </div>
   </section>
 
   <section class="seccao seccao-branca">
     <div class="container">
-      <h2 class="revelar">Materiais físicos</h2>
-      <p class="lead revelar">Material de sinalização para a loja mostrar que aceita Bitcoin. Cada material precisa de fotografia real, conteúdo, dimensões e materiais confirmados — o que ainda não estiver confirmado está assinalado.</p>
-      <div class="grelha-3">
-        <article class="cartao revelar">
-          <img class="foto" src="/assets/loja-roupa.jpg" alt="Interior de uma loja de roupa" width="1600" height="1067">
-          <p class="legenda-foto">Fotografia ilustrativa — interior de uma loja.</p>
-          <h3>Expositor de balcão</h3>
-          <p>Para o balcão, com a mensagem “Aceitamos Bitcoin”.</p>
-          <p><strong>Formato:</strong> A4 <span class="etiqueta-confirmar">[CONFIRMAR]</span><br>
-          <strong>Material:</strong> <span class="etiqueta-confirmar">[CONFIRMAR]</span><br>
-          <strong>Fotografia real do material:</strong> <span class="etiqueta-confirmar">[CONFIRMAR]</span></p>
-        </article>
-        <article class="cartao revelar">
-          <img class="foto" src="/assets/barbearia.jpg" alt="Interior de uma barbearia" width="1600" height="1067">
-          <p class="legenda-foto">Fotografia ilustrativa — interior de uma barbearia.</p>
-          <h3>Autocolante de montra</h3>
-          <p>Autocolante de vinil para a montra ou para a porta da loja.</p>
-          <p><strong>Dimensões:</strong> <span class="etiqueta-confirmar">[CONFIRMAR]</span><br>
-          <strong>Material:</strong> vinil <span class="etiqueta-confirmar">[CONFIRMAR]</span><br>
-          <strong>Fotografia real do material:</strong> <span class="etiqueta-confirmar">[CONFIRMAR]</span></p>
-        </article>
-        <article class="cartao revelar">
-          <img class="foto" src="/assets/barba.jpg" alt="Barbeiro a aparar a barba de um cliente" width="1600" height="1067">
-          <p class="legenda-foto">Fotografia ilustrativa — atendimento numa barbearia.</p>
-          <h3>Faixa</h3>
-          <p>Faixa para o interior da loja, para reforçar a mensagem junto dos clientes.</p>
-          <p><strong>Dimensões:</strong> <span class="etiqueta-confirmar">[CONFIRMAR]</span><br>
-          <strong>Material:</strong> <span class="etiqueta-confirmar">[CONFIRMAR]</span><br>
-          <strong>Fotografia real do material:</strong> <span class="etiqueta-confirmar">[CONFIRMAR]</span></p>
-        </article>
-      </div>
-      <div class="caixa-info revelar">
+      <h2>Materiais físicos</h2>
+      <p class="lead">Material de sinalização para a loja mostrar que aceita Bitcoin. As especificações que ainda não estão confirmadas estão assinaladas — as fotografias reais dos materiais serão publicadas quando existirem.</p>
+      <table class="tabela">
+        <thead>
+          <tr><th>Material</th><th>Para quê</th><th>Especificações</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Expositor de balcão</strong></td>
+            <td>Para o balcão, com a mensagem “Aceitamos Bitcoin”.</td>
+            <td>Formato A4 <span class="etiqueta-confirmar">[CONFIRMAR]</span>; material <span class="etiqueta-confirmar">[CONFIRMAR]</span>; fotografia real do material <span class="etiqueta-confirmar">[CONFIRMAR]</span></td>
+            <td><a href="/servicos/material-sinalizacao">Saber mais →</a></td>
+          </tr>
+          <tr>
+            <td><strong>Autocolante de montra</strong></td>
+            <td>Autocolante de vinil para a montra ou para a porta da loja.</td>
+            <td>Dimensões <span class="etiqueta-confirmar">[CONFIRMAR]</span>; material vinil <span class="etiqueta-confirmar">[CONFIRMAR]</span>; fotografia real do material <span class="etiqueta-confirmar">[CONFIRMAR]</span></td>
+            <td><a href="/servicos/material-sinalizacao">Saber mais →</a></td>
+          </tr>
+          <tr>
+            <td><strong>Faixa</strong></td>
+            <td>Faixa para o interior da loja, para reforçar a mensagem junto dos clientes.</td>
+            <td>Dimensões <span class="etiqueta-confirmar">[CONFIRMAR]</span>; material <span class="etiqueta-confirmar">[CONFIRMAR]</span>; fotografia real do material <span class="etiqueta-confirmar">[CONFIRMAR]</span></td>
+            <td><a href="/servicos/material-sinalizacao">Saber mais →</a></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="caixa-info">
         <strong>Sem código QR fixo.</strong> O material de sinalização não traz um código QR fixo: cada pagamento gera o seu próprio código, na hora.
       </div>
-      <p class="revelar"><a class="btn btn-primario" href="/servicos/material-sinalizacao">Ver o material de sinalização</a></p>
+      <p><a class="btn btn-primario" href="/servicos/material-sinalizacao">Ver o material de sinalização</a></p>
     </div>
   </section>
 </main>
@@ -124,11 +123,12 @@
       <div class="rodape-logo">
         <img src="/assets/logo-horizontal-cream.png" alt="Aceite Bitcoin" width="220" height="36">
         <p>Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Não vendemos cripto. Ensinamos a receber sem intermediário.</p>
-        <p><a class="btn btn-apoiar" href="/apoiar">♥ Apoiar a Aceite</a></p>
+        <p><a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a></p>
       </div>
       <div>
         <h4>Serviços</h4>
         <ul>
+          <li><a href="/produtos">Todos os serviços e materiais</a></li>
           <li><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
           <li><a href="/servicos/carteiras">Carteiras e autocustódia</a></li>
           <li><a href="/servicos/btcpay">BTCPay Server</a></li>
@@ -146,6 +146,7 @@
           <li><a href="/seguranca">Segurança e não custódia</a></li>
           <li><a href="/glossario">Glossário</a></li>
           <li><a href="/faq">FAQ</a></li>
+          <li><a href="/apoiar">Apoiar a Aceite</a></li>
         </ul>
       </div>
       <div>
