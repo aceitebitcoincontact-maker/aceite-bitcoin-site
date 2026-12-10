@@ -1,142 +1,197 @@
-<!DOCTYPE html>
-<html lang="pt-PT">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Glossário — Aceite Bitcoin</title>
-  <meta name="description" content="Glossário simples dos termos de Bitcoin e pagamentos: carteira, autocustódia, chave privada, BTCPay Server, Lightning Network e mais.">
-  <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Glossário | Aceite Bitcoin</title>
+<meta name="description" content="Não precisa dominar esses termos para começar, explicamos tudo em linguagem clara. Este glossário é só uma referência rápida.">
+<meta name="theme-color" content="#123F31">
+<link rel="canonical" href="https://aceitebitcoin.tech/glossario">
+<meta property="og:url" content="https://aceitebitcoin.tech/glossario">
+<meta property="og:image" content="https://aceitebitcoin.tech/assets/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aceite Bitcoin, consultoria de pagamentos em Bitcoin">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Aceite Bitcoin">
+<meta property="og:title" content="Glossário | Aceite Bitcoin">
+<meta property="og:description" content="Não precisa dominar esses termos para começar, explicamos tudo em linguagem clara. Este glossário é só uma referência rápida.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/icone-512.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script src="/main.js" defer></script>
 </head>
 <body>
+<a class="saltar" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header">
-  <div class="container header-inner">
-    <a class="logo" href="/"><img src="/assets/logo-horizontal-green.png" alt="Aceite Bitcoin" width="220" height="36"></a>
-    <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false">☰</button>
-        <nav class="nav-principal" aria-label="Navegação principal">
-      <ul>
-        <li><a href="/">Início</a></li>
-        <li><a href="/sobre">Sobre</a></li>
-        <li><a href="/como-funciona">Como funciona</a></li>
-        <li class="tem-sub"><a href="/produtos">Serviços ▾</a>
-          <div class="sub">
-            <a href="/servicos/conversa-inicial">Conversa inicial gratuita</a>
-            <a href="/servicos/carteiras">Carteiras e autocustódia</a>
-            <a href="/servicos/btcpay">BTCPay Server</a>
-            <a href="/servicos/material-sinalizacao">Material de sinalização</a>
-            <a href="/produtos">Todos os serviços e materiais</a>
-          </div>
-        </li>
-        <li><a href="/parceiros">Parceiros</a></li>
-        <li><a href="/casos">Casos</a></li>
-        <li><a href="/faq">FAQ</a></li>
-        <li><a href="/contacto">Contacto</a></li>
-      </ul>
-    </nav>
-    <div class="header-acoes">
-      <a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a>
-      <a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
-    </div>
-  </div>
+<div class="container header-inner">
+<a aria-label="Aceite Bitcoin, página inicial" class="logo" href="/"><img alt="Aceite Bitcoin" height="98" src="/assets/logo-horizontal-cream.png" width="615"/></a>
+<button type="button" aria-expanded="false" aria-label="Abrir menu" class="menu-botao">☰</button>
+<nav aria-label="Navegação principal" class="nav-principal">
+<ul>
+<li><a data-nav="inicio" href="/">Início</a></li>
+<li><a data-nav="sobre" href="/sobre">Sobre</a></li>
+<li><a data-nav="como-funciona" href="/como-funciona">Como funciona</a></li>
+<li class="tem-sub"><a data-nav="servicos" href="/servicos" aria-haspopup="true" aria-expanded="false">Serviços <span class="seta" aria-hidden="true">▾</span></a>
+<div class="sub">
+<a href="/servicos/conversa-inicial">Conversa inicial gratuita</a>
+<a href="/servicos/carteiras">Carteiras e autocustódia</a>
+<a href="/servicos/btcpay">BTCPay Server</a>
+<a href="/servicos/material-sinalizacao">Material de sinalização</a>
+<a href="/vendas">Para o seu negócio</a>
+<a href="/servicos">Todos os serviços</a>
+</div>
+</li>
+<li><a data-nav="produtos" href="/produtos">Produtos</a></li>
+<li><a data-nav="casos" href="/casos">Casos</a></li>
+<li><a data-nav="faq" href="/faq">FAQ</a></li>
+<li><a data-nav="contacto" href="/contato">Contato</a></li>
+<li class="so-movel"><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
+<li class="so-movel"><a href="/apoiar">Apoiar a Aceite</a></li>
+</ul>
+</nav>
+<div class="header-acoes">
+<a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
+</div>
+</div>
 </header>
 
-<main>
-  <section class="seccao seccao-creme">
-    <div class="container">
-      <div class="cabecalho-seccao">
-        <p class="sobretitulo">Glossário</p>
-        <h1>Palavras simples para coisas simples</h1>
-        <p class="lead">Não precisa de dominar estes termos para começar — explicamos tudo em linguagem clara. Este glossário é só uma referência rápida.</p>
-      </div>
-      <dl class="lista-definicoes">
-        <dt>Bitcoin</dt>
-        <dd>Uma moeda digital que funciona sem banco central: os pagamentos vão diretamente de quem paga para quem recebe, através de uma rede aberta.</dd>
-        <dt>Carteira</dt>
-        <dd>Uma aplicação ou um dispositivo que guarda as chaves de acesso ao Bitcoin e permite receber e enviar pagamentos. A carteira não “guarda moedas” — guarda as chaves que controlam os fundos.</dd>
-        <dt>Autocustódia</dt>
-        <dd>Quando só o dono da carteira controla o dinheiro — sem uma empresa a guardá-lo por si. É o modelo que a Aceite usa: as chaves ficam sempre com o comerciante.</dd>
-        <dt>Chave privada</dt>
-        <dd>A palavra-passe secreta da carteira: quem a tiver, pode gastar os fundos. Deve ser conhecida apenas pelo dono da carteira.</dd>
-        <dt>Chave pública / xpub</dt>
-        <dd>A parte da carteira que pode ser partilhada: serve para receber pagamentos e para ver os pagamentos a chegar, sem permitir gastar. É com ela que configuramos o BTCPay Server.</dd>
-        <dt>Frase de recuperação</dt>
-        <dd>Um conjunto de palavras que permite recuperar a carteira noutro dispositivo, se o telemóvel se perder ou avariar. Deve ser guardada em papel, num lugar seguro.</dd>
-        <dt>BTCPay Server</dt>
-        <dd>Software livre e de código aberto para receber pagamentos em Bitcoin, sem intermediários e sem custódia. É a tecnologia que a Aceite configura para as lojas.</dd>
-        <dt>Fatura</dt>
-        <dd>O pedido de pagamento criado para uma venda: indica o valor e gera o código que o cliente lê com a carteira dele para pagar.</dd>
-        <dt>Código QR</dt>
-        <dd>O código que o cliente lê com a carteira dele para pagar. Cada pagamento gera o seu próprio código, na hora — a Aceite não usa códigos fixos.</dd>
-        <dt>Lightning Network</dt>
-        <dd>Uma rede construída sobre o Bitcoin para pagamentos mais rápidos e com valores pequenos. O BTCPay Server pode ser usado com Lightning, quando fizer sentido para a loja.</dd>
-        <dt>On-chain</dt>
-        <dd>Um pagamento registado diretamente na rede Bitcoin. É o tipo de pagamento mais comum para uma venda na loja.</dd>
-        <dt>Estorno</dt>
-        <dd>A reversão de um pagamento. Num pagamento em Bitcoin confirmado, não há estorno por terceiros — a venda confirmada é uma venda fechada.</dd>
-      </dl>
-      <div class="faixa-contacto">
-        <h2>Alguma palavra que não está aqui?</h2>
-        <p>Pergunte-nos na conversa inicial gratuita — explicamos sem jargão.</p>
-        <p><a class="btn btn-primario" href="/servicos/conversa-inicial">Marcar conversa inicial gratuita</a></p>
-      </div>
-    </div>
-  </section>
+<main id="conteudo" tabindex="-1">
+<section class="pagina" data-rota="glossario">
+<section class="seccao seccao-creme">
+<div class="container">
+<div class="cabecalho-seccao">
+<p class="sobretitulo">Glossário</p>
+<h1>Os termos que usamos, explicados</h1>
+<p class="lead">Não precisa dominar esses termos para começar, explicamos tudo em linguagem clara. Este glossário é só uma referência rápida.</p>
+</div>
+<dl class="glossario-lista">
+<div>
+<dt>Bitcoin</dt>
+<dd>Uma moeda digital que funciona sem banco central: os pagamentos vão diretamente de quem paga para quem recebe, através de uma rede aberta.</dd>
+</div>
+<div>
+<dt>Carteira</dt>
+<dd>Um aplicativo ou um dispositivo que guarda as chaves de acesso ao Bitcoin e permite receber e enviar pagamentos. A carteira não “guarda moedas”, guarda as chaves que controlam os fundos.</dd>
+</div>
+<div>
+<dt>Autocustódia</dt>
+<dd>Quando só o dono da carteira controla o dinheiro, sem que uma empresa guarde por você. É o modelo que a Aceite usa: as chaves ficam sempre com o comerciante.</dd>
+</div>
+<div>
+<dt>Chave privada</dt>
+<dd>A senha secreta da carteira: quem tiver acesso a ela pode gastar os fundos. Deve ser conhecida apenas pelo dono da carteira.</dd>
+</div>
+<div>
+<dt>Chave pública / xpub</dt>
+<dd>A parte da carteira que pode ser compartilhada: serve para receber pagamentos e para ver os pagamentos chegando, sem permitir gastar. É com ela que configuramos o BTCPay Server.</dd>
+</div>
+<div>
+<dt>Frase de recuperação</dt>
+<dd>Um conjunto de palavras que permite recuperar a carteira em outro dispositivo, se o celular se perder ou quebrar. Deve ser guardada em papel, num lugar seguro.</dd>
+</div>
+<div>
+<dt>BTCPay Server</dt>
+<dd>Software livre e de código aberto para receber pagamentos em Bitcoin, sem intermediários e sem custódia. É a tecnologia que a Aceite configura para as lojas.</dd>
+</div>
+<div>
+<dt>Fatura</dt>
+<dd>O pedido de pagamento criado para uma venda: indica o valor e gera o código que o cliente lê com a carteira dele para pagar.</dd>
+</div>
+<div>
+<dt>Código QR</dt>
+<dd>O código que o cliente lê com a carteira dele para pagar. Cada pagamento gera o seu próprio código, na hora, a Aceite não usa códigos fixos.</dd>
+</div>
+<div>
+<dt>Lightning Network</dt>
+<dd>Uma rede construída sobre o Bitcoin para pagamentos mais rápidos e com valores pequenos. O BTCPay Server pode ser usado com Lightning, quando fizer sentido para a loja. Atenção: com Lightning, o nó precisa de uma carteira ativa, por isso o modo de observação não se aplica a esses pagamentos.</dd>
+</div>
+<div>
+<dt>On-chain</dt>
+<dd>Um pagamento registrado diretamente na rede Bitcoin. É o tipo de pagamento mais comum para uma venda na loja.</dd>
+</div>
+<div>
+<dt>Estorno</dt>
+<dd>A reversão de um pagamento. Num pagamento em Bitcoin confirmado, não há estorno por terceiros, a venda confirmada é uma venda fechada.</dd>
+</div>
+</dl>
+<div class="faixa-contacto">
+<h2>Alguma palavra que não está aqui?</h2>
+<p>Pergunte na conversa inicial gratuita, explicamos sem jargão.</p>
+<p><a class="btn btn-primario" href="/servicos/conversa-inicial">Marcar conversa inicial gratuita</a></p>
+</div>
+<div class="cta-final"><div class="cta-final-marca"><p><strong>Pronto para receber em Bitcoin?</strong>Direto na sua carteira, sem intermediário. A primeira conversa é gratuita.</p></div><a class="btn btn-primario" href="/servicos/conversa-inicial">Marcar conversa inicial gratuita</a></div></div>
+</section>
+</section>
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <div class="rodape-grade">
-      <div class="rodape-logo">
-        <img src="/assets/logo-horizontal-cream.png" alt="Aceite Bitcoin" width="220" height="36">
-        <p>Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Não vendemos cripto. Ensinamos a receber sem intermediário.</p>
-        <p><a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a></p>
-      </div>
-      <div>
-        <h4>Serviços</h4>
-        <ul>
-          <li><a href="/produtos">Todos os serviços e materiais</a></li>
-          <li><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
-          <li><a href="/servicos/carteiras">Carteiras e autocustódia</a></li>
-          <li><a href="/servicos/btcpay">BTCPay Server</a></li>
-          <li><a href="/servicos/material-sinalizacao">Material de sinalização</a></li>
-          <li><a href="/vendas">Página de vendas</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Aceite</h4>
-        <ul>
-          <li><a href="/sobre">Sobre</a></li>
-          <li><a href="/como-funciona">Como funciona</a></li>
-          <li><a href="/parceiros">Parceiros</a></li>
-          <li><a href="/casos">Casos</a></li>
-          <li><a href="/seguranca">Segurança e não custódia</a></li>
-          <li><a href="/glossario">Glossário</a></li>
-          <li><a href="/faq">FAQ</a></li>
-          <li><a href="/apoiar">Apoiar a Aceite</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contacto</h4>
-        <ul>
-          <li><a href="mailto:contacto@aceitebitcoin.tech">contacto@aceitebitcoin.tech</a></li>
-          <li><a href="https://wa.me/5562996121939" target="_blank" rel="noopener">WhatsApp: +55 62 99612-1939</a></li>
-          <li><a href="https://www.instagram.com/_aceitebitcoin" target="_blank" rel="noopener">Instagram: @_aceitebitcoin</a></li>
-          <li><a href="/contacto">Formulário de contacto</a></li>
-        </ul>
-        <h4 style="margin-top: 1.4em;">Legal</h4>
-        <ul>
-          <li><a href="/privacidade">Privacidade</a></li>
-          <li><a href="/cookies">Cookies</a></li>
-          <li><a href="/termos">Termos</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="rodape-fundo">
-      <p>© <span data-ano>2026</span> Aceite Bitcoin. Empresa em fase de constituição — denominação legal, NIF e morada serão publicados após a constituição. <span class="etiqueta-confirmar">[CONFIRMAR]</span></p>
-      <p><a href="https://github.com/aceitebitcoincontact-maker/aceite-bitcoin-site" target="_blank" rel="noopener">Código do site no GitHub</a></p>
-    </div>
-  </div>
+<div class="container">
+<div class="rodape-grade">
+<div class="rodape-logo">
+<img alt="Aceite Bitcoin" height="98" src="/assets/logo-horizontal-cream.png" width="615"/>
+<p>Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Não vendemos cripto. Ensinamos a receber sem intermediário.</p>
+<p><strong>Adote o futuro. Aceite Bitcoin.</strong></p>
+<p><a class="btn btn-apoiar" href="/apoiar">Apoiar a Aceite</a></p>
+</div>
+<div>
+<h4>Serviços</h4>
+<ul>
+<li><a href="/servicos">Todos os serviços</a></li>
+<li><a href="/produtos">Produtos físicos</a></li>
+<li><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
+<li><a href="/servicos/carteiras">Carteiras e autocustódia</a></li>
+<li><a href="/servicos/btcpay">BTCPay Server</a></li>
+<li><a href="/servicos/material-sinalizacao">Material de sinalização</a></li>
+<li><a href="/vendas">Página de vendas</a></li>
+</ul>
+</div>
+<div>
+<h4>Aceite</h4>
+<ul>
+<li><a href="/sobre">Sobre</a></li>
+<li><a href="/como-funciona">Como funciona</a></li>
+<li><a href="/parceiros">Tecnologias e parceiros que usamos</a></li>
+<li><a href="/casos">Casos</a></li>
+<li><a href="/seguranca">Segurança e não custódia</a></li>
+<li><a href="/glossario">Glossário</a></li>
+<li><a href="/faq">FAQ</a></li>
+<li><a href="/apoiar">Apoiar a Aceite</a></li>
+</ul>
+</div>
+<div>
+<h4>Contato</h4>
+<ul>
+<li><a href="mailto:contacto@aceitebitcoin.tech">contacto@aceitebitcoin.tech</a></li>
+<li><a href="https://wa.me/5562996121939" rel="noopener" target="_blank">WhatsApp: +55 62 99612-1939</a></li>
+<li><a href="https://www.instagram.com/_aceitebitcoin" rel="noopener" target="_blank">Instagram: @_aceitebitcoin</a></li>
+<li><a href="/contato">Formulário de contato</a></li>
+</ul>
+<h4 style="margin-top:1.4em;">Legal</h4>
+<ul>
+<li><a href="/privacidade">Privacidade</a></li>
+<li><a href="/cookies">Cookies</a></li>
+<li><a href="/termos">Termos</a></li>
+</ul>
+</div>
+</div>
+<div class="rodape-fundo">
+<p>© <span data-ano="">2026</span> Aceite Bitcoin. Empresa em fase de constituição. Razão social, CNPJ e endereço serão publicados após a constituição. <span class="etiqueta-confirmar">[CONFIRMAR]</span></p>
+</div>
+</div>
 </footer>
-<script src="/main.js"></script>
+
+<div aria-label="Marcar conversa inicial gratuita" class="barra-movel" role="region">
+<img alt="" aria-hidden="true" height="98" src="/assets/logo-horizontal-cream.png" width="615"/>
+<a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
+</div>
 </body>
 </html>
