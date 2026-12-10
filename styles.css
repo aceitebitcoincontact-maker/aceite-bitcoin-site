@@ -584,3 +584,6 @@ main{padding-top:82px}
   .fundo-trezor .marca-fundo{opacity:.22;filter:none}
   .fundo-btcpay .marca-fundo{opacity:.14}
 }
+
+/* Sem círculos decorativos nas aberturas das páginas internas */
+.pagina>section.seccao:first-child::before,.pagina>section.seccao:first-child::after{display:none!important}
