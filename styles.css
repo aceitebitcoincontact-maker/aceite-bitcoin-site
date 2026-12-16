@@ -522,7 +522,7 @@ main{padding-top:82px}
 }
 /* Celular e tablet: painel próprio, que rola sozinho */
 @media (max-width:1080px){
-  .nav-principal{position:fixed;top:calc(env(safe-area-inset-top,0px) + 84px);left:10px;right:10px;bottom:auto;max-height:calc(100dvh - 96px - env(safe-area-inset-top,0px));overflow-y:auto;overscroll-behavior:contain;padding:10px;border-radius:var(--r-grande);box-shadow:0 24px 48px rgba(12,46,35,.4)}
+  .nav-principal{position:fixed;z-index:90;top:calc(env(safe-area-inset-top,0px) + 84px);left:10px;right:10px;bottom:auto;max-height:calc(100dvh - 96px - env(safe-area-inset-top,0px));overflow-y:auto;overscroll-behavior:contain;padding:10px;border-radius:var(--r-grande);box-shadow:0 24px 48px rgba(12,46,35,.4)}
   .nav-principal ul{gap:2px}
   .nav-principal li{border-bottom:1px solid rgba(250,248,237,.1)}
   .nav-principal li:last-child,.nav-principal li.so-movel{border-bottom:0}
@@ -542,7 +542,7 @@ main{padding-top:82px}
   /* Página parada por trás e sem a barra fixa a tapar o menu */
   body.menu-aberto{overflow:hidden}
   body.menu-aberto .barra-movel{display:none}
-  body.menu-aberto::after{content:"";position:fixed;inset:0;background:rgba(12,46,35,.35);z-index:40}
+  body.menu-aberto::after{content:"";position:fixed;inset:0;background:rgba(12,46,35,.35);z-index:40;pointer-events:none}
 }
 /* O desfoque do cabeçalho prenderia o painel fixo dentro da cápsula: desliga-se com o menu aberto */
 @media (max-width:1080px){body.menu-aberto .site-header .container{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--verde-escuro)}}
