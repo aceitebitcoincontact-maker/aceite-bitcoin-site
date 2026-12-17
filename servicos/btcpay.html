@@ -64,49 +64,112 @@
 </header>
 
 <main id="conteudo" tabindex="-1">
-<section class="pagina" data-rota="servicos/btcpay">
-<section class="seccao seccao-verde-clara">
-<div class="container">
-<div class="cabecalho-seccao">
-<h1>Receba Bitcoin direto na sua carteira</h1>
-<p class="lead">Com BTCPay Server, sua loja cobra no balcão, online ou por link de pagamento. O cliente paga, o Bitcoin cai na carteira do seu negócio. Sem processador segurando seu dinheiro e sem comissão por venda.</p>
-<p><a class="btn btn-branco" href="https://wa.me/5562996121939?text=Ol%C3%A1%2C%20quero%20receber%20em%20Bitcoin%20com%20BTCPay%20Server.%20Meu%20neg%C3%B3cio%20%C3%A9%3A%20___.%20Vendo%20no%20balc%C3%A3o%2C%20online%20ou%20os%20dois%3A%20___." rel="noopener" target="_blank">Chamar no WhatsApp</a> <a class="btn btn-secundario" href="/demo">Ver a demonstração</a></p>
-</div>
-</div>
-</section>
-<section class="seccao seccao-branca">
-<div class="container">
-<h2>Como a venda acontece</h2>
-<p>Você digita o valor em reais. O BTCPay mostra o código de pagamento na tela. O cliente lê com a carteira dele, confirma, e você vê o pagamento recebido. Na loja online é o mesmo caminho dentro do checkout, ao lado do Pix e do cartão.</p>
-<p>Quer ver antes de falar com a gente? A <a href="/demo">demonstração</a> mostra esse fluxo de ponta a ponta. É uma simulação, nenhum pagamento real acontece nela.</p>
-<h2>O que dá para fazer com ele</h2>
-<p><strong>Balcão.</strong> Ponto de venda no celular, tablet ou computador da loja, com produtos cadastrados ou valor digitado na hora. É o que já funciona na The Boys, barbearia parceira e nosso primeiro caso real.</p>
-<p><strong>Loja online.</strong> Checkout ligado à sua plataforma, com pedido marcado como pago quando o pagamento confirma.</p>
-<p><strong>Link de pagamento.</strong> Para vender pelo WhatsApp ou cobrar um serviço, você manda o link e o cliente paga de onde estiver. Também serve para fatura avulsa.</p>
-<p><strong>Lightning.</strong> Para venda pequena e rápida no balcão, o pagamento pela rede Lightning confirma em segundos e a taxa de rede costuma ser de centavos. A gente avalia com você o melhor caminho para ligar, sem entregar a custódia.</p>
-<p><strong>Controle.</strong> Cada pagamento fica registrado como fatura, com histórico para conferir e exportar para a contabilidade.</p>
-<div class="caixa-info"><strong>Suas chaves continuam suas.</strong> O BTCPay é ligado à carteira do negócio só para observar, com a chave pública. Ele gera os endereços de recebimento e enxerga os pagamentos, mas não consegue gastar. A Aceite nunca pede sua senha, sua frase de recuperação nem sua chave privada. <a href="/seguranca">Como funciona a não custódia</a></div>
-</div>
-</section>
-<section class="seccao seccao-creme">
-<div class="container">
-<h2>Liga na loja que você já tem</h2>
-<p>Integrações verificadas na documentação oficial do projeto:</p>
+<style>
+.bp-hero{background:linear-gradient(135deg,#0F9156,#0B6B3F);color:#fff;padding:34px 0 30px}
+.bp-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
+.bp-brand{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.bp-logo{width:44px;height:80px;flex:0 0 auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.25))}
+.bp-logo svg{width:100%;height:100%;overflow:visible}
+.bp-logo .q{transform-box:fill-box;transform-origin:center;animation:bpPeca 6s ease-in-out infinite}
+.bp-logo .q2{animation-delay:.25s}.bp-logo .q3{animation-delay:.5s}.bp-logo .q4{animation-delay:.75s}
+@keyframes bpPeca{0%,100%{transform:none}12%{transform:translateY(-7px) rotate(-4deg)}24%{transform:none}}
+.bp-brand b{font-size:1.5rem;line-height:1.05;display:block}
+.bp-brand small{opacity:.92;font-weight:600}
+.bp-hero h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.05;margin:.1em 0 .35em;color:#fff}
+.bp-hero .lead{color:#EAF7EF;font-size:1.05rem;max-width:34ch}
+.bp-chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.bp-chips span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.35em .8em;border-radius:999px;font-weight:600;font-size:.88rem}
+.bp-phone{background:#0D2E24;border-radius:34px;padding:12px;max-width:330px;margin:0 auto;box-shadow:0 24px 50px rgba(0,0,0,.35);width:100%}
+.bp-screen{background:#FAF8ED;border-radius:24px;padding:18px 16px 16px;color:#123F31;min-height:430px;display:flex;flex-direction:column}
+.bp-top{display:flex;align-items:center;gap:9px;font-weight:700}
+.bp-top img{width:22px;height:40px;object-fit:contain}
+.bp-top small{margin-left:auto;background:#E3F4E8;color:#0B6B3F;padding:.2em .6em;border-radius:999px;font-size:.72rem}
+.bp-amount{text-align:center;font-size:2.3rem;font-weight:700;margin:18px 0 2px}
+.bp-btc{text-align:center;color:#5b6b61;font-weight:600;margin-bottom:14px}
+.bp-values{display:flex;gap:8px;justify-content:center;margin-bottom:14px}
+.bp-values button,.bp-pay{font:inherit;cursor:pointer;border-radius:999px;font-weight:700}
+.bp-values button{border:2px solid #0F9156;background:#fff;color:#0B6B3F;padding:.45em 1em}
+.bp-values button.on{background:#0F9156;color:#fff}
+.bp-qr{width:168px;height:168px;margin:4px auto;background:#fff;border-radius:16px;display:grid;place-items:center;position:relative;overflow:hidden}
+.bp-qr svg{width:146px;height:146px}
+.bp-scan{position:absolute;left:8px;right:8px;height:3px;background:#0F9156;border-radius:3px;top:12px;animation:bpScan 2.2s ease-in-out infinite alternate;opacity:0}
+.bp-screen.wait .bp-scan{opacity:1}
+@keyframes bpScan{from{top:12px}to{top:152px}}
+.bp-status{text-align:center;font-weight:700;min-height:1.5em;margin:10px 0}
+.bp-check{width:74px;height:74px;margin:28px auto 6px;border-radius:50%;background:#0F9156;color:#fff;display:none;place-items:center;font-size:2.4rem;animation:bpPop .45s ease}
+@keyframes bpPop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+.bp-screen.paid .bp-qr,.bp-screen.paid .bp-values{display:none}
+.bp-screen.paid .bp-check{display:grid}
+.bp-pay{margin-top:auto;background:#0F9156;color:#fff;border:0;padding:.85em 1em;font-size:1rem;width:100%}
+.bp-pay:hover{background:#0B6B3F}
+.bp-sim{text-align:center;font-size:.78rem;color:#5b6b61;margin-top:8px}
+.bp-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.bp-card{background:#fff;border:1px solid #E2E8E0;border-radius:18px;padding:16px}
+.bp-card b{display:block;margin-bottom:4px}
+.bp-card p{margin:0;color:#43544a;font-size:.94rem}
+.bp-shot{border-radius:20px;overflow:hidden;border:1px solid #E2E8E0;background:#0D2E24}
+.bp-shot img{width:100%;height:230px;object-fit:cover;display:block}
+.bp-shot figcaption{color:#EAF7EF;padding:10px 14px;font-size:.9rem}
+.bp-faq details{background:#fff;border:1px solid #E2E8E0;border-radius:14px;padding:13px 16px;margin-bottom:9px}
+.bp-faq summary{font-weight:700;cursor:pointer}
+.bp-faq p{margin:.6em 0 0;color:#43544a}
+@media(max-width:820px){.bp-grid{grid-template-columns:1fr}.bp-screen{min-height:410px}}
+@media(prefers-reduced-motion:reduce){.bp-logo .q,.bp-scan,.bp-check{animation:none}}
+</style>
+<section class="bp-hero"><div class="container bp-grid">
 <div>
-<span class="pill">WooCommerce</span><span class="pill">Shopify</span><span class="pill">Magento</span><span class="pill">PrestaShop</span><span class="pill">Drupal</span><span class="pill">OpenCart</span><span class="pill">BigCommerce</span><span class="pill">Wix</span><span class="pill">Odoo</span><span class="pill">Ecwid</span><span class="pill">Shopware</span><span class="pill">Ghost</span><span class="pill">WHMCS</span><span class="pill">Zapier</span><span class="pill">API Greenfield</span>
+<div class="bp-brand"><span class="bp-logo" aria-hidden="true"><svg id="レイヤー_1" data-name="レイヤー 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 105.46 188.47"><defs><style>.cls-1{fill:#cedc21;}.cls-2{fill:#51b13e;}.cls-3{fill:#1e7a44;}.cls-4{fill:#fff;}</style></defs><title>btcpay</title><path class="cls-1 q q1" d="M117.24,247.32a11.06,11.06,0,0,1-11-11.06V69.91a11.06,11.06,0,1,1,22.11,0V236.26A11.06,11.06,0,0,1,117.24,247.32Z" transform="translate(-106.19 -58.85)"/><path class="cls-2 q q2" d="M117.25,247.32a11.06,11.06,0,0,1-4.75-21l66.66-31.64L110.69,144.2a11.05,11.05,0,1,1,13.11-17.8l83.35,61.41a11,11,0,0,1-1.82,18.88L122,246.25A10.94,10.94,0,0,1,117.25,247.32Z" transform="translate(-106.19 -58.85)"/><path class="cls-1 q q1" d="M117.25,181.93a11.05,11.05,0,0,1-6.56-20l68.47-50.45L112.5,79.89a11.05,11.05,0,0,1,9.48-20l83.35,39.56a11.05,11.05,0,0,1,1.82,18.89L123.8,179.78A11,11,0,0,1,117.25,181.93Z" transform="translate(-106.19 -58.85)"/><polygon class="cls-3" points="22.11 70.86 22.11 117.61 53.82 94.25 22.11 70.86"/><rect class="cls-4" y="51.26" width="22.11" height="53.89"/><path class="cls-1 q q1" d="M128.3,69.91a11.06,11.06,0,1,0-22.11,0V209H128.3Z" transform="translate(-106.19 -58.85)"/></svg></span><span><b>BTCPay Server</b><small>software livre · licença MIT</small></span></div>
+<h1>Receba Bitcoin direto na sua carteira</h1>
+<p class="lead">Cliente paga. Cai na sua carteira. Sem intermediário, sem comissão por venda.</p>
+<div class="bp-chips"><span>Balcão</span><span>Loja online</span><span>Link no WhatsApp</span><span>Lightning</span></div>
+<p><a class="btn btn-branco" href="https://wa.me/5562996121939?text=Ol%C3%A1%2C%20quero%20receber%20em%20Bitcoin%20com%20BTCPay%20Server." rel="noopener" target="_blank">Chamar no WhatsApp</a></p>
 </div>
-<p>Usa Nuvemshop, Loja Integrada ou outra plataforma sem integração oficial? A conexão pode ser feita pela API ou por link de pagamento, avaliado caso a caso. Conta pra gente qual é a sua plataforma na conversa e confirmamos o caminho antes de avançar.</p>
-<h2>As dúvidas de sempre</h2>
-<p><strong>Meu cliente só usa Pix.</strong> Tudo bem, o Pix continua. Bitcoin entra como mais uma forma de receber, para o cliente que já tem e quer pagar assim. Você não troca nada do que já funciona.</p>
-<p><strong>E se o preço cair depois da venda?</strong> Você recebe em Bitcoin e decide o que fazer: guardar ou vender quando quiser. A Aceite não converte nem guarda seu dinheiro, então essa decisão é sempre sua, sem pressa de intermediário.</p>
-<p><strong>Quanto custa manter?</strong> O BTCPay Server é software livre e aberto, sem comissão por venda. Existe custo de hospedagem do servidor e a taxa de rede de cada pagamento, paga por quem envia. Na conversa inicial a gente mostra esse custo com clareza, sem surpresa depois.</p>
-<p><strong>Preciso entender de tecnologia?</strong> Não. A Aceite configura, faz o pagamento de teste com você e deixa sua equipe sabendo confirmar cada venda. O suporte mensal fica para dúvidas e ajustes.</p>
-<p>Fonte: documentação oficial do BTCPay Server, <a href="https://docs.btcpayserver.org/" rel="noopener" target="_blank">docs.btcpayserver.org</a> e <a href="https://btcpayserver.org/" rel="noopener" target="_blank">btcpayserver.org</a>.</p>
-<div class="cta-final"><div class="cta-final-marca"><p><strong>Quer receber assim na sua loja?</strong> A primeira conversa é gratuita e sem compromisso.</p></div><a class="btn btn-branco" href="https://wa.me/5562996121939?text=Ol%C3%A1%2C%20quero%20receber%20em%20Bitcoin%20com%20BTCPay%20Server.%20Meu%20neg%C3%B3cio%20%C3%A9%3A%20___.%20Vendo%20no%20balc%C3%A3o%2C%20online%20ou%20os%20dois%3A%20___." rel="noopener" target="_blank">Chamar no WhatsApp</a></div>
+<div class="bp-phone" aria-label="Demonstração interativa do pagamento com BTCPay Server">
+<div class="bp-screen" id="bpScreen">
+<div class="bp-top"><img src="/assets/fotos/btcpay-simbolo.png" alt="Logotipo do BTCPay Server">BTCPay Server<small>simulação</small></div>
+<div class="bp-amount" id="bpAmount">R$ 50,00</div>
+<div class="bp-btc" id="bpBtc">≈ 0,00100000 BTC · exemplo</div>
+<div class="bp-values" role="group" aria-label="Escolha o valor">
+<button type="button" data-v="25">R$ 25</button><button type="button" data-v="50" class="on">R$ 50</button><button type="button" data-v="100">R$ 100</button>
 </div>
-</section>
-</section>
-</main>
+<div class="bp-qr" aria-hidden="true"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#fff"/><g fill="#123F31"><rect x="4" y="4" width="24" height="24"/><rect x="72" y="4" width="24" height="24"/><rect x="4" y="72" width="24" height="24"/><rect x="10" y="10" width="12" height="12" fill="#fff"/><rect x="78" y="10" width="12" height="12" fill="#fff"/><rect x="10" y="78" width="12" height="12" fill="#fff"/><rect x="14" y="14" width="4" height="4"/><rect x="82" y="14" width="4" height="4"/><rect x="14" y="82" width="4" height="4"/><path d="M36 6h8v8h-8zM52 6h8v16h-8zM36 22h16v8H36zM60 30h8v8h-8zM6 36h16v8H6zM30 38h8v16h-8zM46 42h16v8H46zM70 38h8v24h-8zM86 36h8v16h-8zM38 62h8v8h-8zM54 58h8v16h-8zM70 70h24v8H70zM36 78h16v8H36zM60 82h8v12h-8zM78 86h16v8H78zM36 94h8v4h-8z"/></g></svg><span class="bp-scan"></span></div>
+<div class="bp-check" aria-hidden="true">✓</div>
+<p class="bp-status" id="bpStatus">Toque em cobrar e veja acontecer</p>
+<button class="bp-pay" id="bpPay" type="button">Cobrar agora</button>
+<p class="bp-sim">Simulação. Nenhum pagamento real.</p>
+</div></div>
+</div></section>
+
+<section class="seccao seccao-branca"><div class="container">
+<h2>Na sua loja, assim</h2>
+<div class="bp-cards">
+<div class="bp-card"><b>Balcão</b><p>Celular ou tablet vira caixa. Valor digitado ou produto cadastrado.</p></div>
+<div class="bp-card"><b>Loja online</b><p>Checkout ao lado do Pix. Pedido pago, marcado sozinho.</p></div>
+<div class="bp-card"><b>WhatsApp</b><p>Link de pagamento. Cliente paga de onde estiver.</p></div>
+<div class="bp-card"><b>Suas chaves</b><p>Só observação. A gente nunca pede senha nem frase.</p></div>
+</div>
+<p style="margin-top:18px"><span class="pill">WooCommerce</span><span class="pill">Shopify</span><span class="pill">Magento</span><span class="pill">PrestaShop</span><span class="pill">Wix</span><span class="pill">Odoo</span><span class="pill">API Greenfield</span></p>
+<figure class="bp-shot"><img src="/assets/fotos/pagamento-balcao.jpg" alt="Pagamento em Bitcoin no balcão de uma loja" loading="lazy"><figcaption>No balcão, como já funciona na The Boys, nosso primeiro caso real. <a href="/casos" style="color:#CCF4A2;font-weight:700">Ver o caso</a></figcaption></figure>
+</div></section>
+
+<section class="seccao seccao-creme"><div class="container bp-faq">
+<h2>Dúvidas rápidas</h2>
+<details><summary>Meu cliente só usa Pix</summary><p>O Pix continua. Bitcoin é mais uma forma de receber, pra quem já tem.</p></details>
+<details><summary>E se o preço cair?</summary><p>Você recebe em Bitcoin e decide: guardar ou vender. A gente não converte nem guarda.</p></details>
+<details><summary>Quanto custa manter?</summary><p>Software livre, sem comissão por venda. Custo de hospedagem e taxa de rede, mostrados com clareza na conversa.</p></details>
+<details><summary>Preciso entender de tecnologia?</summary><p>Não. A Aceite configura, testa com você e deixa a equipe sabendo confirmar cada venda.</p></details>
+<p style="font-size:.9rem">BTCPay Server é software livre e aberto, licença MIT. <a href="https://btcpayserver.org/" rel="noopener" target="_blank">btcpayserver.org</a></p>
+<div class="cta-final"><div class="cta-final-marca"><p><strong>Quer receber assim?</strong> Primeira conversa gratuita.</p></div><a class="btn btn-branco" href="https://wa.me/5562996121939?text=Ol%C3%A1%2C%20quero%20receber%20em%20Bitcoin%20com%20BTCPay%20Server." rel="noopener" target="_blank">Chamar no WhatsApp</a></div>
+</div></section>
+<script>
+(function(){var s=document.getElementById('bpScreen'),a=document.getElementById('bpAmount'),b=document.getElementById('bpBtc'),st=document.getElementById('bpStatus'),pay=document.getElementById('bpPay'),v=50,timer;
+function fmt(n){return 'R$ '+n.toFixed(2).replace('.',',')}
+document.querySelectorAll('.bp-values button').forEach(function(btn){btn.addEventListener('click',function(){document.querySelectorAll('.bp-values button').forEach(function(x){x.classList.remove('on')});btn.classList.add('on');v=+btn.dataset.v;a.textContent=fmt(v);b.textContent='≈ '+(v/50000).toFixed(8).replace('.',',')+' BTC · exemplo';reset();})});
+function reset(){clearTimeout(timer);s.classList.remove('wait','paid');st.textContent='Toque em cobrar e veja acontecer';pay.textContent='Cobrar agora';}
+pay.addEventListener('click',function(){if(s.classList.contains('paid')){reset();return}s.classList.add('wait');st.textContent='Cliente lendo o código…';pay.textContent='Aguardando pagamento…';timer=setTimeout(function(){s.classList.remove('wait');s.classList.add('paid');st.textContent='Pagamento recebido · '+fmt(v);pay.textContent='Cobrar de novo';},1800);});
+})();
+</script>
+</main></main>
 
 <footer class="site-footer">
 <div class="container">
