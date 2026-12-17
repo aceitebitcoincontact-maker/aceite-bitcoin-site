@@ -79,7 +79,8 @@
 .bp-hero .lead{color:#EAF7EF;font-size:1.05rem;max-width:34ch}
 .bp-chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
 .bp-chips span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.35em .8em;border-radius:999px;font-weight:600;font-size:.88rem}
-.bp-phone{background:#0D2E24;border-radius:34px;padding:12px;max-width:330px;margin:0 auto;box-shadow:0 24px 50px rgba(0,0,0,.35);width:100%}
+.bp-phone{background:#0D2E24;border-radius:34px;padding:10px;max-width:300px;margin:0 auto;box-shadow:0 24px 50px rgba(0,0,0,.35);width:100%}
+.bp-print{margin:0}.bp-print img{width:100%;height:auto;display:block;border-radius:25px}.bp-print figcaption{color:#EAF7EF;font-size:.8rem;font-weight:600;text-align:center;padding:9px 6px 3px}
 .bp-screen{background:#FAF8ED;border-radius:24px;padding:18px 16px 16px;color:#123F31;min-height:430px;display:flex;flex-direction:column}
 .bp-top{display:flex;align-items:center;gap:9px;font-weight:700}
 .bp-top img{width:22px;height:40px;object-fit:contain}
@@ -124,20 +125,7 @@
 <div class="bp-chips"><span>Balcão</span><span>Loja online</span><span>Link no WhatsApp</span><span>Lightning</span></div>
 <p><a class="btn btn-branco" href="https://wa.me/5562996121939?text=Ol%C3%A1%2C%20quero%20receber%20em%20Bitcoin%20com%20BTCPay%20Server." rel="noopener" target="_blank">Chamar no WhatsApp</a></p>
 </div>
-<div class="bp-phone" aria-label="Demonstração interativa do pagamento com BTCPay Server">
-<div class="bp-screen" id="bpScreen">
-<div class="bp-top"><img src="/assets/fotos/btcpay-simbolo.png" alt="Logotipo do BTCPay Server">BTCPay Server<small>simulação</small></div>
-<div class="bp-amount" id="bpAmount">R$ 50,00</div>
-<div class="bp-btc" id="bpBtc">≈ 0,00100000 BTC · exemplo</div>
-<div class="bp-values" role="group" aria-label="Escolha o valor">
-<button type="button" data-v="25">R$ 25</button><button type="button" data-v="50" class="on">R$ 50</button><button type="button" data-v="100">R$ 100</button>
-</div>
-<div class="bp-qr" aria-hidden="true"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#fff"/><g fill="#123F31"><rect x="4" y="4" width="24" height="24"/><rect x="72" y="4" width="24" height="24"/><rect x="4" y="72" width="24" height="24"/><rect x="10" y="10" width="12" height="12" fill="#fff"/><rect x="78" y="10" width="12" height="12" fill="#fff"/><rect x="10" y="78" width="12" height="12" fill="#fff"/><rect x="14" y="14" width="4" height="4"/><rect x="82" y="14" width="4" height="4"/><rect x="14" y="82" width="4" height="4"/><path d="M36 6h8v8h-8zM52 6h8v16h-8zM36 22h16v8H36zM60 30h8v8h-8zM6 36h16v8H6zM30 38h8v16h-8zM46 42h16v8H46zM70 38h8v24h-8zM86 36h8v16h-8zM38 62h8v8h-8zM54 58h8v16h-8zM70 70h24v8H70zM36 78h16v8H36zM60 82h8v12h-8zM78 86h16v8H78zM36 94h8v4h-8z"/></g></svg><span class="bp-scan"></span></div>
-<div class="bp-check" aria-hidden="true">✓</div>
-<p class="bp-status" id="bpStatus">Toque em cobrar e veja acontecer</p>
-<button class="bp-pay" id="bpPay" type="button">Cobrar agora</button>
-<p class="bp-sim">Simulação. Nenhum pagamento real.</p>
-</div></div>
+<figure class="bp-phone bp-print"><img src="/assets/fotos/checkout-the-boys-btcpay.svg" alt="Print real de checkout BTCPay Server na The Boys Barbearia, total de R$ 95,00, com QR oculto" width="520" height="987" fetchpriority="high"><figcaption>Print real de checkout BTCPay · QR oculto por segurança</figcaption></figure>
 </div></section>
 
 <section class="seccao seccao-branca"><div class="container">
@@ -161,14 +149,6 @@
 <p style="font-size:.9rem">BTCPay Server é software livre e aberto, licença MIT. <a href="https://btcpayserver.org/" rel="noopener" target="_blank">btcpayserver.org</a></p>
 <div class="cta-final"><div class="cta-final-marca"><p><strong>Quer receber assim?</strong> Primeira conversa gratuita.</p></div><a class="btn btn-branco" href="https://wa.me/5562996121939?text=Ol%C3%A1%2C%20quero%20receber%20em%20Bitcoin%20com%20BTCPay%20Server." rel="noopener" target="_blank">Chamar no WhatsApp</a></div>
 </div></section>
-<script>
-(function(){var s=document.getElementById('bpScreen'),a=document.getElementById('bpAmount'),b=document.getElementById('bpBtc'),st=document.getElementById('bpStatus'),pay=document.getElementById('bpPay'),v=50,timer;
-function fmt(n){return 'R$ '+n.toFixed(2).replace('.',',')}
-document.querySelectorAll('.bp-values button').forEach(function(btn){btn.addEventListener('click',function(){document.querySelectorAll('.bp-values button').forEach(function(x){x.classList.remove('on')});btn.classList.add('on');v=+btn.dataset.v;a.textContent=fmt(v);b.textContent='≈ '+(v/50000).toFixed(8).replace('.',',')+' BTC · exemplo';reset();})});
-function reset(){clearTimeout(timer);s.classList.remove('wait','paid');st.textContent='Toque em cobrar e veja acontecer';pay.textContent='Cobrar agora';}
-pay.addEventListener('click',function(){if(s.classList.contains('paid')){reset();return}s.classList.add('wait');st.textContent='Cliente lendo o código…';pay.textContent='Aguardando pagamento…';timer=setTimeout(function(){s.classList.remove('wait');s.classList.add('paid');st.textContent='Pagamento recebido · '+fmt(v);pay.textContent='Cobrar de novo';},1800);});
-})();
-</script>
 </main></main>
 
 <footer class="site-footer">
