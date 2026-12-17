@@ -95,4 +95,9 @@
     window.addEventListener('scroll', alternarBarra, { passive: true });
     alternarBarra();
   }
+  var busca=document.getElementById('busca-lista');
+  if(busca){var itens=document.querySelectorAll('.faq-item,.glossario-lista > div');
+    busca.addEventListener('input',function(){var q=busca.value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+      itens.forEach(function(el){var t=el.textContent.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+        el.style.display=(!q||t.indexOf(q)>-1)?'':'none';});});}
 })();
