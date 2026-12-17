@@ -74,6 +74,7 @@
       botaoSimular.textContent = 'Pagamento recebido ✓';
       sinalSonoro();
       if (botaoRepor) botaoRepor.hidden = false;
+      var cta = document.getElementById('demo-cta'); if (cta) cta.hidden = false;
     }, 2200);
   }
 
@@ -85,6 +86,7 @@
     botaoSimular.disabled = false;
     botaoSimular.textContent = 'Simular pagamento do cliente';
     if (botaoRepor) botaoRepor.hidden = true;
+    var cta2 = document.getElementById('demo-cta'); if (cta2) cta2.hidden = true;
   }
 
   if (botaoSimular) botaoSimular.addEventListener('click', simular);

@@ -1,6 +1,6 @@
 /* Aceite Bitcoin: comportamento comum a todas as páginas.
    Sem dependências e sem build. O site funciona sem JavaScript;
-   este arquivo só melhora o menu, os filtros e o formulário. */
+   este arquivo só melhora o menu e o formulário. */
 (function () {
   'use strict';
   document.documentElement.classList.add('js');
@@ -59,28 +59,6 @@
     else if (temSub && temSub.classList.contains('aberto')) { abrirSub(false); if (linkSub) linkSub.focus(); }
   });
 
-  /* ---------- Filtros dos serviços (página inicial) ---------- */
-  var botoesFiltro = document.querySelectorAll('.filtro-btn');
-  var cartoes = document.querySelectorAll('.cartao-servico');
-  var filtroEstado = document.getElementById('filtro-estado');
-  botoesFiltro.forEach(function (b) {
-    b.addEventListener('click', function () {
-      botoesFiltro.forEach(function (x) { x.classList.remove('ativo'); x.setAttribute('aria-pressed', 'false'); });
-      b.classList.add('ativo');
-      b.setAttribute('aria-pressed', 'true');
-      var f = b.getAttribute('data-filtro');
-      var visiveis = 0;
-      cartoes.forEach(function (c) {
-        var mostra = (f === 'todos' || c.getAttribute('data-categoria') === f);
-        c.style.display = mostra ? '' : 'none';
-        if (mostra) visiveis++;
-      });
-      if (filtroEstado) {
-        filtroEstado.textContent = visiveis === 1 ? 'Mostrando 1 serviço.' : 'Mostrando ' + visiveis + ' serviços.';
-      }
-    });
-  });
-
   /* ---------- Ano corrente ---------- */
   document.querySelectorAll('[data-ano]').forEach(function (el) {
     el.textContent = new Date().getFullYear();
@@ -95,9 +73,12 @@
       var nome = valor('f-nome');
       var email = valor('f-email');
       var negocio = valor('f-negocio');
+      var whats = valor('f-whatsapp');
+      var tipo = valor('f-tipo');
+      var horario = valor('f-horario');
       var assunto = valor('f-assunto');
       var mensagem = valor('f-mensagem');
-      var corpo = 'Nome: ' + nome + '\nE-mail: ' + email + (negocio ? '\nNegócio: ' + negocio : '') + '\n\n' + mensagem;
+      var corpo = 'Nome: ' + nome + '\nE-mail: ' + email + (whats ? '\nWhatsApp: ' + whats : '') + (negocio ? '\nNegócio: ' + negocio : '') + (tipo ? '\nTipo de negócio: ' + tipo : '') + (horario ? '\nMelhor horário: ' + horario : '') + '\n\n' + mensagem;
       var destino = 'contacto@aceitebitcoin.tech';
       var estado = document.getElementById('form-estado');
       if (estado) {
@@ -106,5 +87,12 @@
       }
       window.location.href = 'mailto:' + destino + '?subject=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(corpo);
     });
+  }
+  /* Barra fixa do celular: só aparece depois de rolar, para não duplicar o cabeçalho */
+  var barra = document.querySelector('.barra-movel');
+  if (barra) {
+    var alternarBarra = function () { barra.classList.toggle('visivel', window.scrollY > 420); };
+    window.addEventListener('scroll', alternarBarra, { passive: true });
+    alternarBarra();
   }
 })();

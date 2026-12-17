@@ -6,7 +6,7 @@
   --creme:#FAF8ED; --lima:#CCF4A2; --tinta:#1C2B24; --cinza:#55665C;
   --branco:#FFFFFF; --borda:#DDD8C6; --verde-claro:#EDF3EE;
   --raio:10px; --sombra:0 1px 2px rgba(18,63,49,.07); --max:1180px;
-  /* Rácio único de fotografia em todo o site */
+  /* Rácio único de foto em todo o site */
   --ratio-foto:16/9;
   /* Poppins, um peso por papel: 400 texto corrido · 500 destaques de
      leitura (lead, navegação secundária) · 600 títulos correntes, botões
@@ -124,7 +124,7 @@ strong{font-weight:var(--fw-titulo)}
   .baloes .balao.largo:nth-child(even){margin-left:12px;flex-basis:calc(100% - 12px)}
 }
 
-/* Balões sobre a fotografia do herói */
+/* Balões sobre a foto do herói */
 .heroi-baloes{position:absolute;right:4%;bottom:34px;display:flex;flex-direction:column;gap:12px;align-items:flex-end;max-width:320px}
 .balao-flutuante{background:var(--branco);color:var(--verde-escuro);font-size:.88rem;font-weight:var(--fw-titulo);line-height:1.4;padding:12px 16px;border-radius:18px 18px 18px 4px;box-shadow:0 14px 30px rgba(12,46,35,.35)}
 .balao-flutuante.bf-2{background:var(--creme);border-radius:18px 18px 4px 18px;transform:translateX(-26px)}
@@ -143,7 +143,7 @@ strong{font-weight:var(--fw-titulo)}
 .cartao{padding:24px;background:var(--branco);border:1px solid var(--borda);border-radius:var(--raio);padding:28px;box-shadow:var(--sombra)}
 .cartao h3{margin-top:.2em}
 .legenda-foto{font-size:.82rem;color:var(--cinza);margin-top:.6em}
-/* Caixa única de fotografia: TODAS as fotografias do site vivem dentro de
+/* Caixa única de foto: TODAS as fotos do site vivem dentro de
    uma caixa com o mesmo rácio (16/9, var --ratio-foto) e altura limitada
    (max-height), e a imagem preenche a caixa com recorte centrado
    (object-fit:cover; object-position:center), sem esticar nem espremer.
@@ -158,7 +158,7 @@ strong{font-weight:var(--fw-titulo)}
 .caixa-foto.inteira>img{object-fit:contain;padding:12px}
 
 
-/* Perfis de negócio em linhas editoriais: fotografia e texto lado a lado,
+/* Perfis de negócio em linhas editoriais: foto e texto lado a lado,
    alternando o lado a cada linha, sem cartões, sem caixas e sem linhas
    divisórias */
 .perfis{display:flex;flex-direction:column;gap:52px;margin-top:2em}
@@ -612,3 +612,10 @@ main{padding-top:82px}
   .barra-movel .btn{font-size:.88rem;padding:.6em 1em;min-height:40px}
   .barra-movel img{height:20px;width:auto}
 }
+
+/* Quick wins 2026-12-17: barra fixa só após rolar (uma CTA por vez no celular) */
+@media (max-width:1080px){
+  .barra-movel{transform:translateY(140%);transition:transform .25s ease}
+  .barra-movel.visivel{transform:none}
+}
+@media (prefers-reduced-motion:reduce){.barra-movel{transition:none}}
