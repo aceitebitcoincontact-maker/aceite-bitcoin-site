@@ -159,19 +159,32 @@
 </section>
 <section class="seccao seccao-branca">
 <div class="container">
-<div class="grelha-2 invertida">
-<div>
 <h2>Como trabalhamos</h2>
-<p class="lead">Da primeira conversa ao primeiro pagamento. E o acompanhamento continua depois dele.</p>
-<p><a href="/como-funciona">Ver o processo em detalhe →</a></p>
+<p class="lead">Da conversa ao primeiro pagamento.</p>
+<style>
+.processo{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.processo button{border:2px solid #d8e6dc;background:#faf8ed;border-radius:16px;padding:16px 8px;cursor:pointer;font:inherit;color:#123f31;transition:.25s}
+.processo button.ativo{background:#0f9156;color:#fff;border-color:#0f9156;transform:translateY(-3px)}
+.processo .ico{display:block;font-size:30px;margin-bottom:6px}
+.processo strong{display:block;font-size:15px;line-height:1.2}
+.processo-tela{margin-top:12px;background:#123f31;color:#faf8ed;border-radius:18px;padding:22px;min-height:118px}
+.processo-tela h3{color:#ccf4a2;margin:0 0 6px;font-size:22px}
+.processo-tela p{margin:0;font-size:17px;line-height:1.45}
+.processo-tela .anim{animation:procEntra .35s ease}
+@keyframes procEntra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:640px){.processo{grid-template-columns:repeat(2,1fr)}}
+</style>
+<div class="processo" role="tablist" aria-label="Etapas do processo">
+<button class="ativo" data-t="Conversa de 30 minutos, gratuita" data-p="Entendemos seu negócio. Se Bitcoin não fizer sentido agora, dizemos com clareza."><span class="ico">💬</span><strong>Conversa</strong></button>
+<button data-t="Carteira com você" data-p="Chaves sempre nas suas mãos. A Aceite nunca vê nem guarda. BTCPay só observa os pagamentos."><span class="ico">🔑</span><strong>Carteira</strong></button>
+<button data-t="Teste antes de valer" data-p="Pagamento de teste, equipe treinada, sinalização na loja. Foi o caminho da The Boys, nosso primeiro caso real."><span class="ico">✓</span><strong>Teste</strong></button>
+<button data-t="Suporte por perto" data-p="Suporte mensal para dúvidas e ajustes. Sua loja não fica sozinha com o sistema novo."><span class="ico">🤝</span><strong>Suporte</strong></button>
 </div>
-<div>
-<p><strong>Tudo começa com uma conversa de 30 minutos, gratuita.</strong> Entendemos o seu negócio, como você recebe hoje e o que faz sentido mudar. Sem compromisso: se o Bitcoin não fizer sentido agora, dizemos isso com clareza e não avançamos.</p>
-<p><strong>Depois, criamos a carteira do negócio com você.</strong> As chaves ficam sempre nas suas mãos, a Aceite nunca as vê nem as guarda. Com a carteira pronta, configuramos o BTCPay Server ligado só a ela, em modo de observação: o sistema vê os pagamentos chegando, mas não pode mexer no dinheiro.</p>
-<p><strong>Antes de valer, testamos juntos.</strong> Fazemos um pagamento de teste, ensinamos a sua equipe a confirmar cada venda e deixamos o material de sinalização na loja. Foi esse o caminho da The Boys, a barbearia que é o nosso primeiro caso real.</p>
-<p><strong>E continuamos por perto.</strong> Depois da configuração, o suporte mensal cobre dúvidas e ajustes, para a loja não ficar sozinha com o sistema novo.</p>
-</div>
-</div>
+<div class="processo-tela" aria-live="polite"><div class="anim" id="processoTela"><h3>Conversa de 30 minutos, gratuita</h3><p>Entendemos seu negócio. Se Bitcoin não fizer sentido agora, dizemos com clareza.</p></div></div>
+<p style="margin-top:14px;"><a href="/como-funciona">Ver o processo em detalhe →</a></p>
+<script>
+document.querySelectorAll('.processo button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.processo button').forEach(function(x){x.classList.remove('ativo')});b.classList.add('ativo');var t=document.getElementById('processoTela');t.classList.remove('anim');void t.offsetWidth;t.innerHTML='<h3>'+b.dataset.t+'</h3><p>'+b.dataset.p+'</p>';t.classList.add('anim')})});
+</script>
 </div>
 </section>
 <section class="seccao seccao-creme">
