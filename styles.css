@@ -88,7 +88,7 @@ strong{font-weight:var(--fw-titulo)}
 
 /* ---------- Herói fotográfico ---------- */
 .heroi{position:relative;background:var(--verde-escuro-2);color:var(--creme);overflow:hidden}
-.heroi img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.45}
+.heroi img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.55}
 .heroi .veu{position:absolute;inset:0;background:rgba(12,46,35,.86)}
 .heroi .container{position:relative;padding-top:96px;padding-bottom:88px}
 .heroi h1{color:#fff;max-width:620px}
@@ -621,7 +621,7 @@ main{padding-top:82px}
 @media (prefers-reduced-motion:reduce){.barra-movel{transition:none}}
 
 /* Revisão anti-cara-de-IA (17/12/2026): compacto, vibrante, sem balões */
-.heroi .veu{background:linear-gradient(100deg,rgba(15,145,86,.92),rgba(18,63,49,.82))}
+.heroi .veu{background:linear-gradient(100deg,rgba(15,145,86,.86),rgba(18,63,49,.74))}.icone-carteira-inicial{width:52px;height:52px;object-fit:contain;mix-blend-mode:multiply;transform:scale(1.35)}
 .heroi-baloes,.balao::after,.balao-flutuante::after,.marca-fundo{display:none!important}
 .balao,.lista-dia .balao{background:#fff;border:1px solid var(--borda);border-left:4px solid #0F9156;border-radius:14px;transform:none!important;margin:0!important;padding:16px 18px}
 .lista-dia{display:grid;gap:12px}
