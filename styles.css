@@ -173,12 +173,12 @@ strong{font-weight:var(--fw-titulo)}
 
 /* Linhas editoriais de serviços: título à esquerda, descrição à direita,
    sem caixas nem cartões (página Serviços) */
-.servico-linha{display:grid;grid-template-columns:1fr 2fr;gap:8px 40px;padding:26px 0;border-top:1px solid var(--borda)}
+.servico-linha{display:grid;grid-template-columns:56px minmax(180px,1fr) 2fr;gap:10px 22px;padding:28px 0;border-top:2px solid var(--borda);align-items:start} .servico-icone{width:52px;height:52px;border-radius:50%;background:var(--verde-claro);border:1.5px solid var(--verde);color:var(--verde);display:flex;align-items:center;justify-content:center;flex:none} .servico-icone svg{width:27px;height:27px} .servico-icone--imagem{background:var(--branco);overflow:hidden} .servico-icone img{width:38px;height:38px;object-fit:contain}.servico-icone--carteira img{width:100%;height:100%;object-fit:cover}
 .servico-linha:first-of-type{border-top:none;padding-top:6px}
-.servico-linha h3{font-size:1.22rem;margin:0}
+.servico-linha h3{font-size:1.22rem;margin:0;padding-top:12px}
 .servico-linha p{color:var(--cinza);margin:0 0 .5em}
 .servico-linha p:last-child{margin-bottom:0}
-@media (max-width:640px){.servico-linha{grid-template-columns:1fr}}
+@media (max-width:640px){.servico-linha{grid-template-columns:48px 1fr;gap:8px 14px;padding:24px 0}.servico-linha h3{align-self:center;padding-top:0}.servico-linha>div{grid-column:2}.servico-icone{width:46px;height:46px}.servico-icone svg{width:24px;height:24px}.servico-icone img{width:34px;height:34px}}
 
 /* Etapas em texto corrido: título e parágrafo, sem caixas (Como funciona,
    Demonstração) */
