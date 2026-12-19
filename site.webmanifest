@@ -6,7 +6,7 @@
   "display": "browser",
   "background_color": "#FAF8ED",
   "theme_color": "#123F31",
-  "icons": [
+  "icons": [{"src":"/assets/favicon-a.svg","sizes":"any","type":"image/svg+xml"},
     {
       "src": "/assets/icone-192.png",
       "sizes": "192x192",
