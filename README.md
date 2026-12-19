@@ -47,7 +47,7 @@ para compartilhar links). Diferenças em relação ao protótipo:
 | Página não encontrada | `404.html` |
 
 - `styles.css`: todos os estilos.
-- `main.js`: menu no celular, filtros de serviços da página inicial, ano no rodapé e formulário de contato (abre o e-mail do visitante, sem servidor).
+- `main.js`: menu no celular, filtros de serviços da página inicial, ano no rodapé e formulário de contato (abre o WhatsApp da Aceite ou o e-mail do visitante, sem servidor).
 - `demo.js`: simulação do pagamento na página `/demo`. Não cria faturas nem fala com nenhum servidor; o som só toca depois de um clique.
 - O site funciona sem JavaScript: o conteúdo de todas as páginas está no HTML.
 
@@ -68,7 +68,7 @@ para compartilhar links). Diferenças em relação ao protótipo:
 - **Material de sinalização:** fotografia real do material instalado, dimensões e materiais exatos.
 - **Parceiros:** firma de advocacia por escolher.
 - **Legal:** denominação legal, NIF, morada, lei aplicável e foro — a publicar após a constituição da empresa.
-- **Contato:** o formulário abre o programa de e-mail do visitante (mailto). Ligar ao Supabase (`registar_pedido_contacto`, já usado pelo painel) fica para um passo seguinte.
+- **Contato:** o formulário abre o WhatsApp da Aceite (caminho principal) ou o programa de e-mail do visitante, com a mensagem pronta. Sem backend e sem Supabase: decisão de 19/12/2026 aposentar o Supabase/painel por agora (projeto e dados intactos, sem apagar); painel real é o Notion e automações futuras vão para o n8n. Não reativar o Supabase sem decisão nova do Lucas.
 - **Integrações BTCPay:** Nuvemshop e Loja Integrada não têm plugin oficial verificado — ligação por API, a avaliar caso a caso.
 - **Sobre:** apresentação da equipa por definir.
 
@@ -105,6 +105,6 @@ encontrados, antes do redesenho empresarial.
 - Demonstração interativa completa na home — retirada da home; fica só na página `/demo`, com uma chamada compacta na home.
 - Fotografias de stock a fingir produtos/lojas: removidas de sobre, produtos (3), vendas, casos e da home; a home usa uma só fotografia contextual (`balcao.jpg`, legendada como ilustrativa) e os materiais ficam sem fotografia até haver fotografia real.
 
-**Sem erros — verificado:** todas as 20 páginas devolvem HTTP 200; todos os assets (CSS, JS, imagens) devolvem 200; URL inexistente devolve 404; sem etiquetas HTML por fechar, sem IDs duplicados, sem imagens sem `alt`, sem `href` vazios; CSS com chavetas e parênteses equilibrados; sem texto de placeholder (TODO/lorem); ortografia e gramática em pt-PT consistentes; páginas legais coerentes; glossário e FAQ corretos; formulário de contacto funciona (mailto); demonstração interativa funciona (simular/repor, som só após clique).
+**Sem erros — verificado:** todas as 20 páginas devolvem HTTP 200; todos os assets (CSS, JS, imagens) devolvem 200; URL inexistente devolve 404; sem etiquetas HTML por fechar, sem IDs duplicados, sem imagens sem `alt`, sem `href` vazios; CSS com chavetas e parênteses equilibrados; sem texto de placeholder (TODO/lorem); ortografia e gramática em pt-PT consistentes; páginas legais coerentes; glossário e FAQ corretos; formulário de contato funciona (WhatsApp/e-mail); demonstração interativa funciona (simular/repor, som só após clique).
 
 **Redesenho empresarial:** home de empresa (introdução editorial + faixa de factos + tabela de serviços + tipos de negócio + processo em lista de definições + chamada compacta à demonstração + faixa de parceiros + empresa e contacto); Sobre como página editorial (valores e situação atual em listas de definições); Produtos com serviços e materiais em tabelas; Vendas com introdução editorial, benefícios em lista de definições e faixa de contacto; Como funciona com processo e requisitos em listas de definições; Glossário em lista de definições; Casos sem fotografia de stock. Referências: BitLuso e BTCPay Server.

@@ -64,7 +64,7 @@
     el.textContent = new Date().getFullYear();
   });
 
-  /* ---------- Formulário de contato: compõe o e-mail (mailto) ---------- */
+  /* ---------- Formulário de contato: WhatsApp ou e-mail, sem backend ---------- */
   var form = document.getElementById('form-contacto');
   if (form) {
     form.addEventListener('submit', function (ev) {
@@ -79,13 +79,22 @@
       var assunto = valor('f-assunto');
       var mensagem = valor('f-mensagem');
       var corpo = 'Nome: ' + nome + '\nE-mail: ' + email + (whats ? '\nWhatsApp: ' + whats : '') + (negocio ? '\nNegócio: ' + negocio : '') + (tipo ? '\nTipo de negócio: ' + tipo : '') + (horario ? '\nMelhor horário: ' + horario : '') + '\n\n' + mensagem;
-      var destino = 'contacto@aceitebitcoin.tech';
+      var canal = (ev.submitter && ev.submitter.value) || 'whatsapp';
       var estado = document.getElementById('form-estado');
-      if (estado) {
-        estado.hidden = false;
-        estado.textContent = 'Abrindo seu programa de e-mail com a mensagem pronta para ' + destino + '.';
+      if (canal === 'email') {
+        var destino = 'contacto@aceitebitcoin.tech';
+        if (estado) {
+          estado.hidden = false;
+          estado.textContent = 'Abrindo seu programa de e-mail com a mensagem pronta para ' + destino + '.';
+        }
+        window.location.href = 'mailto:' + destino + '?subject=' + encodeURIComponent('[Site] ' + assunto) + '&body=' + encodeURIComponent(corpo);
+      } else {
+        if (estado) {
+          estado.hidden = false;
+          estado.textContent = 'Abrindo o WhatsApp da Aceite com a mensagem pronta. É só tocar em enviar.';
+        }
+        window.open('https://wa.me/5562996121939?text=' + encodeURIComponent(assunto + '\n\n' + corpo), '_blank', 'noopener');
       }
-      window.location.href = 'mailto:' + destino + '?subject=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(corpo);
     });
   }
   /* Barra fixa do celular: só aparece depois de rolar, para não duplicar o cabeçalho */
