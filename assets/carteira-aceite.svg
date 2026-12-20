@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-label="Carteira Aceite Bitcoin">
+<defs>
+<linearGradient id="corpo" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1a5240"/>
+<stop offset="1" stop-color="#0c2e23"/>
+</linearGradient>
+<linearGradient id="interior" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#c4ec7d"/>
+<stop offset="1" stop-color="#9ed65a"/>
+</linearGradient>
+</defs>
+<rect x="78" y="52" width="484" height="170" rx="42" fill="url(#interior)"/>
+<path d="M112 104h416M112 146h416" stroke="#7fb83e" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+<path d="M48 178c0-34 26-58 60-58h424c34 0 60 24 60 58v190c0 34-26 60-60 60H108c-34 0-60-26-60-60Z" fill="url(#corpo)"/>
+<path d="M48 190c90-26 180-38 272-38s182 12 272 38" fill="none" stroke="#2a6b52" stroke-width="8" opacity=".7"/>
+<rect x="76" y="164" width="488" height="236" rx="38" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round" opacity=".35"/>
+<path d="M452 244h84c30 0 54 22 54 50s-24 50-54 50h-84c-16 0-28-12-28-28v-44c0-16 12-28 28-28Z" fill="#14503a" stroke="#2a6b52" stroke-width="6"/>
+<circle cx="538" cy="294" r="17" fill="#ffffff"/>
+<circle cx="306" cy="286" r="94" fill="#ffffff"/>
+<text x="306" y="338" text-anchor="middle" font-family="Poppins, Arial, Helvetica, sans-serif" font-size="150" font-weight="700" fill="#0e9f5d">a</text>
+</svg>
