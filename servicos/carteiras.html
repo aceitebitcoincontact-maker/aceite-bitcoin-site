@@ -1,158 +1,269 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="light" name="color-scheme"/>
 <title>Carteira Bitcoin da loja e autocustódia | Aceite Bitcoin</title>
-<meta name="description" content="Ajudamos a criar e a guardar a carteira do negócio, com as chaves sempre nas suas mãos. Uma sessão individual, passo a passo, sem jargão.">
-<meta name="theme-color" content="#123F31">
-<link rel="canonical" href="https://aceitebitcoin.tech/servicos/carteiras">
-<meta property="og:url" content="https://aceitebitcoin.tech/servicos/carteiras">
-<meta property="og:image" content="https://aceitebitcoin.tech/assets/social.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Aceite Bitcoin, consultoria de pagamentos em Bitcoin">
-<meta name="twitter:card" content="summary_large_image">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="Aceite Bitcoin">
-<meta property="og:title" content="Carteira Bitcoin da loja e autocustódia | Aceite Bitcoin">
-<meta property="og:description" content="Ajudamos a criar e a guardar a carteira do negócio, com as chaves sempre nas suas mãos. Uma sessão individual, passo a passo, sem jargão.">
-<link rel="icon" href="/assets/favicon-a.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/assets/icone-512.png" type="image/png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
-<script src="/main.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Carteira Bitcoin da loja e autocustódia","serviceType":"Configuração de carteira Bitcoin e autocustódia","url":"https://aceitebitcoin.tech/servicos/carteiras","areaServed":"BR","provider":{"@type":"Organization","name":"Aceite Bitcoin","url":"https://aceitebitcoin.tech/","logo":"https://aceitebitcoin.tech/assets/icone-512.png","email":"contacto@aceitebitcoin.tech","sameAs":["https://www.instagram.com/_aceitebitcoin/"]}}</script></head>
+<meta content="BlueWallet para o caixa do dia a dia e Trezor Safe para a reserva: configuração, backup da seed offline, teste de recuperação e xpub watch-only para o BTCPay. As chaves ficam sempre consigo." name="description"/>
+<link href="https://aceitebitcoin.tech/servicos/carteiras" rel="canonical"/>
+<meta content="#123F31" name="theme-color"/>
+<meta content="website" property="og:type"/>
+<meta content="pt_BR" property="og:locale"/>
+<meta content="Aceite Bitcoin" property="og:site_name"/>
+<meta content="Carteira Bitcoin da loja e autocustódia | Aceite Bitcoin" property="og:title"/>
+<meta content="BlueWallet para o caixa do dia a dia e Trezor Safe para a reserva. Configuração, backup offline e xpub watch-only, sem a Aceite guardar as suas chaves." property="og:description"/>
+<meta content="https://aceitebitcoin.tech/servicos/carteiras" property="og:url"/>
+<meta content="https://aceitebitcoin.tech/assets/social.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Aceite Bitcoin" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/assets/favicon-a.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon.ico" rel="icon" sizes="any"/>
+<link href="/assets/icone-512.png" rel="icon" type="image/png" sizes="512x512"/>
+<link href="/assets/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="/styles.css" rel="stylesheet"/>
+<script defer="" src="/main.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Carteiras e autocustódia","serviceType":"Configuração de carteira Bitcoin e autocustódia","description":"Configuração de BlueWallet para uso diário e Trezor Safe para reserva, backup da seed offline, teste de recuperação e xpub watch-only para BTCPay Server.","areaServed":"BR","provider":{"@type":"Organization","name":"Aceite Bitcoin","url":"https://aceitebitcoin.tech/"},"url":"https://aceitebitcoin.tech/servicos/carteiras"}</script>
+<style>
+.ct-hero{background:linear-gradient(160deg,#12b76a 0%,#0e9f5d 55%,#0b7a4b 100%);color:#fff;padding:3.2rem 0 3.6rem}
+.ct-hero .container{display:grid;gap:2rem}
+.ct-eyebrow{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;opacity:.92;margin:0 0 .8rem}
+.ct-hero h1{font-size:clamp(2.2rem,7vw,3.6rem);line-height:1.05;margin:0 0 1rem;color:#fff}
+.ct-lead{font-size:1.18rem;line-height:1.55;margin:0 0 1.4rem;max-width:34rem}
+.ct-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.6rem;padding:0;list-style:none}
+.ct-tags li{border:1.5px solid rgba(255,255,255,.75);border-radius:999px;padding:.32rem .85rem;font-weight:600;font-size:.92rem}
+.ct-acoes{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.ct-btn{display:inline-block;background:#fff;color:#0b6b41;font-weight:700;border-radius:999px;padding:.9rem 1.6rem;text-decoration:none;font-size:1.02rem}
+.ct-btn:focus-visible,.ct-btn2:focus-visible,.ct-link:focus-visible{outline:3px solid #123f31;outline-offset:3px}
+.ct-btn2{color:#fff;font-weight:700;text-underline-offset:4px}
+.ct-desenho{width:min(340px,82vw);height:auto;justify-self:center;display:block}
+.ct-secao{padding:3.4rem 0}
+.ct-secao h2{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;margin:0 0 .7rem}
+.ct-sub{font-size:1.08rem;line-height:1.6;margin:0 0 2rem;max-width:42rem}
+.ct-grade{display:grid;gap:1.2rem}
+.ct-card{border:2px solid #d9e8df;border-radius:20px;padding:1.6rem;background:#fff;display:flex;flex-direction:column}
+.ct-card .ct-rotulo{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem;color:#0b7a4b;margin:0 0 .5rem}
+.ct-card h3{font-size:1.45rem;margin:0 0 .6rem;line-height:1.2}
+.ct-card p{line-height:1.6;margin:0 0 1rem}
+.ct-card ul{margin:0 0 1.4rem;padding-left:1.2rem;line-height:1.65}
+.ct-card .ct-rodape{margin-top:auto;display:flex;flex-wrap:wrap;gap:.6rem}
+.ct-link{display:inline-block;border:2px solid #0e9f5d;color:#0b6b41;font-weight:700;border-radius:999px;padding:.65rem 1.2rem;text-decoration:none}
+.ct-link:hover{background:#e9f7ef}
+.ct-fundo{background:#f2f8f4}
+.ct-aviso{border-left:6px solid #0e9f5d;background:#eef7f1;border-radius:0 16px 16px 0;padding:1.2rem 1.4rem;line-height:1.65;margin:0 0 2rem}
+.ct-passos{display:grid;gap:1.2rem;margin:0;padding:0;list-style:none}
+.ct-passos li{border:2px solid #d9e8df;border-radius:20px;padding:1.4rem 1.6rem;background:#fff;line-height:1.6}
+.ct-passos strong{display:block;font-size:1.12rem;margin-bottom:.35rem}
+.ct-faq details{border:2px solid #d9e8df;border-radius:16px;padding:1.1rem 1.4rem;margin-bottom:.9rem;background:#fff}
+.ct-faq summary{font-weight:700;cursor:pointer;font-size:1.05rem}
+.ct-faq p{line-height:1.65;margin:.8rem 0 0}
+.ct-final{background:linear-gradient(160deg,#12b76a,#0b7a4b);color:#fff;padding:3.4rem 0}
+.ct-final h2{color:#fff;font-size:clamp(1.8rem,5vw,2.5rem);margin:0 0 .8rem;line-height:1.15}
+.ct-final p{font-size:1.1rem;line-height:1.6;margin:0 0 1.6rem;max-width:38rem}
+@media(min-width:820px){.ct-hero .container{grid-template-columns:1.25fr .75fr;align-items:center}.ct-grade{grid-template-columns:1fr 1fr}.ct-grade3{grid-template-columns:repeat(3,1fr)}.ct-passos{grid-template-columns:1fr 1fr}}
+</style>
+</head>
 <body>
 <a class="saltar" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header">
 <div class="container header-inner">
 <a aria-label="Aceite Bitcoin, página inicial" class="logo" href="/"><img alt="Aceite Bitcoin" height="98" src="/assets/logo-horizontal-cream.png" width="615"/></a>
-<button type="button" aria-expanded="false" aria-label="Abrir menu" class="menu-botao">☰</button>
-<nav aria-label="Navegação principal" class="nav-principal">
+<button aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menu" class="menu-botao" type="button">☰</button>
+<nav aria-label="Navegação principal" class="nav-principal" id="menu-principal">
 <ul>
 <li><a data-nav="inicio" href="/">Início</a></li>
-<li><a data-nav="sobre" href="/sobre">Sobre</a></li>
-<li><a data-nav="como-funciona" href="/como-funciona">Como funciona</a></li>
-<li class="tem-sub"><a aria-current="page" class="ativo" data-nav="servicos" href="/servicos" aria-haspopup="true" aria-expanded="false">Serviços <span class="seta" aria-hidden="true">▾</span></a>
-<div class="sub">
-<a href="/servicos/conversa-inicial">Conversa inicial gratuita</a>
-<a href="/servicos/carteiras" aria-current="page">Carteiras e autocustódia</a>
-<a href="/servicos/btcpay">BTCPay Server</a>
-<a href="/servicos/material-sinalizacao">Material de sinalização</a>
-<a href="/vendas">Para o seu negócio</a>
-<a href="/servicos">Todos os serviços</a>
-</div>
+<li class="tem-sub"><a data-nav="servicos" href="/servicos">Serviços</a>
+<ul class="submenu">
+<li><a href="/servicos">Todos os serviços</a></li>
+<li><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
+<li><a href="/servicos/carteiras">Carteiras e autocustódia</a></li>
+<li><a href="/servicos/btcpay">BTCPay Server</a></li>
+<li><a href="/servicos/material-sinalizacao">Material de sinalização</a></li>
+<li><a href="/vendas">Página de vendas</a></li>
+</ul>
 </li>
 <li><a data-nav="produtos" href="/produtos">Produtos</a></li>
+<li><a data-nav="sobre" href="/sobre">Sobre</a></li>
+<li><a data-nav="como-funciona" href="/como-funciona">Como funciona</a></li>
 <li><a data-nav="casos" href="/casos">Casos</a></li>
 <li><a data-nav="faq" href="/faq">FAQ</a></li>
-<li><a data-nav="contacto" href="/contato">Contato</a></li>
+<li><a data-nav="contato" href="/contato">Contato</a></li>
 <li class="so-movel"><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
 </ul>
 </nav>
-<div class="header-acoes">
-<a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
-</div>
+<div class="header-acoes"><a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a></div>
 </div>
 </header>
-
 <main id="conteudo" tabindex="-1">
-<section class="pagina" data-rota="servicos/carteiras">
-<section class="seccao seccao-creme fundo-trezor">
-<div class="marca-fundo" aria-hidden="true"><img src="/assets/fotos/trezor-safe-7-recorte.webp" alt="" width="760" height="742" fetchpriority="high"/></div>
+<section class="ct-hero">
 <div class="container">
-<div class="cabecalho-seccao">
-<span class="etiqueta">Serviço · Sessão individual</span>
-<h1>Carteiras e autocustódia</h1>
-<p class="lead">Ajudamos a criar e a guardar a carteira do negócio, com as chaves sempre nas suas mãos. Uma sessão individual, passo a passo, sem jargão.</p>
-</div>
-<figure style="margin:0 0 28px;">
-<div class="caixa-foto"><img loading="lazy" decoding="async" alt="Cliente mostrando o código de pagamento no celular, no balcão de uma loja" height="791" src="/assets/fotos/codigo-celular.jpg" width="1600"/></div>
-<figcaption class="legenda-foto">Foto ilustrativa. Na sessão, você aprende a receber e a confirmar um pagamento com a carteira do negócio, como acontece neste balcão.</figcaption>
-</figure>
-<div class="grelha-2">
 <div>
-<h2>O que é a autocustódia</h2>
-<p>Autocustódia significa que <strong>só o dono da carteira controla o dinheiro</strong>. Nenhuma empresa guarda o Bitcoin do negócio por você: a carteira é criada por você, as palavras de recuperação ficam com você, e ninguém, incluindo a Aceite, pode mexer no dinheiro sem você.</p>
-<p>É o oposto de deixar o dinheiro numa corretora ou num processador de pagamentos, onde o acesso depende de terceiros.</p>
-<h2>O que fazemos na sessão</h2>
-<p>Começamos pelo básico, em linguagem simples: <strong>o que é uma carteira, uma chave privada e uma frase de recuperação</strong>. Depois criamos a carteira do negócio com você, no seu próprio dispositivo. Ninguém mais toca no aparelho nem vê as palavras.</p>
-<p>Com a carteira criada, ensinamos a <strong>guardar a frase de recuperação em segurança</strong> e testamos a recuperação na hora, antes de qualquer pagamento: você apaga e recupera a carteira uma vez, para ter certeza de que consegue fazer isso sozinho depois.</p>
-<p>No fim, mostramos como receber e como confirmar um pagamento, o que fazer se o celular se perder, e deixamos um <strong>resumo escrito dos passos</strong> para consultar depois.</p>
-<div class="caixa-info">
-<strong>A Aceite nunca gera as chaves por você.</strong> Orientamos o processo para que o próprio comerciante crie e guarde suas chaves. A Aceite nunca vê, guarda ou copia a sua frase de recuperação.
-          </div>
-</div>
-<div>
-<div class="cartao" style="margin-bottom:28px;">
-<h3>Marcar uma sessão</h3>
-<p><strong>Duração:</strong> 60 a 90 minutos<br/>
-<strong>Formato:</strong> sessão individual, online ou presencial, conforme combinado.<br/>
-<strong>Para quem:</strong> donos de negócio que querem receber em Bitcoin com autonomia, e também para quem já tem uma carteira e quer confirmar que está tudo bem guardado.</p>
-<p>Comece com uma <a href="/servicos/conversa-inicial">conversa inicial gratuita</a> ou escreva para nós diretamente.</p>
-<p>
-<a class="btn btn-primario" href="/contato">Pedir uma sessão</a>
-<a class="btn btn-secundario" href="https://wa.me/5562996121939" rel="noopener" target="_blank">WhatsApp</a>
-</p>
-</div>
-<div class="bloco-texto">
-<h3>Carteiras físicas</h3>
-<p>Para quem prefere guardar as chaves num dispositivo próprio, trabalhamos com carteiras físicas da Trezor, os modelos atuais são a Safe 3, a Safe 5 e a Safe 7. A Aceite é afiliada da Trezor: a compra é feita no site da Trezor e a Aceite não vende nem entrega os dispositivos. A galeria completa está na página de <a href="/produtos">Produtos</a>.</p>
-<div class="produtos-trezor">
-<figure>
-<div class="caixa-foto inteira"><img loading="lazy" decoding="async" alt="Carteira física Trezor Safe 3, frente e verso" height="786" src="/assets/fotos/trezor-safe-3.png" width="802"/></div>
-<figcaption>Trezor Safe 3<br><a class="btn btn-primario" href="https://affil.trezor.io/aff_c?offer_id=169&aff_id=846619" rel="sponsored noopener" target="_blank" aria-label="Comprar Trezor Safe 3 na Trezor">Comprar Trezor Safe 3 ↗</a></figcaption>
-</figure>
-<figure>
-<div class="caixa-foto inteira"><img loading="lazy" decoding="async" alt="Carteira física Trezor Safe 5" height="950" src="/assets/fotos/trezor-safe-5.jpg" width="992"/></div>
-<figcaption>Trezor Safe 5<br><a class="btn btn-primario" href="https://affil.trezor.io/aff_c?offer_id=235&aff_id=846619" rel="sponsored noopener" target="_blank" aria-label="Comprar Trezor Safe 5 na Trezor">Comprar Trezor Safe 5 ↗</a></figcaption>
-</figure>
-<figure>
-<div class="caixa-foto inteira"><img loading="lazy" decoding="async" alt="Carteira física Trezor Safe 7" height="768" src="/assets/fotos/trezor-safe-7.jpg" width="1024"/></div>
-<figcaption>Trezor Safe 7<br><a class="btn btn-primario" href="https://affil.trezor.io/aff_c?offer_id=352&aff_id=846619" rel="sponsored noopener" target="_blank" aria-label="Comprar Trezor Safe 7 na Trezor">Comprar Trezor Safe 7 ↗</a></figcaption>
-</figure>
-</div>
-<p class="demo-nota"><strong>Relação de afiliado:</strong> a Aceite recebe comissão quando você compra pelo nosso link, sem custo adicional. A compra, o preço e a entrega são da Trezor; a Aceite não vende nem entrega dispositivos e não garante preços nem disponibilidade. <a href="/parceiros">Divulgação completa →</a></p>
+<p class="ct-eyebrow">Carteiras e autocustódia</p>
+<h1>Sua chave, sua moeda.</h1>
+<p class="ct-lead">BlueWallet para o caixa do dia a dia. Trezor para a reserva. As chaves ficam sempre consigo, nunca com a Aceite.</p>
+<ul class="ct-tags">
+<li>BlueWallet · uso diário</li>
+<li>Trezor Safe · reserva</li>
+<li>Backup offline</li>
+<li>xpub watch-only</li>
+</ul>
+<div class="ct-acoes">
+<a class="ct-btn" href="https://wa.me/5562996121939?text=Ol%C3%A1%21%20Quero%20configurar%20a%20carteira%20Bitcoin%20da%20minha%20loja." rel="noopener" target="_blank">Falar no WhatsApp</a>
+<a class="ct-btn2" href="#como-funciona">Ver como funciona</a>
 </div>
 </div>
+<img alt="Desenho de uma carteira verde com moedas Bitcoin" class="ct-desenho" src="/assets/fotos/carteira-aceite-transparente.png"/>
+</div>
+</section>
+<section class="ct-secao" id="como-funciona">
+<div class="container">
+<h2>Duas carteiras, dois trabalhos</h2>
+<p class="ct-sub">Valores pequenos circulam no telemóvel. A reserva fica fora da internet. Simples de explicar à equipa e de manter todos os dias.</p>
+<div class="ct-grade">
+<article class="ct-card">
+<p class="ct-rotulo">Hot wallet · uso diário</p>
+<h3>BlueWallet, a que indicamos</h3>
+<p>Para o caixa e pagamentos do dia a dia, com valores menores. É autocustódia: segundo a BlueWallet, as chaves nunca saem do seu telemóvel.</p>
+<ul>
+<li>iOS e Android, código aberto</li>
+<li>Carteira watch-only para acompanhar saldos</li>
+<li>Controlo de taxas de rede e de moedas</li>
+<li>Backup da seed feito offline, em papel ou metal</li>
+</ul>
+<div class="ct-rodape">
+<a class="ct-link" href="https://apps.apple.com/us/app/bluewallet-bitcoin-wallet/id1376878040" rel="noopener" target="_blank">App Store oficial</a>
+<a class="ct-link" href="https://play.google.com/store/apps/details?id=io.bluewallet.bluewallet" rel="noopener" target="_blank">Google Play oficial</a>
+<a class="ct-link" href="https://bluewallet.io/" rel="noopener" target="_blank">Site oficial</a>
+</div>
+</article>
+<article class="ct-card">
+<p class="ct-rotulo">Cold wallet · reserva</p>
+<h3>Trezor Safe, fora da internet</h3>
+<p>Para guardar a reserva da loja. As chaves vivem no dispositivo e cada envio é confirmado no próprio aparelho, não no computador.</p>
+<ul>
+<li>Chaves privadas sempre offline</li>
+<li>Confirmação física de cada transação</li>
+<li>PIN e passphrase de proteção</li>
+<li>Backup da seed offline, testado consigo</li>
+</ul>
+<div class="ct-rodape">
+<a class="ct-link" href="#modelos-trezor">Ver os modelos Trezor</a>
+</div>
+</article>
 </div>
 </div>
 </section>
-<section class="seccao seccao-branca">
+<section class="ct-secao ct-fundo" id="modelos-trezor">
 <div class="container">
-<div class="cabecalho-seccao">
-<span class="etiqueta">Perguntas frequentes</span>
-<h2>Dúvidas comuns sobre carteiras</h2>
+<h2>Hardware com que trabalhamos: Trezor Safe 3, 5 e 7</h2>
+<p class="ct-sub">Características segundo as páginas oficiais da Trezor. A compra é feita diretamente na trezor.io, com envio e garantia da Trezor.</p>
+<p class="ct-aviso"><strong>Divulgação:</strong> os botões abaixo são links de afiliado. Se comprar na Trezor através deles, a Aceite pode receber uma comissão, sem custo adicional para si. A Aceite não vende nem entrega hardware e nunca guarda as suas chaves ou a sua seed. <a href="/parceiros">Como funcionam os parceiros</a>.</p>
+<div class="ct-grade ct-grade3">
+<article class="ct-card">
+<p class="ct-rotulo">Essencial</p>
+<h3>Trezor Safe 3</h3>
+<ul>
+<li>Elemento seguro EAL6+</li>
+<li>Ecrã OLED monocromático de 0,96 polegadas, dois botões</li>
+<li>Ligação USB-C</li>
+<li>Confirmação no dispositivo, PIN e passphrase</li>
+<li>Backup de 12, 20 ou 24 palavras</li>
+</ul>
+<div class="ct-rodape">
+<a class="ct-link" href="https://affil.trezor.io/aff_c?offer_id=169&amp;aff_id=846619" rel="sponsored noopener" target="_blank">Comprar o Safe 3 na Trezor</a>
 </div>
-<details class="faq-item">
-<summary>E se eu perder o celular?</summary>
-<div class="faq-resposta"><p>É para isso que serve a frase de recuperação: com ela, recupera a carteira em outro dispositivo. Na sessão, ensinamos a guardar a frase em segurança e a testar a recuperação antes de receber pagamentos.</p></div>
-</details>
-<details class="faq-item">
-<summary>A Aceite fica com alguma cópia das minhas chaves?</summary>
-<div class="faq-resposta"><p>Não. A Aceite nunca vê, guarda ou copia a sua frase de recuperação ou as suas chaves privadas. É o próprio comerciante quem cria e guarda as chaves.</p></div>
-</details>
-<details class="faq-item">
-<summary>Preciso entender de tecnologia?</summary>
-<div class="faq-resposta"><p>Não. A sessão é feita passo a passo, em linguagem simples, e ao final você recebe um resumo por escrito. Se você já usa um celular no dia a dia, consegue acompanhar a sessão.</p></div>
-</details>
-<details class="faq-item">
-<summary>Posso usar a mesma carteira para o negócio e para uso pessoal?</summary>
-<div class="faq-resposta"><p>Recomendamos uma carteira separada para o negócio, para manter as contas organizadas. Explicamos essa separação na sessão.</p></div>
-</details>
-<p style="margin-top:1.6em;"><a href="/faq">Ver todas as perguntas frequentes →</a></p>
-<div class="cta-final"><div class="cta-final-marca"><p><strong>Pronto para receber em Bitcoin?</strong>Direto na sua carteira, sem intermediário. A primeira conversa é gratuita.</p></div><a class="btn btn-primario" href="/servicos/conversa-inicial">Marcar conversa inicial gratuita</a></div></div>
+</article>
+<article class="ct-card">
+<p class="ct-rotulo">Ecrã tátil</p>
+<h3>Trezor Safe 5</h3>
+<ul>
+<li>Elemento seguro EAL6+</li>
+<li>Ecrã tátil a cores de 1,54 polegadas com Gorilla Glass</li>
+<li>Ligação USB-C</li>
+<li>Confirmação tátil no dispositivo, PIN e passphrase</li>
+<li>Backup de 12, 20 ou 24 palavras</li>
+</ul>
+<div class="ct-rodape">
+<a class="ct-link" href="https://affil.trezor.io/aff_c?offer_id=235&amp;aff_id=846619" rel="sponsored noopener" target="_blank">Comprar o Safe 5 na Trezor</a>
+</div>
+</article>
+<article class="ct-card">
+<p class="ct-rotulo">Mais recente</p>
+<h3>Trezor Safe 7</h3>
+<ul>
+<li>Elemento seguro TROPIC01</li>
+<li>Ecrã tátil a cores de 2,5 polegadas, o maior da linha</li>
+<li>Confirmação no dispositivo, PIN e passphrase</li>
+<li>Backup de 12, 20 ou 24 palavras</li>
+<li>Desenhado para uso diário e reserva</li>
+</ul>
+<div class="ct-rodape">
+<a class="ct-link" href="https://affil.trezor.io/aff_c?offer_id=352&amp;aff_id=846619" rel="sponsored noopener" target="_blank">Comprar o Safe 7 na Trezor</a>
+</div>
+</article>
+</div>
+</div>
 </section>
+<section class="ct-secao">
+<div class="container">
+<h2>O que a Aceite faz consigo</h2>
+<p class="ct-sub">Configuramos e testamos ao seu lado. Em nenhum momento ficamos com as suas chaves.</p>
+<ol class="ct-passos">
+<li><strong>1. Escolher a carteira certa</strong>BlueWallet para o caixa, Trezor para a reserva, conforme o movimento da loja.</li>
+<li><strong>2. Configurar sem atalhos</strong>Instalação apenas das lojas e sites oficiais, com PIN e definições revistas consigo.</li>
+<li><strong>3. Backup da seed offline</strong>As palavras de recuperação ficam em papel ou metal, guardadas por si. Nunca em foto, nuvem ou mensagem.</li>
+<li><strong>4. Teste de recuperação</strong>Confirmamos que o backup funciona antes de a carteira receber valores a sério.</li>
+<li><strong>5. xpub watch-only no BTCPay</strong>O BTCPay gera endereços e confirma pagamentos só com a chave pública estendida. Sem chave privada, ninguém move fundos a partir da loja.</li>
+<li><strong>6. Rotina de caixa e reserva</strong>Definimos quando passar do caixa para a reserva e damos suporte quando surgirem dúvidas.</li>
+</ol>
+</div>
+</section>
+<section class="ct-secao ct-fundo">
+<div class="container">
+<h2>Regras que não se negoceiam</h2>
+<p class="ct-aviso"><strong>Nunca partilhe a seed nem a chave privada</strong> — nem com a Aceite, nem com quem disser ser suporte. Quem tem a seed, tem o dinheiro. A única coisa que se partilha com o BTCPay é a xpub, que só permite ver e gerar endereços.</p>
+<div class="ct-faq">
+<h2>Dúvidas rápidas</h2>
+<details>
+<summary>Qual carteira uso no dia a dia?</summary>
+<p>A BlueWallet, com valores menores para o caixa. A reserva vai para a Trezor, fora da internet.</p>
+</details>
+<details>
+<summary>A Aceite fica com as minhas chaves?</summary>
+<p>Não. Configuramos consigo e testamos a recuperação, mas a seed e as chaves ficam sempre na sua posse.</p>
+</details>
+<details>
+<summary>Partilhar a xpub com o BTCPay é seguro?</summary>
+<p>A xpub é só de leitura: permite gerar endereços e ver pagamentos, mas não permite gastar. É assim que a loja recebe direto na sua carteira.</p>
+</details>
+<details>
+<summary>Onde compro a Trezor e onde descarrego a BlueWallet?</summary>
+<p>A Trezor compra-se na trezor.io, pelos botões de afiliado acima. A BlueWallet descarrega-se apenas da App Store ou do Google Play oficiais, pelos links desta página.</p>
+</details>
+<details>
+<summary>E se perder o telemóvel?</summary>
+<p>Com o backup da seed offline, recupera a carteira noutro aparelho. É por isso que testamos a recuperação consigo logo na configuração.</p>
+</details>
+</div>
+</div>
+</section>
+<section class="ct-final">
+<div class="container">
+<h2>Pronto para guardar Bitcoin como deve ser?</h2>
+<p>Fale connosco e configuramos a BlueWallet e a Trezor da sua loja, com backup testado e xpub ligada ao BTCPay.</p>
+<div class="ct-acoes">
+<a class="ct-btn" href="https://wa.me/5562996121939?text=Ol%C3%A1%21%20Quero%20configurar%20a%20carteira%20Bitcoin%20da%20minha%20loja." rel="noopener" target="_blank">Falar no WhatsApp</a>
+<a class="ct-btn2" href="/servicos/btcpay">Ver o serviço BTCPay Server</a>
+</div>
+</div>
 </section>
 </main>
-
 <footer class="site-footer">
 <div class="container">
 <div class="rodape-grade">
@@ -206,7 +317,6 @@
 </div>
 </div>
 </footer>
-
 <div aria-label="Marcar conversa inicial gratuita" class="barra-movel" role="region">
 <img alt="" aria-hidden="true" height="98" src="/assets/logo-horizontal-cream.png" width="615"/>
 <a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
