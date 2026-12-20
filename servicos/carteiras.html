@@ -54,7 +54,7 @@
 .ct-secao h2{font-size:clamp(1.4rem,4.6vw,2rem);line-height:1.18;margin:0 0 .55rem}
 .ct-sub{font-size:.97rem;line-height:1.55;margin:0 0 1.3rem;max-width:40rem}
 .ct-grade{display:grid;gap:.9rem}
-.ct-card{border:2px solid #d9e8df;border-radius:16px;padding:1.15rem;background:#fff;display:flex;flex-direction:column}
+.ct-topo{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}.ct-topo-texto{min-width:0}.ct-produto{flex:0 0 124px;width:124px;margin:0;box-sizing:border-box;background:#f6f8fa;border:1px solid #dde5ec;border-radius:14px;padding:.5rem .5rem .4rem}.ct-produto-img{display:block;width:100%;height:88px;object-fit:contain;object-position:center}.ct-produto--app .ct-produto-img{height:94px}.ct-logo{display:flex;align-items:center;justify-content:center;min-height:22px;margin-top:.4rem;padding-top:.35rem;border-top:1px solid #e7e9ee;color:#111;font-weight:800;letter-spacing:.18em;font-size:.72rem}.ct-logo--blue{color:#0b5cff;letter-spacing:.01em;font-size:.8rem}@media(max-width:560px){.ct-produto{flex-basis:110px;width:110px}.ct-produto-img{height:76px}.ct-produto--app .ct-produto-img{height:86px}}.ct-card{border:2px solid #d9e8df;border-radius:16px;padding:1.15rem;background:#fff;display:flex;flex-direction:column}
 .ct-card .ct-rotulo{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.7rem;color:#0b7a4b;margin:0 0 .4rem}
 .ct-card h3{font-size:1.18rem;margin:0 0 .45rem;line-height:1.22}
 .ct-card p{font-size:.94rem;line-height:1.55;margin:0 0 .8rem}
@@ -135,8 +135,8 @@
 <p class="ct-sub">Valores pequenos circulam no celular. A reserva fica fora da internet. Simples de explicar à equipe e de manter todos os dias.</p>
 <div class="ct-grade">
 <article class="ct-card">
-<p class="ct-rotulo">Hot wallet · uso diário</p>
-<h3>BlueWallet, a que indicamos</h3>
+<div class="ct-topo"><div class="ct-topo-texto"><p class="ct-rotulo">Hot wallet · uso diário</p>
+<h3>BlueWallet, a que indicamos</h3></div><figure class="ct-produto ct-produto--app"><img class="ct-produto-img" src="https://bluewallet.io/uploads/bluewallet-preview.png" alt="Aplicação BlueWallet" loading="lazy"><figcaption class="ct-logo ct-logo--blue">BlueWallet</figcaption></figure></div>
 <p>Para o caixa e pagamentos do dia a dia, com valores menores. É autocustódia: segundo a BlueWallet, as chaves nunca saem do seu celular.</p>
 <ul>
 <li>iOS e Android, código aberto</li>
@@ -174,8 +174,8 @@
 <p class="ct-aviso"><strong>Divulgação:</strong> os botões abaixo são links de afiliado. Se você comprar na Trezor através deles, a Aceite pode receber uma comissão, sem custo adicional para você. A Aceite não vende nem entrega hardware e nunca guarda as suas chaves ou a sua seed. <a href="/parceiros">Como funcionam os parceiros</a>.</p>
 <div class="ct-grade ct-grade3">
 <article class="ct-card">
-<p class="ct-rotulo">Essencial</p>
-<h3>Trezor Safe 3</h3>
+<div class="ct-topo"><div class="ct-topo-texto"><p class="ct-rotulo">Essencial</p>
+<h3>Trezor Safe 3</h3></div><figure class="ct-produto "><img class="ct-produto-img" src="https://imagedelivery.net/dvYzklbs_b5YaLRtI16Mnw/2c1e9ecc-e35b-4ffc-9b36-e01d62fa7e00/560x560" alt="Trezor Safe 3" loading="lazy"><figcaption class="ct-logo ">TREZOR</figcaption></figure></div>
 <ul>
 <li>Elemento seguro EAL6+</li>
 <li>Tela OLED monocromática de 0,96 polegadas, dois botões</li>
@@ -188,8 +188,8 @@
 </div>
 </article>
 <article class="ct-card">
-<p class="ct-rotulo">Tela sensível ao toque</p>
-<h3>Trezor Safe 5</h3>
+<div class="ct-topo"><div class="ct-topo-texto"><p class="ct-rotulo">Tela sensível ao toque</p>
+<h3>Trezor Safe 5</h3></div><figure class="ct-produto "><img class="ct-produto-img" src="https://imagedelivery.net/dvYzklbs_b5YaLRtI16Mnw/e05a7bf5-a123-4241-535f-571363943e00/560x560" alt="Trezor Safe 5" loading="lazy"><figcaption class="ct-logo ">TREZOR</figcaption></figure></div>
 <ul>
 <li>Elemento seguro EAL6+</li>
 <li>Tela colorida sensível ao toque de 1,54 polegadas com Gorilla Glass</li>
@@ -202,8 +202,8 @@
 </div>
 </article>
 <article class="ct-card">
-<p class="ct-rotulo">Mais recente</p>
-<h3>Trezor Safe 7</h3>
+<div class="ct-topo"><div class="ct-topo-texto"><p class="ct-rotulo">Mais recente</p>
+<h3>Trezor Safe 7</h3></div><figure class="ct-produto "><img class="ct-produto-img" src="https://imagedelivery.net/dvYzklbs_b5YaLRtI16Mnw/34d6ddf8-f1f2-460a-20de-2a10a1f9d200/560x560" alt="Trezor Safe 7" loading="lazy"><figcaption class="ct-logo ">TREZOR</figcaption></figure></div>
 <ul>
 <li>Elemento seguro TROPIC01</li>
 <li>Tela colorida sensível ao toque de 2,5 polegadas, a maior da linha</li>
@@ -331,9 +331,3 @@
 </div>
 </body>
 </html>
-<style>.ct-desenho{aspect-ratio:560/460!important;object-fit:contain!important;width:auto!important;height:auto!important;max-width:min(280px,74vw)!important;max-height:240px!important}.ct-card{position:relative;overflow:hidden;isolation:isolate}.ct-card::before{content:"";position:absolute;inset:0;background-size:cover;background-position:center;opacity:.14;z-index:-1}.ct-card.capa-blue::before{background-image:url('https://bluewallet.io/uploads/bluewallet-preview.png');opacity:.18}.ct-card.capa-safe3::before{background-image:url('https://imagedelivery.net/dvYzklbs_b5YaLRtI16Mnw/2c1e9ecc-e35b-4ffc-9b36-e01d62fa7e00/public')}.ct-card.capa-safe5::before{background-image:url('https://imagedelivery.net/dvYzklbs_b5YaLRtI16Mnw/e05a7bf5-a123-4241-535f-571363943e00/public')}.ct-card.capa-safe7::before{background-image:url('https://trezor.io/_next/static/media/hero-mobile.0cddy_ethlmbv.jpg')}.ct-card .ct-link{background:#fff}.ct-logo{position:absolute;top:.7rem;right:.7rem;z-index:2;background:rgba(255,255,255,.94);border-radius:999px;padding:.28rem .65rem;font-size:.72rem;font-weight:800;letter-spacing:.06em;color:#123f31}.ct-logo.blue{color:#0b4fd6}.ct-credito{font-size:.72rem;color:#5b6b62;margin-top:.8rem}</style>
-<script>document.addEventListener('DOMContentLoaded',function(){var c=document.querySelectorAll('.ct-card');var d=[['capa-blue','BlueWallet','blue'],[null,null,null],['capa-safe3','🔒 TREZOR',''],['capa-safe5','🔒 TREZOR',''],['capa-safe7','🔒 TREZOR','']];d.forEach(function(x,i){if(!c[i]||!x[0])return;c[i].classList.add(x[0]);var s=document.createElement('span');s.className='ct-logo '+x[2];s.textContent=x[1];c[i].appendChild(s);});var g=document.querySelector('#modelos-trezor .container');if(g){var p=document.createElement('p');p.className='ct-credito';p.textContent='Imagens dos produtos: trezor.io e bluewallet.io (fontes oficiais, uso identificativo).';g.appendChild(p);}});</script>
-<style>article.capa-blue,article.capa-safe3,article.capa-safe5,article.capa-safe7{position:relative;overflow:hidden;isolation:isolate}article.capa-blue::before,article.capa-safe3::before,article.capa-safe5::before,article.capa-safe7::before{content:"";position:absolute;inset:0;background-size:cover;background-position:center;opacity:.2;z-index:-1}article.capa-blue::before{background-image:url('https://bluewallet.io/uploads/bluewallet-preview.png');opacity:.26}article.capa-safe3::before{background-image:url('https://imagedelivery.net/dvYzklbs_b5YaLRtI16Mnw/2c1e9ecc-e35b-4ffc-9b36-e01d62fa7e00/public')}article.capa-safe5::before{background-image:url('https://imagedelivery.net/dvYzklbs_b5YaLRtI16Mnw/e05a7bf5-a123-4241-535f-571363943e00/public')}article.capa-safe7::before{background-image:url('https://trezor.io/_next/static/media/hero-mobile.0cddy_ethlmbv.jpg')}</style>
-<script>document.addEventListener('DOMContentLoaded',function(){var m={'BlueWallet no celular':['capa-blue','BlueWallet','blue'],'Trezor Safe 3':['capa-safe3','🔒 TREZOR',''],'Trezor Safe 5':['capa-safe5','🔒 TREZOR',''],'Trezor Safe 7':['capa-safe7','🔒 TREZOR','']};document.querySelectorAll('article').forEach(function(a){var h=a.querySelector('h3');if(!h)return;var x=m[h.textContent.trim()];if(!x)return;a.classList.add(x[0]);if(!a.querySelector('.ct-logo')){var s=document.createElement('span');s.className='ct-logo '+x[2];s.textContent=x[1];a.appendChild(s);}});});</script>
-<style>article:has(a[href*='bluewallet.io']),article:has(a[href*='offer_id=169']),article:has(a[href*='offer_id=235']),article:has(a[href*='offer_id=352']){position:relative;overflow:hidden;isolation:isolate}article:has(a[href*='bluewallet.io'])::before,article:has(a[href*='offer_id=169'])::before,article:has(a[href*='offer_id=235'])::before,article:has(a[href*='offer_id=352'])::before{content:"";position:absolute;inset:0;background-size:cover;background-position:center;opacity:.2;z-index:-1}article:has(a[href*='bluewallet.io'])::before{background-image:url('https://bluewallet.io/uploads/bluewallet-preview.png');opacity:.3}article:has(a[href*='offer_id=169'])::before{background-image:url('https://imagedelivery.net/dvYzklbs_b5YaLRtI16Mnw/2c1e9ecc-e35b-4ffc-9b36-e01d62fa7e00/public')}article:has(a[href*='offer_id=235'])::before{background-image:url('https://imagedelivery.net/dvYzklbs_b5YaLRtI16Mnw/e05a7bf5-a123-4241-535f-571363943e00/public')}article:has(a[href*='offer_id=352'])::before{background-image:url('https://trezor.io/_next/static/media/hero-mobile.0cddy_ethlmbv.jpg')}article:has(a[href*='bluewallet.io'])::after{content:"BlueWallet";color:#0b4fd6}article:has(a[href*='offer_id=169'])::after,article:has(a[href*='offer_id=235'])::after,article:has(a[href*='offer_id=352'])::after{content:"🔒 TREZOR";color:#123f31}article:has(a[href*='bluewallet.io'])::after,article:has(a[href*='offer_id=169'])::after,article:has(a[href*='offer_id=235'])::after,article:has(a[href*='offer_id=352'])::after{position:absolute;top:.7rem;right:.7rem;background:rgba(255,255,255,.94);border-radius:999px;padding:.28rem .65rem;font-size:.72rem;font-weight:800;letter-spacing:.06em}</style>
-<style>article:has(a[href*='bluewallet.io'])::before{background-image:url('https://bluewallet.io/uploads/logo-bluewallet.svg');background-size:260px auto;background-repeat:no-repeat;background-position:right -30px center;opacity:.16}article:has(a[href*='offer_id='])::before{opacity:.22}</style>
