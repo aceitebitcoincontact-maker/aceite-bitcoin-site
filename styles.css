@@ -712,3 +712,12 @@ div[role="dialog"][aria-label="Consentimento de cookies"]{bottom:104px!important
 .caso-logo img{max-height:180px;object-fit:contain}
 .bp-brand{flex-wrap:wrap;min-width:0}.bp-brand>span:last-child{min-width:0}
 @media(max-width:640px){.bp-logo{width:30px;height:55px}.bp-brand b{font-size:1.25rem}.bp-hero{overflow:hidden}}
+
+/* Correção 24/12: logo BTCPay separado do texto, sem overlap; Casos contraste */
+.bp-brand{display:grid!important;grid-template-columns:44px minmax(0,1fr);align-items:center;column-gap:16px;flex-wrap:nowrap}
+.bp-logo{display:block;width:44px;height:80px;overflow:hidden;flex:none}
+.bp-logo svg{display:block;width:44px;height:80px;max-width:44px;overflow:hidden}
+.bp-logo .q{animation:none!important;transform:none!important}
+.bp-brand>span:last-child{display:block;min-width:0;position:static}
+.caso-logo{background:#111317!important;padding:14px}
+@media(max-width:640px){.bp-brand{grid-template-columns:30px minmax(0,1fr);column-gap:12px}.bp-logo{width:30px;height:55px}.bp-logo svg{width:30px;height:55px;max-width:30px}}
