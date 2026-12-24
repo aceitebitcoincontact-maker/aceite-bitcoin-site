@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261224h">
-<script src="/main.js?v=20261224h" defer></script>
+<link rel="stylesheet" href="/styles.css?v=20261224i">
+<script src="/main.js?v=20261224i" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Aceite Bitcoin", "url": "https://aceitebitcoin.tech/", "logo": "https://aceitebitcoin.tech/assets/icone-512.png", "email": "contacto@aceitebitcoin.tech", "description": "Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online, sem custódia e sem intermediários.", "sameAs": ["https://www.instagram.com/_aceitebitcoin"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "contacto@aceitebitcoin.tech", "availableLanguage": "pt-BR"}}</script>
 </head>
 <body>
@@ -163,9 +163,9 @@
 <p class="lead">Da conversa ao primeiro pagamento.</p>
 <style>
 .processo{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
-.processo button{border:2px solid #d8e6dc;background:#faf8ed;border-radius:16px;padding:16px 8px;cursor:pointer;font:inherit;color:#123f31;transition:.25s}
+.processo button{border:2px solid #d8e6dc;background:#faf8ed;border-radius:16px;padding:16px 8px;cursor:pointer;font:inherit;color:#123f31;transition:.25s;min-height:104px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%}
 .processo button.ativo{background:#0f9156;color:#fff;border-color:#0f9156;transform:translateY(-3px)}
-.processo .ico{display:block;font-size:30px;margin-bottom:6px}
+.processo .ico{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:#123f31;color:#ccf4a2;font-weight:700;font-size:18px;flex:0 0 42px}.processo button.ativo .ico{background:#faf8ed;color:#123f31}
 .processo strong{display:block;font-size:15px;line-height:1.2}
 .processo-tela{margin-top:12px;background:#123f31;color:#faf8ed;border-radius:18px;padding:22px;min-height:118px}
 .processo-tela h3{color:#ccf4a2;margin:0 0 6px;font-size:22px}
@@ -175,16 +175,13 @@
 @media(max-width:640px){.processo{grid-template-columns:repeat(2,1fr)}}
 </style>
 <div class="processo" role="tablist" aria-label="Etapas do processo">
-<button class="ativo" data-t="Conversa de 30 minutos, gratuita" data-p="Entendemos seu negócio. Se Bitcoin não fizer sentido agora, dizemos com clareza."><strong>Conversa</strong></button>
-<button data-t="Carteira com você" data-p="Chaves sempre nas suas mãos. A Aceite nunca vê nem guarda. BTCPay só observa os pagamentos."><span class="ico"><img class="icone-carteira-inicial" style="width:38px;height:38px;display:block;margin:0 auto" src="/assets/carteira-aceite.svg?v=20261224h" alt="" aria-hidden="true" loading="lazy"></span><strong>Carteira</strong></button>
-<button data-t="Teste antes de valer" data-p="Pagamento de teste, equipe treinada, sinalização na loja. Foi o caminho da The Boys, nosso primeiro caso real."><strong>Teste</strong></button>
-<button data-t="Suporte por perto" data-p="Suporte mensal para dúvidas e ajustes. Sua loja não fica sozinha com o sistema novo."><strong>Suporte</strong></button>
+<button type="button" role="tab" aria-selected="true" class="ativo" data-t="Conversa de 30 minutos, gratuita" data-p="Entendemos seu negócio. Se Bitcoin não fizer sentido agora, dizemos com clareza."><span class="ico" aria-hidden="true">1</span><strong>Conversa</strong></button>
+<button type="button" role="tab" aria-selected="false" data-t="Carteira com você" data-p="Chaves sempre nas suas mãos. A Aceite nunca vê nem guarda. BTCPay só observa os pagamentos."><span class="ico" aria-hidden="true">2</span><strong>Carteira</strong></button>
+<button type="button" role="tab" aria-selected="false" data-t="Teste antes de valer" data-p="Pagamento de teste, equipe treinada, sinalização na loja. Foi o caminho da The Boys, nosso primeiro caso real."><span class="ico" aria-hidden="true">3</span><strong>Teste</strong></button>
+<button type="button" role="tab" aria-selected="false" data-t="Suporte por perto" data-p="Suporte mensal para dúvidas e ajustes. Sua loja não fica sozinha com o sistema novo."><span class="ico" aria-hidden="true">4</span><strong>Suporte</strong></button>
 </div>
 <div class="processo-tela" aria-live="polite"><div class="anim" id="processoTela"><h3>Conversa de 30 minutos, gratuita</h3><p>Entendemos seu negócio. Se Bitcoin não fizer sentido agora, dizemos com clareza.</p></div></div>
 <p style="margin-top:14px;"><a href="/como-funciona">Ver o processo em detalhe →</a></p>
-<script>
-document.querySelectorAll('.processo button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.processo button').forEach(function(x){x.classList.remove('ativo')});b.classList.add('ativo');var t=document.getElementById('processoTela');t.classList.remove('anim');void t.offsetWidth;t.innerHTML='<h3>'+b.dataset.t+'</h3><p>'+b.dataset.p+'</p>';t.classList.add('anim')})});
-</script>
 </div>
 </section>
 <section class="seccao seccao-creme">
@@ -207,7 +204,7 @@ document.querySelectorAll('.processo button').forEach(function(b){b.addEventList
 <div class="parceiro">
 <img loading="lazy" decoding="async" alt="Símbolo oficial do BTCPay Server" class="marca" height="512" src="/assets/fotos/btcpay-simbolo.png" width="512"/>
 <h3>BTCPay Server</h3>
-<p><strong>Tecnologia usada.</strong> Software livre e de código aberto para receber pagamentos em Bitcoin, usado por milhares de comerciantes. É a base do recebimento que configuramos. <a href="https://btcpayserver.org" rel="noopener" target="_blank">btcpayserver.org ↗</a> · <a href="/parceiros">Ver tecnologias que usamos →</a></p>
+<p><strong>Tecnologia usada.</strong> Software livre e de código aberto para receber pagamentos em Bitcoin, usado por milhares de comerciantes. É a base do recebimento que configuramos. <a href="https://btcpayserver.org" rel="noopener" target="_blank">btcpayserver.org ↗</a> · <a href="/tecnologias">Ver tecnologias que usamos →</a></p>
 </div>
 <div class="parceiro">
 <div class="produtos-trezor">
@@ -221,7 +218,7 @@ document.querySelectorAll('.processo button').forEach(function(b){b.addEventList
 </figure>
 </div>
 <h3>Trezor</h3>
-<p><strong>Afiliado.</strong> Carteiras físicas de Bitcoin. A Aceite é afiliada da Trezor e recebe uma comissão quando você compra através do nosso link, sem custo adicional para você. A compra é feita no site da Trezor. <a href="https://affil.trezor.io/aff_c?offer_id=137&aff_id=846619" rel="sponsored noopener" target="_blank">Ver na Trezor ↗</a> · <a href="/parceiros">Ver tecnologias que usamos →</a></p>
+<p><strong>Afiliado.</strong> Carteiras físicas de Bitcoin. A Aceite é afiliada da Trezor e recebe uma comissão quando você compra através do nosso link, sem custo adicional para você. A compra é feita no site da Trezor. <a href="https://affil.trezor.io/aff_c?offer_id=137&aff_id=846619" rel="sponsored noopener" target="_blank">Ver na Trezor ↗</a> · <a href="/tecnologias">Ver tecnologias que usamos →</a></p>
 </div>
 </div>
 </div>
@@ -230,8 +227,11 @@ document.querySelectorAll('.processo button').forEach(function(b){b.addEventList
 <div class="container">
 <h2>Onde se pode pagar com Bitcoin</h2>
 <p class="lead">O BTCMap é o mapa comunitário dos locais que aceitam Bitcoin em todo o mundo. Abra o BTCMap e veja os locais perto de você que já aceitam Bitcoin.</p>
-<div style="margin-top:1.2em;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.18);">
-<iframe id="btcmap" title="Mapa BTCMap de locais que aceitam Bitcoin" src="https://btcmap.org/map" width="100%" height="380" loading="lazy" allowfullscreen="true" allow="geolocation" style="display:block;border:0;width:100%;height:380px;"></iframe>
+<div class="btcmap-quadro" id="btcmapQuadro">
+<p><strong>Mapa interativo do BTCMap</strong></p>
+<p>O mapa só carrega se você tocar no botão. Assim a página não fica esperando um serviço externo.</p>
+<button class="btn btn-primario" type="button" id="btcmapCarregar">Carregar o mapa aqui</button>
+<p class="demo-nota">Se não carregar, abra direto: <a href="https://btcmap.org/" rel="noopener" target="_blank">btcmap.org ↗</a></p>
 </div>
 <p style="margin-top:1em;">
 <a class="btn btn-primario" href="https://btcmap.org/" rel="noopener" target="_blank">Abrir o BTCMap ↗</a>
@@ -291,7 +291,8 @@ document.querySelectorAll('.processo button').forEach(function(b){b.addEventList
 <ul>
 <li><a href="/sobre">Sobre</a></li>
 <li><a href="/como-funciona">Como funciona</a></li>
-<li><a href="/parceiros">Tecnologias que usamos</a></li>
+<li><a href="/apoiar">Apoiar a Aceite</a></li>
+<li><a href="/tecnologias">Tecnologias que usamos</a></li>
 <li><a href="/casos">Casos</a></li>
 <li><a href="/seguranca">Segurança e não custódia</a></li>
 <li><a href="/glossario">Glossário</a></li>

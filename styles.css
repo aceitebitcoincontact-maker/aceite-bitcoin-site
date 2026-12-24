@@ -852,3 +852,11 @@ div[role="dialog"][aria-label="Consentimento de cookies"]{bottom:104px!important
 .bloco-texto{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:20px 22px}
 .pagina[data-rota="seguranca"] ul li{margin-bottom:.7em}
 .caixa-foto img{width:100%;height:100%;object-fit:cover}
+
+/* 2026-12-24i: Trezor grande/centrado, BTCMap */
+.parceiro .produtos-trezor .caixa-foto{height:230px!important;aspect-ratio:auto;background:#fff!important;display:flex;align-items:center;justify-content:center}
+.parceiro .produtos-trezor .caixa-foto img{position:static!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:contain!important;object-position:center;padding:8px;background:#fff!important}
+.parceiro img.marca{height:110px!important;width:auto!important;max-width:220px!important;object-fit:contain!important}
+.btcmap-quadro{margin-top:1.2em;border-radius:18px;background:#fff;border:1px solid var(--borda);padding:28px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.btcmap-iframe{display:block;border:0;width:100%;height:380px;border-radius:12px;background:var(--verde-claro)}
+@media(max-width:640px){.parceiro .produtos-trezor .caixa-foto{height:190px!important}.btcmap-iframe{height:340px}}

@@ -124,3 +124,28 @@
         el.style.display=(!q||t.indexOf(q)>-1)?'':'none';});});}})();
 /*ga*/
 (function(){var GA_ID='G-T08HNX0VQB';window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});var escolha=null;try{escolha=localStorage.getItem('aceite-consentimento');}catch(e){}var carregar=function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);gtag('js',new Date());gtag('config',GA_ID,{anonymize_ip:true});};if(escolha==='aceite'){gtag('consent','update',{analytics_storage:'granted'});carregar();}else if(!escolha){var b=document.createElement('div');b.setAttribute('role','dialog');b.id='banner-cookies';b.setAttribute('aria-label','Consentimento de cookies');b.style.cssText='position:fixed;left:16px;right:16px;bottom:96px;z-index:9999;background:#123F31;color:#FFFCF0;border-radius:18px;padding:18px;box-shadow:0 18px 40px rgba(0,0,0,.3)';b.innerHTML='<p style="margin:0 0 12px">Usamos Google Analytics só com o seu consentimento, para perceber como o site é usado. <a href="/cookies" style="color:#CCF4A2;font-weight:700">Política de Cookies</a></p>';var estilo='flex:1;padding:.8em 1em;border-radius:999px;border:2px solid #FFFCF0;background:#FFFCF0;color:#123F31;font:inherit;font-weight:700;cursor:pointer';var linha=document.createElement('div');linha.style.cssText='display:flex;gap:10px;flex-wrap:wrap';var ba=document.createElement('button');ba.type='button';ba.textContent='Aceitar';ba.style.cssText=estilo;var br=document.createElement('button');br.type='button';br.textContent='Recusar';br.style.cssText=estilo;ba.onclick=function(){try{localStorage.setItem('aceite-consentimento','aceite');}catch(e){}gtag('consent','update',{analytics_storage:'granted'});carregar();b.remove();};br.onclick=function(){try{localStorage.setItem('aceite-consentimento','recusa');}catch(e){}b.remove();};linha.appendChild(ba);linha.appendChild(br);b.appendChild(linha);document.body.appendChild(b);}})();
+
+// Como trabalhamos (abas) + BTCMap sob demanda
+(function(){
+ var botoes=document.querySelectorAll('.processo button'),tela=document.getElementById('processoTela');
+ botoes.forEach(function(b){b.addEventListener('click',function(){
+  botoes.forEach(function(x){x.classList.remove('ativo');x.setAttribute('aria-selected','false')});
+  b.classList.add('ativo');b.setAttribute('aria-selected','true');
+  if(tela){tela.classList.remove('anim');void tela.offsetWidth;
+   var h=document.createElement('h3');h.textContent=b.dataset.t;
+   var p=document.createElement('p');p.textContent=b.dataset.p;
+   tela.replaceChildren(h,p);tela.classList.add('anim');}
+ })});
+ var btn=document.getElementById('btcmapCarregar'),quadro=document.getElementById('btcmapQuadro');
+ if(btn&&quadro){btn.addEventListener('click',function(){
+  btn.disabled=true;btn.textContent='Carregando o mapa…';
+  var f=document.createElement('iframe');
+  f.title='Mapa BTCMap de locais que aceitam Bitcoin';f.src='https://btcmap.org/map';
+  f.loading='lazy';f.allow='geolocation';f.className='btcmap-iframe';
+  var aviso=document.createElement('p');aviso.className='demo-nota';
+  aviso.innerHTML='Demorando? Abra direto em <a href="https://btcmap.org/" rel="noopener" target="_blank">btcmap.org ↗</a>';
+  quadro.replaceChildren(f,aviso);
+  setTimeout(function(){if(!f.dataset.ok)aviso.textContent='O mapa externo está demorando. Abra direto em btcmap.org.';},12000);
+  f.addEventListener('load',function(){f.dataset.ok='1';aviso.remove();});
+ });}
+})();

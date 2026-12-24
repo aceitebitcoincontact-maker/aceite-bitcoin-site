@@ -5,11 +5,26 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
-        { "key": "Strict-Transport-Security", "value": "max-age=31536000" },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        },
         {
           "key": "Content-Security-Policy",
           "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://imagedelivery.net https://trezor.io https://bluewallet.io; frame-src https://btcmap.org; connect-src 'self'; form-action 'self' mailto:; base-uri 'self'; frame-ancestors 'self'; object-src 'none'; upgrade-insecure-requests"
@@ -19,24 +34,52 @@
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
+        }
       ]
     },
     {
       "source": "/(styles.css|main.js|demo.js)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=3600, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, must-revalidate"
+        }
       ]
     }
   ],
   "rewrites": [
-    { "destination": "/assets/logo-stacked-green.png", "source": "/favicon.ico" },
-    { "destination": "/servicos/:pagina.html", "source": "/servicos/:pagina" },
-    { "destination": "/:pagina.html", "source": "/:pagina" }
+    {
+      "destination": "/assets/logo-stacked-green.png",
+      "source": "/favicon.ico"
+    },
+    {
+      "destination": "/servicos/:pagina.html",
+      "source": "/servicos/:pagina"
+    },
+    {
+      "destination": "/:pagina.html",
+      "source": "/:pagina"
+    }
   ],
   "trailingSlash": false,
   "redirects": [
-    { "destination": "/contato", "permanent": true, "source": "/contacto" },
-    { "destination": "/parceiros", "permanent": true, "source": "/marcas" }
+    {
+      "destination": "/contato",
+      "permanent": true,
+      "source": "/contacto"
+    },
+    {
+      "destination": "/tecnologias",
+      "permanent": true,
+      "source": "/parceiros"
+    },
+    {
+      "destination": "/tecnologias",
+      "permanent": true,
+      "source": "/marcas"
+    }
   ]
 }
