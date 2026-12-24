@@ -27,8 +27,8 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="/styles.css?v=20261224e" rel="stylesheet"/>
-<script defer="" src="/main.js?v=20261224e"></script>
+<link href="/styles.css?v=20261224f" rel="stylesheet"/>
+<script defer="" src="/main.js?v=20261224f"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Carteiras e autocustódia","serviceType":"Configuração de carteira Bitcoin e autocustódia","description":"Configuração de BlueWallet para uso diário e Trezor Safe para reserva, backup da seed offline, teste de recuperação e xpub watch-only para BTCPay Server.","areaServed":"BR","provider":{"@type":"Organization","name":"Aceite Bitcoin","url":"https://aceitebitcoin.tech/"},"url":"https://aceitebitcoin.tech/servicos/carteiras"}</script>
 <style>
 .site-header .header-inner{padding-top:.45rem;padding-bottom:.45rem;min-height:0}
@@ -73,7 +73,7 @@
 .ct-final{background:linear-gradient(160deg,#12b76a,#0b7a4b);color:#fff;padding:2.2rem 0}
 .ct-final h2{color:#fff;font-size:clamp(1.5rem,4.8vw,2.1rem);margin:0 0 .6rem;line-height:1.18}
 .ct-final p{font-size:.98rem;line-height:1.55;margin:0 0 1.1rem;max-width:36rem}
-@media(max-width:819px){.site-header{padding:.4rem .55rem!important}.site-header .header-inner{border-radius:18px!important;padding:.4rem .7rem!important}.site-header .logo img{height:28px!important}.site-header .menu-botao{width:2.5rem!important;height:2.5rem!important;font-size:1.15rem!important}.nav-principal{padding:.5rem!important;max-height:72vh!important;overflow:auto!important}.nav-principal ul{gap:.15rem!important}.nav-principal li{min-height:0!important;margin:0!important;padding:0!important}.nav-principal a{display:block;padding:.55rem .8rem!important;font-size:.95rem!important;line-height:1.3!important;border-radius:10px!important;min-height:0!important;height:auto!important}.nav-principal .submenu{margin:.15rem 0 .3rem .9rem!important}.nav-principal .submenu a{padding:.45rem .8rem!important;font-size:.9rem!important}}
+@media(max-width:819px){.site-header{padding:.4rem .55rem!important}.site-header .header-inner{border-radius:18px!important;padding:.4rem .7rem!important}.site-header .logo img{height:28px!important}.site-header .menu-botao{width:2.5rem!important;height:2.5rem!important;font-size:1.15rem!important}.nav-principal{padding:.5rem!important;max-height:72vh!important;overflow:auto!important}.nav-principal ul{gap:.15rem!important}.nav-principal li{min-height:0!important;margin:0!important;padding:0!important}.nav-principal a{display:block;padding:.55rem .8rem!important;font-size:.95rem!important;line-height:1.3!important;border-radius:10px!important;min-height:0!important;height:auto!important}}
 @media(min-width:820px){.ct-hero{padding:2.6rem 0}.ct-hero .container{grid-template-columns:1.25fr .75fr;align-items:center}.ct-grade{grid-template-columns:1fr 1fr}.ct-grade3{grid-template-columns:repeat(3,1fr)}.ct-passos{grid-template-columns:1fr 1fr}}
 </style>
 </head>
@@ -82,30 +82,32 @@
 <header class="site-header">
 <div class="container header-inner">
 <a aria-label="Aceite Bitcoin, página inicial" class="logo" href="/"><img alt="Aceite Bitcoin" height="98" src="/assets/logo-horizontal-cream.png" width="615"/></a>
-<button aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menu" class="menu-botao" type="button">☰</button>
-<nav aria-label="Navegação principal" class="nav-principal" id="menu-principal">
+<button type="button" aria-expanded="false" aria-label="Abrir menu" class="menu-botao">☰</button>
+<nav aria-label="Navegação principal" class="nav-principal">
 <ul>
 <li><a data-nav="inicio" href="/">Início</a></li>
-<li class="tem-sub"><a data-nav="servicos" href="/servicos">Serviços</a>
-<ul class="submenu">
-<li><a href="/servicos">Todos os serviços</a></li>
-<li><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
-<li><a href="/servicos/carteiras">Carteiras e autocustódia</a></li>
-<li><a href="/servicos/btcpay">BTCPay Server</a></li>
-<li><a href="/servicos/material-sinalizacao">Material de sinalização</a></li>
-<li><a href="/vendas">Página de vendas</a></li>
-</ul>
-</li>
-<li><a data-nav="produtos" href="/produtos">Produtos</a></li>
 <li><a data-nav="sobre" href="/sobre">Sobre</a></li>
 <li><a data-nav="como-funciona" href="/como-funciona">Como funciona</a></li>
+<li class="tem-sub"><a aria-current="page" class="ativo" data-nav="servicos" href="/servicos" aria-haspopup="true" aria-expanded="false">Serviços <span class="seta" aria-hidden="true">▾</span></a>
+<div class="sub">
+<a href="/servicos/conversa-inicial">Conversa inicial gratuita</a>
+<a href="/servicos/carteiras" aria-current="page">Carteiras e autocustódia</a>
+<a href="/servicos/btcpay">BTCPay Server</a>
+<a href="/servicos/material-sinalizacao">Material de sinalização</a>
+<a href="/vendas">Para o seu negócio</a>
+<a href="/servicos">Todos os serviços</a>
+</div>
+</li>
+<li><a data-nav="produtos" href="/produtos">Produtos</a></li>
 <li><a data-nav="casos" href="/casos">Casos</a></li>
 <li><a data-nav="faq" href="/faq">FAQ</a></li>
-<li><a data-nav="contato" href="/contato">Contato</a></li>
+<li><a data-nav="contacto" href="/contato">Contato</a></li>
 <li class="so-movel"><a href="/servicos/conversa-inicial">Conversa inicial gratuita</a></li>
 </ul>
 </nav>
-<div class="header-acoes"><a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a></div>
+<div class="header-acoes">
+<a class="btn btn-primario" href="/servicos/conversa-inicial">Conversa gratuita</a>
+</div>
 </div>
 </header>
 <main id="conteudo" tabindex="-1">
