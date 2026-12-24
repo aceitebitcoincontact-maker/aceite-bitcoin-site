@@ -721,3 +721,25 @@ div[role="dialog"][aria-label="Consentimento de cookies"]{bottom:104px!important
 .bp-brand>span:last-child{display:block;min-width:0;position:static}
 .caso-logo{background:#111317!important;padding:14px}
 @media(max-width:640px){.bp-brand{grid-template-columns:30px minmax(0,1fr);column-gap:12px}.bp-logo{width:30px;height:55px}.bp-logo svg{width:30px;height:55px;max-width:30px}}
+
+/* Correção raiz 24/12: inline <style> da página BTCPay vencia o CSS externo
+   (overflow:visible + animação das peças invadia o texto). !important aqui. */
+.bp-logo{overflow:hidden!important;filter:none!important}
+.bp-logo svg{overflow:hidden!important;width:100%!important;height:100%!important}
+.bp-logo .q{animation:none!important;transform:none!important}
+.bp-brand{column-gap:20px!important}
+.caso-logo{background:#111317!important;border-radius:14px}
+.caso-logo img{background:transparent}
+
+/* Botões: padrão único sitewide.
+   Primário = verde vibrante sólido, texto branco.
+   Secundário/branco = outline verde-escuro sobre creme/transparente;
+   em fundo verde/escuro, outline creme, texto creme. */
+.btn-primario,.cta-final .btn,.seccao-verde-clara .btn-primario,.barra-movel .btn{background:#0F9156!important;color:#fff!important;border:2px solid #0F9156!important}
+.btn-primario:hover,.cta-final .btn:hover{background:#0B6B3F!important;border-color:#0B6B3F!important}
+.btn-secundario,.btn-branco{background:transparent!important;color:#123F31!important;border:2px solid #123F31!important}
+.btn-secundario:hover,.btn-branco:hover{background:#123F31!important;color:#FAF8ED!important}
+.bp-hero .btn-branco,.bp-hero .btn-secundario,.cta-final .btn-branco,.cta-final .btn-secundario,.bloco-demo .btn-secundario,.seccao-verde .btn-branco,.seccao-verde .btn-secundario{background:transparent!important;color:#FAF8ED!important;border:2px solid #FAF8ED!important}
+.bp-hero .btn-branco:hover,.cta-final .btn-branco:hover,.bloco-demo .btn-secundario:hover{background:#FAF8ED!important;color:#123F31!important}
+.caso-destaque .btn-branco{background:transparent!important;color:#123F31!important;border:2px solid #123F31!important}
+.caso-destaque .btn-branco:hover{background:#123F31!important;color:#FAF8ED!important}
