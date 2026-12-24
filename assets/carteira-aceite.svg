@@ -18,5 +18,5 @@
 <circle cx="452" cy="295" r="16" fill="#ffffff"/>
 <circle cx="262" cy="290" r="90" fill="#ffffff"/>
 <!-- simbolo oficial em arco (assets/favicon-a.svg) -->
-<path d="M222 330V262a40 40 0 0 1 80 0v68" fill="none" stroke="#123f31" stroke-width="30" stroke-linecap="round"/>
+<g transform="translate(159.6 186) scale(3.2)"><path d="M20 46V31a12 12 0 0 1 24 0v15" fill="none" stroke="#123f31" stroke-width="9" stroke-linecap="round"/></g>
 </svg>

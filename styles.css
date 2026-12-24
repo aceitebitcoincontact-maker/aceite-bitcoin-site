@@ -778,3 +778,61 @@ div[role="dialog"][aria-label="Consentimento de cookies"]{bottom:104px!important
 .logo{min-width:0;flex-shrink:1}
 .logo img{max-width:52vw}
 #banner-cookies{z-index:9999!important}
+
+/* Detalhes 24/12: alinhamento, contraste e consistência */
+.site-header .container{height:64px;display:flex;align-items:center}
+.header-inner{min-height:64px;height:64px;width:100%}
+.site-header .logo img{height:32px;width:auto;display:block}
+.site-header .btn{min-height:44px;display:inline-flex;align-items:center}
+.heroi-acoes{align-items:stretch}
+.heroi-acoes .btn{flex:1 1 220px;max-width:340px;min-height:56px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.ct-acoes{display:flex;gap:12px;flex-wrap:wrap}.ct-acoes .btn{flex:1 1 200px;max-width:300px;min-height:52px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.grelha-servicos,.galeria-produtos{align-items:stretch}
+.grelha-servicos .cartao-servico,.galeria-produtos .cartao-servico{height:100%}
+.grelha-servicos .cartao-servico:nth-child(n),.galeria-produtos>*:nth-child(n),.faixa-parceiros .parceiro:nth-child(n){margin-top:0}
+.cartao-servico .corpo .btn{align-self:stretch;justify-content:center;text-align:center;min-height:48px;display:inline-flex;align-items:center;margin-top:auto}
+.servico-linha{align-items:center}
+.galeria-produtos .caixa-foto.produto{aspect-ratio:4/3;background:#fff}
+.galeria-produtos .caixa-foto.produto.inteira>img{object-fit:contain;padding:6px;width:100%;height:100%}
+.galeria-produtos .caixa-foto.produto>img{object-fit:cover;width:100%;height:100%}
+.faixa-parceiros{align-items:stretch;grid-template-columns:1fr 1fr}
+.parceiro{height:100%;display:flex;flex-direction:column}
+.parceiro img.marca{height:72px;width:72px;object-fit:contain;align-self:flex-start}
+.produtos-trezor{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.produtos-trezor .caixa-foto{aspect-ratio:4/3;background:#fff}
+.produtos-trezor .caixa-foto>img{object-fit:contain;padding:6px}
+.demo-passos{display:grid;grid-template-columns:repeat(3,1fr);align-items:stretch}
+.demo-passo{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;color:#33473c}
+.demo-passo.ativo{color:#fff}.demo-passo.feito{color:#0b4d33}
+.demo-fatura{align-items:stretch}
+.demo-qr{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.demo-qr svg{width:min(220px,100%);height:auto;display:block}
+.demo-qr .demo-nota{color:#33473c}
+.demo-botoes .btn{flex:1 1 180px;min-height:52px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.ct-card .ct-rotulo{text-transform:none;letter-spacing:0;font-size:.86rem;color:#0b6b41}
+.ct-desenho{width:min(100%,520px);height:auto;aspect-ratio:560/460;object-fit:contain;justify-self:center}
+.formulario label{color:#123f31}
+.formulario input,.formulario textarea,.formulario select{border-color:#7d9688;color:#17251e;min-height:52px}
+.formulario ::placeholder{color:#5b6f63;opacity:1}
+.formulario .btn{width:100%;min-height:54px;display:flex;align-items:center;justify-content:center}
+.obrigatorio{color:#b3261e;font-weight:800}
+.caso-destaque{align-items:stretch}
+.caso-logo{min-height:260px;height:100%}
+.caso-logo img{width:100%;height:100%;max-width:none;object-fit:contain}
+.caso-texto .btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.pagina figure .caixa-foto{aspect-ratio:16/9}
+.pagina figure .caixa-foto>img{object-fit:cover;object-position:center}
+.legenda-foto{text-align:left}
+.busca-lista{width:100%;min-height:52px;padding:12px 16px;border:2px solid #7d9688;border-radius:12px;font-size:1rem;color:#17251e;background:#fff}
+.busca-lista::placeholder{color:#5b6f63;opacity:1}
+.faq-item summary{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.faq-item .faq-resposta{color:#33473c}
+.rodape-fundo{gap:8px 24px;align-items:flex-start}
+.rodape-fundo p{line-height:1.55}
+@media(max-width:760px){
+ .site-header .container{height:60px}.header-inner{min-height:60px;height:60px}
+ .heroi-acoes .btn,.ct-acoes .btn{flex-basis:100%;max-width:none}
+ .faixa-parceiros{grid-template-columns:1fr}
+ .demo-passos{grid-template-columns:1fr}
+ .caso-logo{min-height:200px}
+}

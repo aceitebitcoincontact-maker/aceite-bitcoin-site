@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261224g">
-<script src="/main.js?v=20261224g" defer></script>
+<link rel="stylesheet" href="/styles.css?v=20261224h">
+<script src="/main.js?v=20261224h" defer></script>
 </head>
 <body>
 <a class="saltar" href="#conteudo">Pular para o conteúdo</a>
@@ -94,11 +94,11 @@
 </div>
 <div>
 <div class="cartao">
-<h2 class="titulo-3">Preencha e envie</h2>
+<h2 class="titulo-3">Preencha e envie</h2><p class="demo-nota">Campos com * são obrigatórios.</p>
 <form class="formulario" id="form-contacto">
-<label for="f-nome">Nome</label>
+<label for="f-nome">Nome <span aria-hidden="true" class="obrigatorio">*</span></label>
 <input autocomplete="name" id="f-nome" name="nome" placeholder="Seu nome" required="" type="text"/>
-<label for="f-email">E-mail</label>
+<label for="f-email">E-mail <span aria-hidden="true" class="obrigatorio">*</span></label>
 <input autocomplete="email" id="f-email" name="email" placeholder="seu@email.com" required="" type="email"/>
 <label for="f-negocio">Negócio</label>
 <input autocomplete="organization" id="f-negocio" name="negocio" placeholder="Nome do negócio (opcional)" type="text"/>
@@ -116,7 +116,7 @@
 <option>Material de sinalização</option>
 <option>Outra pergunta</option>
 </select>
-<label for="f-mensagem">Mensagem</label>
+<label for="f-mensagem">Mensagem <span aria-hidden="true" class="obrigatorio">*</span></label>
 <textarea id="f-mensagem" name="mensagem" placeholder="Conte como você recebe hoje e o que gostaria de saber." required="" rows="5"></textarea>
 <p class="demo-nota" id="form-nota">Ao enviar, a mensagem chega pronta no WhatsApp da Aceite ou no seu programa de e-mail. Não guardamos a mensagem neste site.</p>
 <button class="btn btn-primario btn-grande" type="submit" name="canal" value="whatsapp">Enviar pelo WhatsApp</button>
@@ -126,7 +126,7 @@
 </div>
 </div>
 </div>
-<div class="cta-final"><div class="cta-final-marca"><p><strong>Pronto para receber em Bitcoin?</strong>A primeira conversa dura 30 minutos e serve para ver se faz sentido na sua loja.</p></div><a class="btn btn-primario" href="/servicos/conversa-inicial">Agendar conversa inicial gratuita</a></div></div>
+<div class="cta-final"><div class="cta-final-marca"><p><strong>Primeiro passo: conversa de 30 minutos.</strong>A primeira conversa dura 30 minutos e serve para ver se faz sentido na sua loja.</p></div><a class="btn btn-primario" href="/servicos/conversa-inicial">Agendar conversa inicial gratuita</a></div></div>
 </section>
 </section>
 </main>
@@ -136,7 +136,7 @@
 <div class="rodape-grade">
 <div class="rodape-logo">
 <img alt="Aceite Bitcoin" height="98" src="/assets/logo-horizontal-cream.png" width="615"/>
-<p>Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Não vendemos cripto. Ensinamos a receber sem intermediário.</p>
+<p>Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Consultoria de pagamentos em Bitcoin para pequenos negócios.</p>
 <p>BTCPay Server em modo somente leitura: a loja guarda as chaves e a Aceite não movimenta o dinheiro.</p>
 </div>
 <div>
@@ -180,7 +180,7 @@
 </div>
 </div>
 <div class="rodape-fundo">
-<p>©&nbsp;<span data-ano="">2026</span> Aceite Bitcoin. Empresa em fase de constituição. Razão social, CNPJ e endereço serão publicados após a constituição.</p>
+<p>© <span data-ano="">2026</span> Aceite Bitcoin. Empresa em fase de constituição. Razão social, CNPJ e endereço serão publicados após a constituição.</p>
 </div>
 </div>
 </footer>
