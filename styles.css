@@ -763,3 +763,18 @@ div[role="dialog"][aria-label="Consentimento de cookies"]{bottom:104px!important
 .faixa-parceiros{align-items:stretch!important}
 @media(max-width:820px){.site-footer{padding:36px 0 24px!important}.rodape-grade{grid-template-columns:1fr 1fr!important;gap:22px!important;margin-bottom:22px!important}.rodape-grade li{margin-bottom:.25em!important}.rodape-grade li a{padding:4px 0!important}}
 .barra-movel.oculta{transform:translateY(160%)!important;pointer-events:none!important}
+
+/* Correção raiz 24/12e: simplificação */
+.bp-brand{display:flex!important;align-items:center;gap:16px;flex-wrap:nowrap}
+.bp-logo-img{width:44px;height:80px;object-fit:contain;flex:0 0 auto;display:block}
+@media(max-width:640px){.bp-logo-img{width:34px;height:62px}.bp-brand b{font-size:1.25rem}}
+.btn-secundario-claro{background:transparent;color:#fff;border:2px solid #fff}
+.btn-secundario-claro:hover{background:#fff;color:#123F31}
+.ct-hero .btn-primario,.ct-secao .btn-primario{background:#123F31;color:#fff;border-color:#123F31}
+.cta-final .btn-primario{background:#123F31!important;color:#fff!important;border-color:#123F31!important}
+.site-header{max-width:100vw;overflow-x:clip}
+.site-header .container{width:100%;box-sizing:border-box}
+.header-inner{min-width:0}
+.logo{min-width:0;flex-shrink:1}
+.logo img{max-width:52vw}
+#banner-cookies{z-index:9999!important}
