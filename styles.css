@@ -836,3 +836,19 @@ div[role="dialog"][aria-label="Consentimento de cookies"]{bottom:104px!important
  .demo-passos{grid-template-columns:1fr}
  .caso-logo{min-height:200px}
 }
+
+/* 2026-12-24 per-page fixes */
+:root{--max:1280px}
+.cabecalho-seccao{max-width:920px}.cabecalho-seccao .lead{max-width:860px}
+.pagina .seccao .container>p,.pagina .seccao .container>ul,.pagina .seccao .container>ol{max-width:980px}
+.frase-destaque{max-width:980px}.etapas{max-width:980px}
+.heroi img.fundo{object-position:68% center}
+@media(max-width:640px){.heroi img.fundo{object-position:72% center}.heroi h1,.heroi .lead{max-width:92%}}
+.intro-acoes{display:flex;gap:12px;flex-wrap:wrap}.intro-acoes .btn{flex:1 1 240px;max-width:380px;min-height:56px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+@media(max-width:640px){.intro-acoes .btn{flex-basis:100%;max-width:none}}
+.glossario-lista{grid-template-columns:1fr 1fr 1fr;gap:0 40px}
+@media(max-width:960px){.glossario-lista{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.glossario-lista{grid-template-columns:1fr}}
+.bloco-texto{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:20px 22px}
+.pagina[data-rota="seguranca"] ul li{margin-bottom:.7em}
+.caixa-foto img{width:100%;height:100%;object-fit:cover}
