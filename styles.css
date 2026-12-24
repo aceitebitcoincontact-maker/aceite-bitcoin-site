@@ -701,3 +701,14 @@ div[role="dialog"][aria-label="Cookies"] button{flex:1 1 0!important;min-height:
 div[role="dialog"][aria-label="Consentimento de cookies"]{left:.75rem!important;right:.75rem!important;bottom:.75rem!important;max-width:26rem!important;margin:0 auto!important;padding:.8rem .95rem!important;border-radius:14px!important;font-size:.85rem!important;line-height:1.45!important;box-shadow:0 8px 28px rgba(18,63,49,.28)!important}
 div[role="dialog"][aria-label="Consentimento de cookies"] p{margin:0 0 .65rem!important;font-size:.85rem!important;line-height:1.45!important}
 div[role="dialog"][aria-label="Consentimento de cookies"] button{flex:1 1 0!important;min-height:2.6rem!important;padding:.55rem .8rem!important;font-size:.88rem!important;font-weight:600!important;border-radius:999px!important}
+
+/* Correções 24/12/2026: falhas mobile */
+.site-header .container{background:var(--verde-escuro);-webkit-backdrop-filter:none;backdrop-filter:none}
+@media(max-width:860px){body{padding-bottom:118px}html{scroll-padding-bottom:118px}.site-footer{padding-bottom:28px}}
+div[role="dialog"][aria-label="Consentimento de cookies"]{bottom:104px!important;z-index:85!important}
+@media(min-width:861px){div[role="dialog"][aria-label="Consentimento de cookies"]{bottom:.75rem!important}}
+.caixa-foto,.perfil-foto,.caso-logo{background:var(--creme)}
+.caixa-foto img,.perfil-foto img,.caso-logo img{max-width:100%}
+.caso-logo img{max-height:180px;object-fit:contain}
+.bp-brand{flex-wrap:wrap;min-width:0}.bp-brand>span:last-child{min-width:0}
+@media(max-width:640px){.bp-logo{width:30px;height:55px}.bp-brand b{font-size:1.25rem}.bp-hero{overflow:hidden}}

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>Demonstração | Aceite Bitcoin</title>
-<meta name="description" content="Esta é uma simulação: não cria faturas reais, não recebe pagamentos e o código apresentado é ilustrativo. Serve para entender, em segundos, como um cliente…">
+<meta name="description" content="Esta é uma simulação: não cria cobranças reais, não recebe pagamentos e o código apresentado é ilustrativo. Serve para entender, em segundos, como um cliente…">
 <meta name="theme-color" content="#123F31">
 <link rel="canonical" href="https://aceitebitcoin.tech/demo">
 <meta property="og:url" content="https://aceitebitcoin.tech/demo">
@@ -18,7 +18,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Aceite Bitcoin">
 <meta property="og:title" content="Demonstração | Aceite Bitcoin">
-<meta property="og:description" content="Esta é uma simulação: não cria faturas reais, não recebe pagamentos e o código apresentado é ilustrativo. Serve para entender, em segundos, como um cliente…">
+<meta property="og:description" content="Esta é uma simulação: não cria cobranças reais, não recebe pagamentos e o código apresentado é ilustrativo. Serve para entender, em segundos, como um cliente…">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/icone-512.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -71,7 +71,7 @@
 <div class="cabecalho-seccao">
 <span class="etiqueta">Demonstração interativa</span>
 <h1>O fluxo de pagamento, passo a passo</h1>
-<p class="lead">Esta é uma simulação: não cria faturas reais, não recebe pagamentos e o código apresentado é ilustrativo. Serve para entender, em segundos, como um cliente paga e como a loja confirma a venda.</p>
+<p class="lead">Esta é uma simulação: não cria cobranças reais, não recebe pagamentos e o código apresentado é ilustrativo. Serve para entender, em segundos, como um cliente paga e como a loja confirma a venda.</p>
 </div>
 <div class="demo" id="demo-pagamento">
 <div class="demo-topo">
@@ -80,16 +80,16 @@
 </div>
 <div class="demo-corpo">
 <div class="demo-passos">
-<div class="demo-passo ativo">Fatura criada</div>
+<div class="demo-passo ativo">Cobrança criada</div>
 <div class="demo-passo">Cliente paga</div>
 <div class="demo-passo">Pagamento recebido</div>
 </div>
 <div class="demo-fatura">
 <div>
-<div class="demo-produto"><span>Venda no balcão (exemplo ilustrativo)</span><strong>R$ 50,00 ≈ 0,00100000 BTC</strong></div>
+<div class="demo-produto"><span>Venda no balcão (exemplo ilustrativo)</span><strong>R$ 50,00 · valor em BTC calculado na hora</strong></div>
 <div class="demo-produto"><span>Taxa de processamento do intermediário</span><strong>0 BTC</strong></div>
 <div class="demo-produto"><span>Taxa de rede do Bitcoin</span><strong>paga por quem envia</strong></div>
-<div class="demo-total"><span>Total a pagar</span><span>0,00100000 BTC</span></div>
+<div class="demo-total"><span>Total a pagar</span><span>≈ 8.000 sats*</span></div>
 <p class="demo-nota">Valores de exemplo, sem cotação ao vivo: numa venda real, o valor em Bitcoin é calculado na hora a partir do preço do seu produto em reais, e o pagamento vai direto para a carteira da loja.</p>
 <div class="demo-botoes">
 <button class="btn btn-primario" id="demo-simular" type="button">Simular pagamento do cliente</button>
@@ -121,11 +121,11 @@
 <rect height="12" width="12" x="152" y="164"></rect><rect height="12" width="12" x="172" y="172"></rect>
 </g>
 </svg>
-<p class="demo-valor">0,00100000 <small>BTC</small></p>
+<p class="demo-valor">8.000 <small>sats*</small></p>
 <p class="demo-nota"><strong>Código ilustrativo de demonstração, sem valor.</strong><br/>Não pague esse código: não corresponde a nenhuma fatura real.</p>
 </div>
 </div>
-<div aria-live="polite" class="demo-estado espera" id="demo-estado" role="status">Fatura criada. Mostre o código ao cliente para ele pagar.</div>
+<div aria-live="polite" class="demo-estado espera" id="demo-estado" role="status">Cobrança criada. Mostre o código ao cliente para ele pagar.</div>
 <p id="demo-cta" hidden=""><a class="btn btn-primario btn-grande" href="/servicos/conversa-inicial">Quero receber assim na minha loja</a></p>
 <div aria-label="Progresso da demonstração" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="demo-progresso" id="demo-progresso-caixa" role="progressbar"><div id="demo-progresso"></div></div>
 <p class="demo-nota">O som do sinal de “pagamento recebido” só toca depois que você aperta o botão e pode ser desligado. Nunca há som automático neste site.</p>
@@ -194,7 +194,7 @@
 </div>
 </div>
 <div class="rodape-fundo">
-<p>© <span data-ano="">2026</span> Aceite Bitcoin. Empresa em fase de constituição. Razão social, CNPJ e endereço serão publicados após a constituição.</p>
+<p>©&nbsp;<span data-ano="">2026</span> Aceite Bitcoin. Empresa em fase de constituição. Razão social, CNPJ e endereço serão publicados após a constituição.</p>
 </div>
 </div>
 </footer>
