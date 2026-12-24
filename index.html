@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=20261224e">
-<script src="/main.js?v=20261224e" defer></script>
+<link rel="stylesheet" href="/styles.css?v=20261224g">
+<script src="/main.js?v=20261224g" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Aceite Bitcoin", "url": "https://aceitebitcoin.tech/", "logo": "https://aceitebitcoin.tech/assets/icone-512.png", "email": "contacto@aceitebitcoin.tech", "description": "Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online, sem custódia e sem intermediários.", "sameAs": ["https://www.instagram.com/_aceitebitcoin"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "contacto@aceitebitcoin.tech", "availableLanguage": "pt-BR"}}</script>
 </head>
 <body>
@@ -72,7 +72,7 @@
 <div class="container">
 <p class="sobretitulo">Consultoria de pagamentos em Bitcoin</p>
 <h1>Sua loja recebendo em Bitcoin, direto na sua carteira.</h1>
-<p class="lead">O cliente paga e o valor cai na carteira da sua loja, e o pagamento aparece na tela em segundos. Sem taxa de processador, sem espera de liquidação e sem intermediário que possa bloquear sua conta. A Aceite configura o recebimento e ensina a sua equipe no balcão.</p>
+<p class="lead">Configuramos o BTCPay Server ligado à carteira da loja em modo somente leitura. O cliente lê o código, confirma na carteira dele e a loja acompanha o pagamento na tela. As chaves ficam com a loja.</p>
 <div class="heroi-acoes">
 <a class="btn btn-primario btn-grande" href="/servicos/conversa-inicial">Agendar conversa inicial gratuita</a>
 <a class="btn btn-secundario btn-grande" href="/servicos">Ver os serviços</a>
@@ -175,10 +175,10 @@
 @media(max-width:640px){.processo{grid-template-columns:repeat(2,1fr)}}
 </style>
 <div class="processo" role="tablist" aria-label="Etapas do processo">
-<button class="ativo" data-t="Conversa de 30 minutos, gratuita" data-p="Entendemos seu negócio. Se Bitcoin não fizer sentido agora, dizemos com clareza."><span class="ico">💬</span><strong>Conversa</strong></button>
-<button data-t="Carteira com você" data-p="Chaves sempre nas suas mãos. A Aceite nunca vê nem guarda. BTCPay só observa os pagamentos."><span class="ico"><img class="icone-carteira-inicial" style="width:38px;height:38px;display:block;margin:0 auto" src="/assets/fotos/carteira-aceite-transparente.png" alt="" aria-hidden="true" loading="lazy"></span><strong>Carteira</strong></button>
-<button data-t="Teste antes de valer" data-p="Pagamento de teste, equipe treinada, sinalização na loja. Foi o caminho da The Boys, nosso primeiro caso real."><span class="ico">✓</span><strong>Teste</strong></button>
-<button data-t="Suporte por perto" data-p="Suporte mensal para dúvidas e ajustes. Sua loja não fica sozinha com o sistema novo."><span class="ico">🤝</span><strong>Suporte</strong></button>
+<button class="ativo" data-t="Conversa de 30 minutos, gratuita" data-p="Entendemos seu negócio. Se Bitcoin não fizer sentido agora, dizemos com clareza."><strong>Conversa</strong></button>
+<button data-t="Carteira com você" data-p="Chaves sempre nas suas mãos. A Aceite nunca vê nem guarda. BTCPay só observa os pagamentos."><span class="ico"><img class="icone-carteira-inicial" style="width:38px;height:38px;display:block;margin:0 auto" src="/assets/carteira-aceite.svg?v=20261224g" alt="" aria-hidden="true" loading="lazy"></span><strong>Carteira</strong></button>
+<button data-t="Teste antes de valer" data-p="Pagamento de teste, equipe treinada, sinalização na loja. Foi o caminho da The Boys, nosso primeiro caso real."><strong>Teste</strong></button>
+<button data-t="Suporte por perto" data-p="Suporte mensal para dúvidas e ajustes. Sua loja não fica sozinha com o sistema novo."><strong>Suporte</strong></button>
 </div>
 <div class="processo-tela" aria-live="polite"><div class="anim" id="processoTela"><h3>Conversa de 30 minutos, gratuita</h3><p>Entendemos seu negócio. Se Bitcoin não fizer sentido agora, dizemos com clareza.</p></div></div>
 <p style="margin-top:14px;"><a href="/como-funciona">Ver o processo em detalhe →</a></p>
@@ -251,7 +251,7 @@ document.querySelectorAll('.processo button').forEach(function(b){b.addEventList
 <div>
 <h2>A empresa</h2>
 <p>A Aceite Bitcoin é uma consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Está em fase de validação, trabalhando com os primeiros comerciantes piloto, aprendendo com cada loja e melhorando o acompanhamento. <a href="/sobre">Ler sobre a empresa →</a></p>
-<p>Não vendemos cripto. Ensinamos comerciantes a receber sem intermediário. <a href="/casos">Ver os casos →</a></p>
+<p>Primeiro caso real: The Boys Barbearia, com checkout BTCPay testado no balcão. <a href="/casos">Ver os casos →</a></p>
 </div>
 <div>
 <h2>Contato</h2>
@@ -272,7 +272,7 @@ document.querySelectorAll('.processo button').forEach(function(b){b.addEventList
 <div class="rodape-logo">
 <img alt="Aceite Bitcoin" height="98" src="/assets/logo-horizontal-cream.png" width="615"/>
 <p>Consultoria de pagamentos em Bitcoin para pequenos negócios e lojas online. Não vendemos cripto. Ensinamos a receber sem intermediário.</p>
-<p><strong>Adote o futuro. Aceite Bitcoin.</strong></p>
+<p>BTCPay Server em modo somente leitura: a loja guarda as chaves e a Aceite não movimenta o dinheiro.</p>
 </div>
 <div>
 <h4>Serviços</h4>
